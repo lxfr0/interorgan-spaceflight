@@ -1,4 +1,10 @@
 ,0
 observed_stat,0.31726586295528963
 permutation_p,0.0
-n_permutations,2000.0
+n_permutations,2000
+bootstrap_stability,1.0
+loo_mouse_stability,1.0
+loo_node_stability,1.0
+d_correlation_ridge_vs_shrinkage,0.9732756312660932
+shrinkage_flight_effect,0.4651301210481146
+gate_pass,True

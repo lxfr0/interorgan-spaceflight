@@ -1,0 +1,11 @@
+,0
+t_sigma,2.8072243353614454
+permutation_p,0.7435
+connectivity_flight,0.09703441131879045
+connectivity_ground,0.03504659116782186
+modularity_flight,0.37187518277794873
+modularity_ground,0.0
+entropy_flight,5.8325563774546545
+entropy_ground,5.738301028105546
+n_edges_flight,4.0
+n_edges_ground,0.0

@@ -1,0 +1,10 @@
+,0
+raw_D_qc_pc1_correlation,0.5479311612787565
+flight_qc_pc1_correlation,0.6395088893185321
+flight_coef_without_qc,0.3172658629552896
+flight_coef_with_qc,0.32933638552615224
+flight_coef_attenuation_pct,-3.8045450142121684
+flight_p_without_qc,3.031177099145467e-09
+flight_p_with_qc,2.4396407554518326e-07
+qc_pc1_coef,-0.0051431806638417305
+qc_pc1_p,0.6671456562629321

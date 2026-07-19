@@ -53,17 +53,19 @@ Phase 8 (phenotype anchoring) refuses to run — see Status below.
 sibling immune-project cache and verified: 24 mice, 12 WT/12 Nrf2KO,
 12 flight/12 ground, balanced 6/6/6/6.
 
-**Phase 1 (QC audit)** — run for real. Found and root-caused a real
-issue: Liver and brown adipose tissue show a flight-correlated
-mapping-rate/duplication shift (BH-FDR q<0.05). Traced to GSM submission
-order: **every tissue in this deposit has flight and ground samples
-processed/submitted in two separate batches** — an unavoidable,
-study-wide consequence of a real spaceflight mission's timeline, not a
-defect specific to those two tissues. Decision (see PROJECT_PROTOCOL.md's
-2026-07-19 addendum): kept the original 6 primary + 2 extended tissue
-design rather than shrinking it, documented this as an irreducible
-limitation, and deferred a QC-covariate sensitivity re-score to a later
-pass rather than blocking on it now.
+**Phase 1 (QC audit)** — run for real. Liver and brown adipose tissue
+show a flight-correlated mapping-rate/duplication shift (BH-FDR q<0.05).
+Initially over-claimed this as a "confirmed" processing-batch effect
+based on GSM submission-ID ordering; corrected after checking GEO/SRA
+metadata directly — a flight and a ground sample from the flagged
+tissues have **identical submission dates and near-identical SRA publish
+timestamps**, which does not corroborate a batch split, and no run/lane/
+flowcell/date field exists anywhere in this deposit to settle the
+question either way. Current, calibrated status: **a real,
+statistically-detected flight-correlated QC shift of undetermined
+origin** — not confirmed technical, not confirmed biological. See
+PROJECT_PROTOCOL.md's addenda for the full correction and the Phase 4
+sensitivity work this motivated.
 
 **Phase 2 (pathway scoring)** — run for real across all 8 tissues (6
 primary, full 24-mouse coverage; 2 extended, 12/24). 23 confirmatory
@@ -84,35 +86,43 @@ df_diff=0 (verified: identical k_fe in both "full" and "reduced"
 formulas), so each term is now tested against the appropriately
 lower-order reference model instead of the single top-level model.
 
-**Phase 4 (the pilot gate)** — implemented, debugged, and running. Two
-real bugs were found and fixed before this became trustworthy: (1)
-Phase 2's score-matrix rows were missing genotype/flight labels entirely
-(patched retroactively rather than re-running the ~10-minute Phase 2
-job); (2) `RidgeCV`'s default R² scoring is undefined for a 1-sample
-leave-one-out test fold, so every single ridge fit was silently falling
-back to a NaN score and emitting a warning — fixed by switching to MSE
-scoring, and, separately, by fixing each node's ridge alpha once from
-the true ground mice rather than re-tuning it inside every permutation
-(a ~20-50x speedup, documented in the code as a deliberate, principled
-simplification, not a shortcut that changes what's being tested). A
-20-permutation timing test after both fixes completed in 25s (vs. an
-earlier run that didn't finish in 5+ minutes for the same size) and
-already showed the observed flight-vs-ground dysregulation-score
-difference exceeding every null permutation. The full 2000-permutation
-run was in progress at the time of writing — **check
-`results/coordination/phase4_gate_summary.csv` for the final
-permutation p-value before treating this as a pass**; do not proceed to
-Phase 5+ without it clearing PROJECT_PROTOCOL.md's Phase 4 gate
-criteria (permutation p<0.05, ≥80% bootstrap direction-stability,
-survives leave-one-mouse-out, not explained by one tissue, alternative
-method agrees).
+**Phase 4 (the pilot gate) — Gate 4A passed cleanly, Gate 4B does not.**
+Two real bugs were found and fixed en route: (1) Phase 2's score-matrix
+rows were missing genotype/flight labels entirely (patched retroactively);
+(2) `RidgeCV`'s default R² scoring is undefined for a 1-sample
+leave-one-out fold, silently producing NaN scores on every fit — fixed
+by switching to MSE scoring and fixing each node's ridge alpha once from
+the true ground mice (a ~20-50x speedup, documented as a deliberate
+simplification, not silent leakage).
 
-**Phase 5, 6, 7** — implemented, not yet run to completion (Phase 5-6
-should only be run after Phase 4's gate is confirmed passing; running
-them now would violate the protocol's own sequencing rule). Phase 7's
-factor-acceptance bar is stricter than this session's earlier
-NASAOrganCordinationProject draft (requires agreement between PCA and
-SparsePCA, not just one method).
+- **Gate 4A (statistical): PASSED.** 2000-permutation p<0.0005 (observed
+  0.317 exceeded every null permutation, max null 0.238), bootstrap
+  stability 1.00, leave-one-mouse-out 1.00, leave-one-node-out 1.00,
+  alternative shrinkage-covariance method agrees (r=0.97).
+- **Gate 4B (technical identifiability): MIXED, does not cleanly pass.**
+  Mean-shift residualization and a QC-PC1 covariate both argue the
+  signal isn't a trivial mean-shift or QC artifact (effect *strengthens*
+  under mean-shift removal, p=0.002; flight's coefficient on D doesn't
+  attenuate when adjusting for QC, p=0.67 for QC's own term). But
+  excluding brown adipose tissue (BAT) nodes alone drops the result to
+  non-significance (p=0.144), and restricting to only the tissues that
+  passed Phase 1's QC audit cleanly (no Liver, no BAT) gives p=0.070 —
+  borderline, not significant. BAT is one of the two QC-flagged tissues.
+  **This project does not currently claim a validated biological finding
+  and does not advance to Phase 6** — see PROJECT_PROTOCOL.md's Gate
+  4A/4B/4C addendum for the full table and reasoning.
+- **Gate 4C (external validation): not attempted** — blocked on Phase 10.
+
+**Phase 5 (global network test) — ran, came back null.** T_Sigma=2.81,
+permutation p=0.74. Reported as a null result on covariance/topology
+specifically (with n=12/group and 22 nodes, a sparse change could be
+missed by a heavily-shrunk-covariance Frobenius test — not power-checked
+yet), not as evidence against any effect existing anywhere.
+
+**Phase 6, 7** — implemented but **not run**, per the Gate 4B outcome
+above: PROJECT_PROTOCOL.md's own sequencing rule (no edge/axis
+interpretation before the technical-identifiability question is
+resolved) blocks this, not a technical limitation.
 
 **Phase 8 (phenotype anchoring)** — blocked, honestly: needs a
 prespecified, animal-linked phenotype table not yet acquired. Refuses to
@@ -138,12 +148,35 @@ the scRNA-seq subset, confirmed first.
 `renv.lock` are placeholder stubs only, explicitly marked as such in
 their own comments. Not validated; do not treat as a working build yet.
 
+## Bottom line (2026-07-19)
+
+**This project has not yet produced a validated biological finding.**
+It has produced a methodologically solid, statistically strong signal
+(Gate 4A) whose biological-vs-technical origin is unresolved (Gate 4B),
+concentrated specifically in one of the two tissues already flagged for
+an unexplained flight-correlated QC shift. That is a real result worth
+recording, but it is not "spaceflight disrupts inter-organ coordination"
+or "adipose-centered systemic displacement" — both would be premature
+claims right now. The two honest paths forward, per PROJECT_PROTOCOL.md:
+(1) find real batch/run metadata to settle Gate 4B directly (searched
+GEO/SRA already; nothing further found so far), or (2) treat OSD-457 as
+a hypothesis-generating cohort only and let Gate 4C (independent
+validation in OSD-904-916, itself blocked on confirming a usable mRNA
+arm) be the deciding evidence. Until one of those resolves, Phase 6-9
+stay implemented-but-unrun by design, not because of missing code.
+
 ## Known limitations to keep in view
 
-- The flight/batch confound described under Phase 1 applies to the
-  whole dataset, not just the two flagged tissues — any flight-vs-ground
-  finding here could in principle partly reflect processing batch. State
-  this plainly in any eventual manuscript.
+- The Phase 1 QC finding is real (BH-FDR q<0.05 in Liver and BAT) but its
+  cause is **not confirmed** — an earlier version of this README/protocol
+  overstated it as a "confirmed batch effect" based on GSM submission
+  order; GEO/SRA metadata for two samples shows identical submission
+  dates, which undercuts that claim. Treat it as "detected, cause
+  unknown," not as settled.
+- The Gate 4B sensitivity battery shows the Phase 4 signal is not robust
+  to excluding brown adipose tissue specifically (p=0.144 without BAT,
+  vs. p<0.0005 with it) -- this is the single most important open
+  question before any biological claim from this dataset.
 - `liver_lipid_metabolism` and 2 secondary programs were dropped by the
   scoring pipeline's gene-overlap filter; not yet root-caused.
 - Phase 10's usable scRNA-seq sample size is likely much smaller than

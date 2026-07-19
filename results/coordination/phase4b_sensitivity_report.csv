@@ -1,0 +1,6 @@
+variant,n_nodes,observed_stat,permutation_p,bootstrap_stability,loo_mouse_stability,d_correlation_ridge_vs_shrinkage,skipped
+mean_shift_residualized,22,0.4837559965654522,0.002,1.0,1.0,0.893049923310401,False
+exclude_BAT,18,0.12472134707215116,0.144,1.0,1.0,0.9090000260388253,False
+exclude_WAT,18,0.298100240306802,0.002,1.0,1.0,0.9537946113529701,False
+exclude_BAT_and_WAT,14,0.10245804201107866,0.268,1.0,1.0,0.7791304670881414,False
+clean_qc_tissues_only,14,0.14190638839961583,0.07,1.0,1.0,0.8542390748202366,False
