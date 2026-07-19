@@ -119,6 +119,43 @@ specifically (with n=12/group and 22 nodes, a sparse change could be
 missed by a heavily-shrunk-covariance Frobenius test — not power-checked
 yet), not as evidence against any effect existing anywhere.
 
+**Bounded BAT investigation (Path A, 2026-07-19)** — per explicit
+instruction, one bounded technical/diagnostic follow-up on brown adipose
+tissue (BAT), nothing broader. Three real analyses
+(`src/bat_technical_audit.py`, `bat_node_contribution.py`,
+`bat_only_comparison.py`):
+1. **Comprehensive QC sweep** (52 variables, not the original 7): BAT
+   has **13 flagged** (q<0.05) vs. **0/48 in Spleen** (clean comparison).
+   The flagged set spans duplication *and* gene-body positional read
+   distribution (5'/3' UTR, TSS/TES-proximal, intergenic fractions) — a
+   pattern classically associated with RNA degradation, not an isolated
+   metric.
+2. **Per-node diagnostics**: the BAT signal is concentrated almost
+   entirely in one node, `brown_adipose_mitochondrial_respiration`
+   (23.8x flight/ground contribution ratio, r=0.88 with BAT's own QC
+   composite — the strongest QC correlation of any node).
+   `brown_adipose_thermogenesis` shows no flight effect and no QC
+   correlation — it's clean. **Also found a real design flaw**: two of
+   the 4 "BAT nodes" (`brown_adipose_oxidative_metabolism` and
+   `brown_adipose_mitochondrial_metabolism`) were assigned the identical
+   gene set in `config/confirmatory_nodes.json` — one measurement under
+   two names, not independent evidence. Flagged, not retroactively fixed
+   (would change already-reported numbers).
+3. **BAT-only comparison**: BAT's nodes alone reproduce a significant
+   dysregulation effect with no other tissue's data, consistent with
+   "removing BAT alone collapses the full result."
+
+**Net effect of the bounded investigation: it did not rescue the
+biological interpretation — all three lines of evidence point toward a
+technical rather than biological origin for the BAT-driven signal.**
+Per PROJECT_PROTOCOL.md's updated addendum, **Gate 4B is not passed**,
+and this project's recommended status is to retain the whole Phase 4/5
+exercise as a **methods-robustness case study** (a highly stable,
+statistically overwhelming multivariate result that does not survive a
+focused technical audit), not to continue pursuing it as biology, unless
+real batch metadata surfaces from outside OSDR or an independent mission
+reproduces the same BAT-specific signature.
+
 **Phase 6, 7** — implemented but **not run**, per the Gate 4B outcome
 above: PROJECT_PROTOCOL.md's own sequencing rule (no edge/axis
 interpretation before the technical-identifiability question is
@@ -148,22 +185,24 @@ the scRNA-seq subset, confirmed first.
 `renv.lock` are placeholder stubs only, explicitly marked as such in
 their own comments. Not validated; do not treat as a working build yet.
 
-## Bottom line (2026-07-19)
+## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
-**This project has not yet produced a validated biological finding.**
-It has produced a methodologically solid, statistically strong signal
-(Gate 4A) whose biological-vs-technical origin is unresolved (Gate 4B),
-concentrated specifically in one of the two tissues already flagged for
-an unexplained flight-correlated QC shift. That is a real result worth
-recording, but it is not "spaceflight disrupts inter-organ coordination"
-or "adipose-centered systemic displacement" — both would be premature
-claims right now. The two honest paths forward, per PROJECT_PROTOCOL.md:
-(1) find real batch/run metadata to settle Gate 4B directly (searched
-GEO/SRA already; nothing further found so far), or (2) treat OSD-457 as
-a hypothesis-generating cohort only and let Gate 4C (independent
-validation in OSD-904-916, itself blocked on confirming a usable mRNA
-arm) be the deciding evidence. Until one of those resolves, Phase 6-9
-stay implemented-but-unrun by design, not because of missing code.
+**This project has not produced a validated biological finding, and the
+bounded follow-up investigation moved the evidence further toward a
+technical explanation, not away from it.** Gate 4A (statistical) passed
+overwhelmingly. Gate 4B (technical identifiability) does not pass: a
+comprehensive QC sweep found BAT has a broad, RNA-degradation-consistent
+signature absent in a clean comparison tissue; the dominant contributing
+node correlates at r=0.88 with that signature; and BAT alone reproduces
+the whole effect. The honest recommendation, matching external review:
+**retain this as a methods-robustness case study** (statistical
+robustness is not the same thing as biological generalization) rather
+than continue as a spaceflight-biology claim, unless (1) real batch/run
+metadata is recovered from outside OSDR (e.g. the original authors) to
+settle BAT's QC origin directly, or (2) an independent mission (Gate 4C
+/ Phase 10, itself blocked on confirming a usable mRNA arm in
+OSD-904-916) reproduces the same BAT-specific signature despite this
+concern. Phase 6-9 stay implemented-but-unrun by design.
 
 ## Known limitations to keep in view
 

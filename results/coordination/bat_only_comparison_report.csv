@@ -1,0 +1,7 @@
+variant,n_nodes,observed_stat,permutation_p,bootstrap_stability,loo_mouse_stability,d_correlation_ridge_vs_shrinkage,skipped
+BAT_only,4,0.006151872711968813,0.004,1.0,1.0,0.9802115622004448,False
+BAT_plus_Spleen,6,0.011340401343476117,0.002,1.0,1.0,0.9627357672955015,False
+BAT_plus_Cerebrum,6,0.00687260821242423,0.006,1.0,1.0,0.9784295913192719,False
+BAT_plus_Liver,8,0.016978237444462384,0.018,1.0,1.0,0.9525013447577497,False
+BAT_plus_white_adipose_tissue,8,0.01432827991875841,0.032,1.0,1.0,0.9468952435614854,False
+BAT_plus_pooled_axis4,10,0.05622259606784851,0.002,1.0,1.0,0.9269727577721631,False
