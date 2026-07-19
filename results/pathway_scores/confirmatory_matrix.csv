@@ -1,0 +1,1057 @@
+mouse,tissue,program,method,score,genotype,flight
+MHU3_FL01,Spleen,spleen_inflammatory_signaling,mean,-1.162026902758909,Nrf2KO,Space Flight
+MHU3_FL02,Spleen,spleen_inflammatory_signaling,mean,0.0112637555854383,Nrf2KO,Space Flight
+MHU3_FL03,Spleen,spleen_inflammatory_signaling,mean,-0.701619443262758,Wild Type,Space Flight
+MHU3_FL04,Spleen,spleen_inflammatory_signaling,mean,0.6647313527862089,Nrf2KO,Space Flight
+MHU3_FL05,Spleen,spleen_inflammatory_signaling,mean,0.7089498049123636,Wild Type,Space Flight
+MHU3_FL06,Spleen,spleen_inflammatory_signaling,mean,0.5427360969816916,Wild Type,Space Flight
+MHU3_FL07,Spleen,spleen_inflammatory_signaling,mean,1.2052874952286037,Wild Type,Space Flight
+MHU3_FL08,Spleen,spleen_inflammatory_signaling,mean,0.4455726354096517,Wild Type,Space Flight
+MHU3_FL09,Spleen,spleen_inflammatory_signaling,mean,-0.0918362939630472,Nrf2KO,Space Flight
+MHU3_FL10,Spleen,spleen_inflammatory_signaling,mean,-2.6861299479907377,Wild Type,Space Flight
+MHU3_FL11,Spleen,spleen_inflammatory_signaling,mean,-0.4595477779138633,Nrf2KO,Space Flight
+MHU3_FL12,Spleen,spleen_inflammatory_signaling,mean,1.6557937060827683,Nrf2KO,Space Flight
+MHU3_GC01,Spleen,spleen_inflammatory_signaling,mean,-0.4660689172551903,Nrf2KO,Ground control
+MHU3_GC02,Spleen,spleen_inflammatory_signaling,mean,-1.0416362388320954,Nrf2KO,Ground control
+MHU3_GC03,Spleen,spleen_inflammatory_signaling,mean,-0.415070179928471,Wild Type,Ground control
+MHU3_GC04,Spleen,spleen_inflammatory_signaling,mean,0.5976732906201728,Nrf2KO,Ground control
+MHU3_GC05,Spleen,spleen_inflammatory_signaling,mean,1.4130887867832154,Wild Type,Ground control
+MHU3_GC06,Spleen,spleen_inflammatory_signaling,mean,-0.2942180702554463,Wild Type,Ground control
+MHU3_GC07,Spleen,spleen_inflammatory_signaling,mean,0.2990390712320528,Wild Type,Ground control
+MHU3_GC08,Spleen,spleen_inflammatory_signaling,mean,0.2537019786531813,Wild Type,Ground control
+MHU3_GC09,Spleen,spleen_inflammatory_signaling,mean,0.0447474295410554,Nrf2KO,Ground control
+MHU3_GC10,Spleen,spleen_inflammatory_signaling,mean,-1.4608759668843183,Wild Type,Ground control
+MHU3_GC11,Spleen,spleen_inflammatory_signaling,mean,-0.3823416854585812,Nrf2KO,Ground control
+MHU3_GC12,Spleen,spleen_inflammatory_signaling,mean,1.318786020687518,Nrf2KO,Ground control
+MHU3_FL01,Spleen,spleen_inflammatory_signaling,rank,-1.1926867523243303,Nrf2KO,Space Flight
+MHU3_FL02,Spleen,spleen_inflammatory_signaling,rank,0.250216929929805,Nrf2KO,Space Flight
+MHU3_FL03,Spleen,spleen_inflammatory_signaling,rank,-1.067674902087199,Wild Type,Space Flight
+MHU3_FL04,Spleen,spleen_inflammatory_signaling,rank,0.6972251275867867,Nrf2KO,Space Flight
+MHU3_FL05,Spleen,spleen_inflammatory_signaling,rank,0.1107265639575313,Wild Type,Space Flight
+MHU3_FL06,Spleen,spleen_inflammatory_signaling,rank,0.0172826250772086,Wild Type,Space Flight
+MHU3_FL07,Spleen,spleen_inflammatory_signaling,rank,1.2665795218902365,Wild Type,Space Flight
+MHU3_FL08,Spleen,spleen_inflammatory_signaling,rank,-0.0106154481172103,Wild Type,Space Flight
+MHU3_FL09,Spleen,spleen_inflammatory_signaling,rank,-0.4789488744986944,Nrf2KO,Space Flight
+MHU3_FL10,Spleen,spleen_inflammatory_signaling,rank,-2.5756680024945338,Wild Type,Space Flight
+MHU3_FL11,Spleen,spleen_inflammatory_signaling,rank,-0.2906186225349085,Nrf2KO,Space Flight
+MHU3_FL12,Spleen,spleen_inflammatory_signaling,rank,1.0217228074853295,Nrf2KO,Space Flight
+MHU3_GC01,Spleen,spleen_inflammatory_signaling,rank,-0.1092446309683139,Nrf2KO,Ground control
+MHU3_GC02,Spleen,spleen_inflammatory_signaling,rank,-1.126282765276978,Nrf2KO,Ground control
+MHU3_GC03,Spleen,spleen_inflammatory_signaling,rank,-1.4293456690432322,Wild Type,Ground control
+MHU3_GC04,Spleen,spleen_inflammatory_signaling,rank,1.413719948509448,Nrf2KO,Ground control
+MHU3_GC05,Spleen,spleen_inflammatory_signaling,rank,0.8393081155443389,Wild Type,Ground control
+MHU3_GC06,Spleen,spleen_inflammatory_signaling,rank,-0.2417969944445523,Wild Type,Ground control
+MHU3_GC07,Spleen,spleen_inflammatory_signaling,rank,0.3811443401898657,Wild Type,Ground control
+MHU3_GC08,Spleen,spleen_inflammatory_signaling,rank,1.0363656443320848,Wild Type,Ground control
+MHU3_GC09,Spleen,spleen_inflammatory_signaling,rank,0.7178930718642572,Nrf2KO,Ground control
+MHU3_GC10,Spleen,spleen_inflammatory_signaling,rank,-0.9481039064389571,Wild Type,Ground control
+MHU3_GC11,Spleen,spleen_inflammatory_signaling,rank,1.0648114545657044,Nrf2KO,Ground control
+MHU3_GC12,Spleen,spleen_inflammatory_signaling,rank,0.6539904172958662,Nrf2KO,Ground control
+MHU3_FL01,Spleen,spleen_interferon_signaling,mean,-0.9326579505255562,Nrf2KO,Space Flight
+MHU3_FL02,Spleen,spleen_interferon_signaling,mean,-0.749148143242632,Nrf2KO,Space Flight
+MHU3_FL03,Spleen,spleen_interferon_signaling,mean,-1.937880687480334,Wild Type,Space Flight
+MHU3_FL04,Spleen,spleen_interferon_signaling,mean,-1.00433053416592,Nrf2KO,Space Flight
+MHU3_FL05,Spleen,spleen_interferon_signaling,mean,-0.3613079756373022,Wild Type,Space Flight
+MHU3_FL06,Spleen,spleen_interferon_signaling,mean,-0.4334123690971468,Wild Type,Space Flight
+MHU3_FL07,Spleen,spleen_interferon_signaling,mean,1.69371235051107,Wild Type,Space Flight
+MHU3_FL08,Spleen,spleen_interferon_signaling,mean,0.7294890123983375,Wild Type,Space Flight
+MHU3_FL09,Spleen,spleen_interferon_signaling,mean,0.4272228631361797,Nrf2KO,Space Flight
+MHU3_FL10,Spleen,spleen_interferon_signaling,mean,-0.8108176790137791,Wild Type,Space Flight
+MHU3_FL11,Spleen,spleen_interferon_signaling,mean,0.9030612867598852,Nrf2KO,Space Flight
+MHU3_FL12,Spleen,spleen_interferon_signaling,mean,0.6120051112993168,Nrf2KO,Space Flight
+MHU3_GC01,Spleen,spleen_interferon_signaling,mean,0.4321982730997307,Nrf2KO,Ground control
+MHU3_GC02,Spleen,spleen_interferon_signaling,mean,0.4439594102009205,Nrf2KO,Ground control
+MHU3_GC03,Spleen,spleen_interferon_signaling,mean,-1.045728855195359,Wild Type,Ground control
+MHU3_GC04,Spleen,spleen_interferon_signaling,mean,-0.3737291959501663,Nrf2KO,Ground control
+MHU3_GC05,Spleen,spleen_interferon_signaling,mean,1.0991295283275415,Wild Type,Ground control
+MHU3_GC06,Spleen,spleen_interferon_signaling,mean,-0.0127291193224375,Wild Type,Ground control
+MHU3_GC07,Spleen,spleen_interferon_signaling,mean,-1.5831582349000182,Wild Type,Ground control
+MHU3_GC08,Spleen,spleen_interferon_signaling,mean,0.7425291730312178,Wild Type,Ground control
+MHU3_GC09,Spleen,spleen_interferon_signaling,mean,0.878016741088237,Nrf2KO,Ground control
+MHU3_GC10,Spleen,spleen_interferon_signaling,mean,-0.573141318584922,Wild Type,Ground control
+MHU3_GC11,Spleen,spleen_interferon_signaling,mean,-0.1554844498181048,Nrf2KO,Ground control
+MHU3_GC12,Spleen,spleen_interferon_signaling,mean,2.0122027630814143,Nrf2KO,Ground control
+MHU3_FL01,Spleen,spleen_interferon_signaling,rank,-0.8115128042613685,Nrf2KO,Space Flight
+MHU3_FL02,Spleen,spleen_interferon_signaling,rank,-0.6378403445364651,Nrf2KO,Space Flight
+MHU3_FL03,Spleen,spleen_interferon_signaling,rank,-1.6967850653655938,Wild Type,Space Flight
+MHU3_FL04,Spleen,spleen_interferon_signaling,rank,-0.905494088692804,Nrf2KO,Space Flight
+MHU3_FL05,Spleen,spleen_interferon_signaling,rank,-0.4307131515296015,Wild Type,Space Flight
+MHU3_FL06,Spleen,spleen_interferon_signaling,rank,-0.4567052722617708,Wild Type,Space Flight
+MHU3_FL07,Spleen,spleen_interferon_signaling,rank,1.634842734885022,Wild Type,Space Flight
+MHU3_FL08,Spleen,spleen_interferon_signaling,rank,0.8269593537131108,Wild Type,Space Flight
+MHU3_FL09,Spleen,spleen_interferon_signaling,rank,0.4088466382318386,Nrf2KO,Space Flight
+MHU3_FL10,Spleen,spleen_interferon_signaling,rank,-0.725454591451984,Wild Type,Space Flight
+MHU3_FL11,Spleen,spleen_interferon_signaling,rank,0.8807219198703211,Nrf2KO,Space Flight
+MHU3_FL12,Spleen,spleen_interferon_signaling,rank,0.6680533400975877,Nrf2KO,Space Flight
+MHU3_GC01,Spleen,spleen_interferon_signaling,rank,0.5271369860970819,Nrf2KO,Ground control
+MHU3_GC02,Spleen,spleen_interferon_signaling,rank,0.3993357767055323,Nrf2KO,Ground control
+MHU3_GC03,Spleen,spleen_interferon_signaling,rank,-1.410982882603889,Wild Type,Ground control
+MHU3_GC04,Spleen,spleen_interferon_signaling,rank,-0.2816196795222597,Nrf2KO,Ground control
+MHU3_GC05,Spleen,spleen_interferon_signaling,rank,1.0579510289806744,Wild Type,Ground control
+MHU3_GC06,Spleen,spleen_interferon_signaling,rank,0.0442265646241697,Wild Type,Ground control
+MHU3_GC07,Spleen,spleen_interferon_signaling,rank,-1.94435326723331,Wild Type,Ground control
+MHU3_GC08,Spleen,spleen_interferon_signaling,rank,0.6843123087169701,Wild Type,Ground control
+MHU3_GC09,Spleen,spleen_interferon_signaling,rank,0.800760820293283,Nrf2KO,Ground control
+MHU3_GC10,Spleen,spleen_interferon_signaling,rank,-0.5048788179562049,Wild Type,Ground control
+MHU3_GC11,Spleen,spleen_interferon_signaling,rank,-0.0737144694621454,Nrf2KO,Ground control
+MHU3_GC12,Spleen,spleen_interferon_signaling,rank,1.94690696266265,Nrf2KO,Ground control
+MHU3_FL01,Cerebrum,cerebrum_oxidative_stress,mean,0.5055658164939629,Nrf2KO,Space Flight
+MHU3_FL02,Cerebrum,cerebrum_oxidative_stress,mean,-0.8178949308659391,Nrf2KO,Space Flight
+MHU3_FL03,Cerebrum,cerebrum_oxidative_stress,mean,0.0530375239703755,Wild Type,Space Flight
+MHU3_FL04,Cerebrum,cerebrum_oxidative_stress,mean,-1.145207039961659,Nrf2KO,Space Flight
+MHU3_FL05,Cerebrum,cerebrum_oxidative_stress,mean,-0.3565053298614709,Wild Type,Space Flight
+MHU3_FL06,Cerebrum,cerebrum_oxidative_stress,mean,-0.3223086064123859,Wild Type,Space Flight
+MHU3_FL07,Cerebrum,cerebrum_oxidative_stress,mean,1.687537413246911,Wild Type,Space Flight
+MHU3_FL08,Cerebrum,cerebrum_oxidative_stress,mean,1.7340981726950615,Wild Type,Space Flight
+MHU3_FL09,Cerebrum,cerebrum_oxidative_stress,mean,0.4582947676263427,Nrf2KO,Space Flight
+MHU3_FL10,Cerebrum,cerebrum_oxidative_stress,mean,0.7501070430444593,Wild Type,Space Flight
+MHU3_FL11,Cerebrum,cerebrum_oxidative_stress,mean,0.4643441598383273,Nrf2KO,Space Flight
+MHU3_FL12,Cerebrum,cerebrum_oxidative_stress,mean,-1.3991892495349727,Nrf2KO,Space Flight
+MHU3_GC01,Cerebrum,cerebrum_oxidative_stress,mean,0.9463398148099385,Nrf2KO,Ground control
+MHU3_GC02,Cerebrum,cerebrum_oxidative_stress,mean,1.2050691811740044,Nrf2KO,Ground control
+MHU3_GC03,Cerebrum,cerebrum_oxidative_stress,mean,-1.3530212766870318,Wild Type,Ground control
+MHU3_GC04,Cerebrum,cerebrum_oxidative_stress,mean,-2.346903578892188,Nrf2KO,Ground control
+MHU3_GC05,Cerebrum,cerebrum_oxidative_stress,mean,-0.0253310458934386,Wild Type,Ground control
+MHU3_GC06,Cerebrum,cerebrum_oxidative_stress,mean,0.8501612465694993,Wild Type,Ground control
+MHU3_GC07,Cerebrum,cerebrum_oxidative_stress,mean,0.6612017142774689,Wild Type,Ground control
+MHU3_GC08,Cerebrum,cerebrum_oxidative_stress,mean,-0.2944498150707895,Wild Type,Ground control
+MHU3_GC09,Cerebrum,cerebrum_oxidative_stress,mean,-0.4019875361387867,Nrf2KO,Ground control
+MHU3_GC10,Cerebrum,cerebrum_oxidative_stress,mean,-0.0059891511472137,Wild Type,Ground control
+MHU3_GC11,Cerebrum,cerebrum_oxidative_stress,mean,-0.7944657974492694,Nrf2KO,Ground control
+MHU3_GC12,Cerebrum,cerebrum_oxidative_stress,mean,-0.0525034958311431,Nrf2KO,Ground control
+MHU3_FL01,Cerebrum,cerebrum_oxidative_stress,rank,-0.0339528961575737,Nrf2KO,Space Flight
+MHU3_FL02,Cerebrum,cerebrum_oxidative_stress,rank,-0.7835334689861286,Nrf2KO,Space Flight
+MHU3_FL03,Cerebrum,cerebrum_oxidative_stress,rank,1.2033568893771545,Wild Type,Space Flight
+MHU3_FL04,Cerebrum,cerebrum_oxidative_stress,rank,-0.9589788489846472,Nrf2KO,Space Flight
+MHU3_FL05,Cerebrum,cerebrum_oxidative_stress,rank,-0.5086640716052241,Wild Type,Space Flight
+MHU3_FL06,Cerebrum,cerebrum_oxidative_stress,rank,-0.486652657462118,Wild Type,Space Flight
+MHU3_FL07,Cerebrum,cerebrum_oxidative_stress,rank,2.1417983767836377,Wild Type,Space Flight
+MHU3_FL08,Cerebrum,cerebrum_oxidative_stress,rank,2.185125584758305,Wild Type,Space Flight
+MHU3_FL09,Cerebrum,cerebrum_oxidative_stress,rank,-0.051343403945538,Nrf2KO,Space Flight
+MHU3_FL10,Cerebrum,cerebrum_oxidative_stress,rank,0.1237044787320937,Wild Type,Space Flight
+MHU3_FL11,Cerebrum,cerebrum_oxidative_stress,rank,-0.0412072222634232,Nrf2KO,Space Flight
+MHU3_FL12,Cerebrum,cerebrum_oxidative_stress,rank,-1.114897173095524,Nrf2KO,Space Flight
+MHU3_GC01,Cerebrum,cerebrum_oxidative_stress,rank,1.68278834551029,Nrf2KO,Ground control
+MHU3_GC02,Cerebrum,cerebrum_oxidative_stress,rank,0.3908723655211617,Nrf2KO,Ground control
+MHU3_GC03,Cerebrum,cerebrum_oxidative_stress,rank,-1.0820042697936294,Wild Type,Ground control
+MHU3_GC04,Cerebrum,cerebrum_oxidative_stress,rank,-1.652909796891585,Nrf2KO,Ground control
+MHU3_GC05,Cerebrum,cerebrum_oxidative_stress,rank,-0.3210453361551419,Wild Type,Ground control
+MHU3_GC06,Cerebrum,cerebrum_oxidative_stress,rank,0.1729941465198353,Wild Type,Ground control
+MHU3_GC07,Cerebrum,cerebrum_oxidative_stress,rank,0.0788866558041363,Wild Type,Ground control
+MHU3_GC08,Cerebrum,cerebrum_oxidative_stress,rank,-0.4780070907332646,Wild Type,Ground control
+MHU3_GC09,Cerebrum,cerebrum_oxidative_stress,rank,0.925456574924684,Nrf2KO,Ground control
+MHU3_GC10,Cerebrum,cerebrum_oxidative_stress,rank,-0.2927733392083321,Wild Type,Ground control
+MHU3_GC11,Cerebrum,cerebrum_oxidative_stress,rank,-0.7682795092977848,Nrf2KO,Ground control
+MHU3_GC12,Cerebrum,cerebrum_oxidative_stress,rank,-0.3307343333513269,Nrf2KO,Ground control
+MHU3_FL01,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,-0.1817322627363422,Nrf2KO,Space Flight
+MHU3_FL02,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,0.4202941832353354,Nrf2KO,Space Flight
+MHU3_FL03,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,1.635496091711809,Wild Type,Space Flight
+MHU3_FL04,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,-0.6047312898886499,Nrf2KO,Space Flight
+MHU3_FL05,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,0.9722501498830474,Wild Type,Space Flight
+MHU3_FL06,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,1.0100207505685226,Wild Type,Space Flight
+MHU3_FL07,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,-1.9080995857166212,Wild Type,Space Flight
+MHU3_FL08,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,0.1784016274530766,Wild Type,Space Flight
+MHU3_FL09,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,-1.0137030888074456,Nrf2KO,Space Flight
+MHU3_FL10,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,0.1937241611370789,Wild Type,Space Flight
+MHU3_FL11,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,0.5912982734370595,Nrf2KO,Space Flight
+MHU3_FL12,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,0.1662679986739161,Nrf2KO,Space Flight
+MHU3_GC01,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,0.2124699015492955,Nrf2KO,Ground control
+MHU3_GC02,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,-0.9646233581662684,Nrf2KO,Ground control
+MHU3_GC03,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,-0.3626685288642085,Wild Type,Ground control
+MHU3_GC04,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,2.5064540766873176,Nrf2KO,Ground control
+MHU3_GC05,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,0.2840257885279493,Wild Type,Ground control
+MHU3_GC06,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,-2.1031389317435574,Wild Type,Ground control
+MHU3_GC07,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,0.0671863065475362,Wild Type,Ground control
+MHU3_GC08,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,-0.168644368774426,Wild Type,Ground control
+MHU3_GC09,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,0.3386493868726229,Nrf2KO,Ground control
+MHU3_GC10,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,-0.1780917806676646,Wild Type,Ground control
+MHU3_GC11,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,-0.5196990297973096,Nrf2KO,Ground control
+MHU3_GC12,Cerebrum,cerebrum_synaptic_homeostatic_signaling,mean,-0.5714064711217016,Nrf2KO,Ground control
+MHU3_FL01,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,-0.1226088614313047,Nrf2KO,Space Flight
+MHU3_FL02,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,0.3495778967982587,Nrf2KO,Space Flight
+MHU3_FL03,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,1.2336966102864797,Wild Type,Space Flight
+MHU3_FL04,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,-0.5690846631202885,Nrf2KO,Space Flight
+MHU3_FL05,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,0.4132671290128781,Wild Type,Space Flight
+MHU3_FL06,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,1.1906139535344875,Wild Type,Space Flight
+MHU3_FL07,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,-1.473893974804888,Wild Type,Space Flight
+MHU3_FL08,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,0.1274217886512999,Wild Type,Space Flight
+MHU3_FL09,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,-0.7315951331164604,Nrf2KO,Space Flight
+MHU3_FL10,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,-0.420521966933745,Wild Type,Space Flight
+MHU3_FL11,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,0.553658614338203,Nrf2KO,Space Flight
+MHU3_FL12,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,0.2435202010688813,Nrf2KO,Space Flight
+MHU3_GC01,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,1.2804237531167622,Nrf2KO,Ground control
+MHU3_GC02,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,-1.8393403525929843,Nrf2KO,Ground control
+MHU3_GC03,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,-0.7698254769919527,Wild Type,Ground control
+MHU3_GC04,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,2.6428523815596936,Nrf2KO,Ground control
+MHU3_GC05,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,0.2264215747421858,Wild Type,Ground control
+MHU3_GC06,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,-1.2414870931352475,Wild Type,Ground control
+MHU3_GC07,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,-0.5900483352014833,Wild Type,Ground control
+MHU3_GC08,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,0.0276657979563535,Wild Type,Ground control
+MHU3_GC09,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,0.3770638335900935,Nrf2KO,Ground control
+MHU3_GC10,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,0.3407555097500949,Wild Type,Ground control
+MHU3_GC11,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,-0.0844100260809074,Nrf2KO,Ground control
+MHU3_GC12,Cerebrum,cerebrum_synaptic_homeostatic_signaling,rank,-1.1641231609959148,Nrf2KO,Ground control
+MHU3_FL01,Liver,liver_acute_phase_response,mean,1.0151867228939542,Nrf2KO,Space Flight
+MHU3_FL02,Liver,liver_acute_phase_response,mean,-0.2916557259682376,Nrf2KO,Space Flight
+MHU3_FL03,Liver,liver_acute_phase_response,mean,0.7704969881789,Wild Type,Space Flight
+MHU3_FL04,Liver,liver_acute_phase_response,mean,-0.149319447667294,Nrf2KO,Space Flight
+MHU3_FL05,Liver,liver_acute_phase_response,mean,-0.5882546442740937,Wild Type,Space Flight
+MHU3_FL06,Liver,liver_acute_phase_response,mean,0.4126447935028672,Wild Type,Space Flight
+MHU3_FL07,Liver,liver_acute_phase_response,mean,-0.0181842969030736,Wild Type,Space Flight
+MHU3_FL08,Liver,liver_acute_phase_response,mean,0.4630870495641923,Wild Type,Space Flight
+MHU3_FL09,Liver,liver_acute_phase_response,mean,-2.0019536843383308,Nrf2KO,Space Flight
+MHU3_FL10,Liver,liver_acute_phase_response,mean,-0.3401825431614645,Wild Type,Space Flight
+MHU3_FL11,Liver,liver_acute_phase_response,mean,0.2280153895935231,Nrf2KO,Space Flight
+MHU3_FL12,Liver,liver_acute_phase_response,mean,-0.3363753316843422,Nrf2KO,Space Flight
+MHU3_GC01,Liver,liver_acute_phase_response,mean,-1.693448819958008,Nrf2KO,Ground control
+MHU3_GC02,Liver,liver_acute_phase_response,mean,-0.7721802744152974,Nrf2KO,Ground control
+MHU3_GC03,Liver,liver_acute_phase_response,mean,0.7006699107685688,Wild Type,Ground control
+MHU3_GC04,Liver,liver_acute_phase_response,mean,0.4132910633727395,Nrf2KO,Ground control
+MHU3_GC05,Liver,liver_acute_phase_response,mean,1.3716628898530914,Wild Type,Ground control
+MHU3_GC06,Liver,liver_acute_phase_response,mean,-0.3224683390898992,Wild Type,Ground control
+MHU3_GC07,Liver,liver_acute_phase_response,mean,-0.61058526199501,Wild Type,Ground control
+MHU3_GC08,Liver,liver_acute_phase_response,mean,0.9944014068470528,Wild Type,Ground control
+MHU3_GC09,Liver,liver_acute_phase_response,mean,-1.5270841040109684,Nrf2KO,Ground control
+MHU3_GC10,Liver,liver_acute_phase_response,mean,2.490461610149143,Wild Type,Ground control
+MHU3_GC11,Liver,liver_acute_phase_response,mean,-0.4355134761415788,Nrf2KO,Ground control
+MHU3_GC12,Liver,liver_acute_phase_response,mean,0.2272881248834635,Nrf2KO,Ground control
+MHU3_FL01,Liver,liver_acute_phase_response,rank,0.8295794272599328,Nrf2KO,Space Flight
+MHU3_FL02,Liver,liver_acute_phase_response,rank,-0.3676314811357293,Nrf2KO,Space Flight
+MHU3_FL03,Liver,liver_acute_phase_response,rank,0.5808250335301515,Wild Type,Space Flight
+MHU3_FL04,Liver,liver_acute_phase_response,rank,-0.2123850730530146,Nrf2KO,Space Flight
+MHU3_FL05,Liver,liver_acute_phase_response,rank,-0.7362796862916562,Wild Type,Space Flight
+MHU3_FL06,Liver,liver_acute_phase_response,rank,0.7839370935308283,Wild Type,Space Flight
+MHU3_FL07,Liver,liver_acute_phase_response,rank,0.4900916019864962,Wild Type,Space Flight
+MHU3_FL08,Liver,liver_acute_phase_response,rank,0.2482644062501759,Wild Type,Space Flight
+MHU3_FL09,Liver,liver_acute_phase_response,rank,-1.9853986433124573,Nrf2KO,Space Flight
+MHU3_FL10,Liver,liver_acute_phase_response,rank,-0.4911083260067461,Wild Type,Space Flight
+MHU3_FL11,Liver,liver_acute_phase_response,rank,0.8321334869976345,Nrf2KO,Space Flight
+MHU3_FL12,Liver,liver_acute_phase_response,rank,-0.4910348278848079,Nrf2KO,Space Flight
+MHU3_GC01,Liver,liver_acute_phase_response,rank,-1.53099650437473,Nrf2KO,Ground control
+MHU3_GC02,Liver,liver_acute_phase_response,rank,-0.798238603093049,Nrf2KO,Ground control
+MHU3_GC03,Liver,liver_acute_phase_response,rank,0.4801693555236345,Wild Type,Ground control
+MHU3_GC04,Liver,liver_acute_phase_response,rank,0.4029412038877823,Nrf2KO,Ground control
+MHU3_GC05,Liver,liver_acute_phase_response,rank,1.2617667588391683,Wild Type,Ground control
+MHU3_GC06,Liver,liver_acute_phase_response,rank,-1.1320670729765985,Wild Type,Ground control
+MHU3_GC07,Liver,liver_acute_phase_response,rank,0.0083849107454972,Wild Type,Ground control
+MHU3_GC08,Liver,liver_acute_phase_response,rank,1.4917240078809852,Wild Type,Ground control
+MHU3_GC09,Liver,liver_acute_phase_response,rank,-1.4389033575750958,Nrf2KO,Ground control
+MHU3_GC10,Liver,liver_acute_phase_response,rank,2.0684637707995828,Wild Type,Ground control
+MHU3_GC11,Liver,liver_acute_phase_response,rank,0.2735110111390031,Nrf2KO,Ground control
+MHU3_GC12,Liver,liver_acute_phase_response,rank,-0.5677484926670753,Nrf2KO,Ground control
+MHU3_FL01,Liver,liver_fatty_acid_oxidation,mean,1.09442000631179,Nrf2KO,Space Flight
+MHU3_FL02,Liver,liver_fatty_acid_oxidation,mean,0.3886499490842636,Nrf2KO,Space Flight
+MHU3_FL03,Liver,liver_fatty_acid_oxidation,mean,0.4951780639249308,Wild Type,Space Flight
+MHU3_FL04,Liver,liver_fatty_acid_oxidation,mean,1.180359948166863,Nrf2KO,Space Flight
+MHU3_FL05,Liver,liver_fatty_acid_oxidation,mean,0.1555942439734123,Wild Type,Space Flight
+MHU3_FL06,Liver,liver_fatty_acid_oxidation,mean,-0.0801262797801171,Wild Type,Space Flight
+MHU3_FL07,Liver,liver_fatty_acid_oxidation,mean,-0.3153188401345304,Wild Type,Space Flight
+MHU3_FL08,Liver,liver_fatty_acid_oxidation,mean,-0.1221371982051649,Wild Type,Space Flight
+MHU3_FL09,Liver,liver_fatty_acid_oxidation,mean,-0.4698075367235381,Nrf2KO,Space Flight
+MHU3_FL10,Liver,liver_fatty_acid_oxidation,mean,-0.3143156437408461,Wild Type,Space Flight
+MHU3_FL11,Liver,liver_fatty_acid_oxidation,mean,-0.5834244576178313,Nrf2KO,Space Flight
+MHU3_FL12,Liver,liver_fatty_acid_oxidation,mean,-0.4604278709684111,Nrf2KO,Space Flight
+MHU3_GC01,Liver,liver_fatty_acid_oxidation,mean,-0.3720491821711175,Nrf2KO,Ground control
+MHU3_GC02,Liver,liver_fatty_acid_oxidation,mean,0.0418785304971744,Nrf2KO,Ground control
+MHU3_GC03,Liver,liver_fatty_acid_oxidation,mean,-0.5415165951018087,Wild Type,Ground control
+MHU3_GC04,Liver,liver_fatty_acid_oxidation,mean,-0.5481387330783729,Nrf2KO,Ground control
+MHU3_GC05,Liver,liver_fatty_acid_oxidation,mean,2.694568533636897,Wild Type,Ground control
+MHU3_GC06,Liver,liver_fatty_acid_oxidation,mean,-0.6818360837307276,Wild Type,Ground control
+MHU3_GC07,Liver,liver_fatty_acid_oxidation,mean,-1.0397684417831492,Wild Type,Ground control
+MHU3_GC08,Liver,liver_fatty_acid_oxidation,mean,-1.148226077267826,Wild Type,Ground control
+MHU3_GC09,Liver,liver_fatty_acid_oxidation,mean,2.552751600788772,Nrf2KO,Ground control
+MHU3_GC10,Liver,liver_fatty_acid_oxidation,mean,-0.3348507938647726,Wild Type,Ground control
+MHU3_GC11,Liver,liver_fatty_acid_oxidation,mean,-0.4479969570058645,Nrf2KO,Ground control
+MHU3_GC12,Liver,liver_fatty_acid_oxidation,mean,-1.1434601852101738,Nrf2KO,Ground control
+MHU3_FL01,Liver,liver_fatty_acid_oxidation,rank,1.897265383472679,Nrf2KO,Space Flight
+MHU3_FL02,Liver,liver_fatty_acid_oxidation,rank,-0.4018982744342504,Nrf2KO,Space Flight
+MHU3_FL03,Liver,liver_fatty_acid_oxidation,rank,-0.3060958866684287,Wild Type,Space Flight
+MHU3_FL04,Liver,liver_fatty_acid_oxidation,rank,0.2133721924489206,Nrf2KO,Space Flight
+MHU3_FL05,Liver,liver_fatty_acid_oxidation,rank,-0.5837167845489951,Wild Type,Space Flight
+MHU3_FL06,Liver,liver_fatty_acid_oxidation,rank,1.025772694764202,Wild Type,Space Flight
+MHU3_FL07,Liver,liver_fatty_acid_oxidation,rank,-0.9925391929475272,Wild Type,Space Flight
+MHU3_FL08,Liver,liver_fatty_acid_oxidation,rank,-0.815496754950155,Wild Type,Space Flight
+MHU3_FL09,Liver,liver_fatty_acid_oxidation,rank,-1.092977180121359,Nrf2KO,Space Flight
+MHU3_FL10,Liver,liver_fatty_acid_oxidation,rank,-0.96397640871627,Wild Type,Space Flight
+MHU3_FL11,Liver,liver_fatty_acid_oxidation,rank,0.5756981340578463,Nrf2KO,Space Flight
+MHU3_FL12,Liver,liver_fatty_acid_oxidation,rank,0.7713297939237678,Nrf2KO,Space Flight
+MHU3_GC01,Liver,liver_fatty_acid_oxidation,rank,-0.9996096526506504,Nrf2KO,Ground control
+MHU3_GC02,Liver,liver_fatty_acid_oxidation,rank,1.2122736285233628,Nrf2KO,Ground control
+MHU3_GC03,Liver,liver_fatty_acid_oxidation,rank,0.7438907913671622,Wild Type,Ground control
+MHU3_GC04,Liver,liver_fatty_acid_oxidation,rank,0.7450145730418345,Nrf2KO,Ground control
+MHU3_GC05,Liver,liver_fatty_acid_oxidation,rank,0.8498540384415426,Wild Type,Ground control
+MHU3_GC06,Liver,liver_fatty_acid_oxidation,rank,-1.246935269551473,Wild Type,Ground control
+MHU3_GC07,Liver,liver_fatty_acid_oxidation,rank,-1.5693669617095864,Wild Type,Ground control
+MHU3_GC08,Liver,liver_fatty_acid_oxidation,rank,-1.6417104070166333,Wild Type,Ground control
+MHU3_GC09,Liver,liver_fatty_acid_oxidation,rank,0.7414091068356021,Nrf2KO,Ground control
+MHU3_GC10,Liver,liver_fatty_acid_oxidation,rank,0.8757478411953893,Wild Type,Ground control
+MHU3_GC11,Liver,liver_fatty_acid_oxidation,rank,0.8083209407150359,Nrf2KO,Ground control
+MHU3_GC12,Liver,liver_fatty_acid_oxidation,rank,0.1543736545285985,Nrf2KO,Ground control
+MHU3_FL01,Liver,liver_glycolysis_gluconeogenesis,mean,1.8406770037755933,Nrf2KO,Space Flight
+MHU3_FL02,Liver,liver_glycolysis_gluconeogenesis,mean,-0.0213143192489385,Nrf2KO,Space Flight
+MHU3_FL03,Liver,liver_glycolysis_gluconeogenesis,mean,-1.4242399725492507,Wild Type,Space Flight
+MHU3_FL04,Liver,liver_glycolysis_gluconeogenesis,mean,-0.7204996561390922,Nrf2KO,Space Flight
+MHU3_FL05,Liver,liver_glycolysis_gluconeogenesis,mean,-1.788008923145986,Wild Type,Space Flight
+MHU3_FL06,Liver,liver_glycolysis_gluconeogenesis,mean,-1.392912931749666,Wild Type,Space Flight
+MHU3_FL07,Liver,liver_glycolysis_gluconeogenesis,mean,0.8151325848110857,Wild Type,Space Flight
+MHU3_FL08,Liver,liver_glycolysis_gluconeogenesis,mean,-0.2477351081617919,Wild Type,Space Flight
+MHU3_FL09,Liver,liver_glycolysis_gluconeogenesis,mean,-0.9326305183135608,Nrf2KO,Space Flight
+MHU3_FL10,Liver,liver_glycolysis_gluconeogenesis,mean,-0.2422674036389821,Wild Type,Space Flight
+MHU3_FL11,Liver,liver_glycolysis_gluconeogenesis,mean,0.4370218635897625,Nrf2KO,Space Flight
+MHU3_FL12,Liver,liver_glycolysis_gluconeogenesis,mean,-0.1197900745541765,Nrf2KO,Space Flight
+MHU3_GC01,Liver,liver_glycolysis_gluconeogenesis,mean,0.1320250214243276,Nrf2KO,Ground control
+MHU3_GC02,Liver,liver_glycolysis_gluconeogenesis,mean,0.3518405528402726,Nrf2KO,Ground control
+MHU3_GC03,Liver,liver_glycolysis_gluconeogenesis,mean,0.6546461204279723,Wild Type,Ground control
+MHU3_GC04,Liver,liver_glycolysis_gluconeogenesis,mean,-0.5263247826175449,Nrf2KO,Ground control
+MHU3_GC05,Liver,liver_glycolysis_gluconeogenesis,mean,1.3876464438027607,Wild Type,Ground control
+MHU3_GC06,Liver,liver_glycolysis_gluconeogenesis,mean,0.3183132966624155,Wild Type,Ground control
+MHU3_GC07,Liver,liver_glycolysis_gluconeogenesis,mean,1.514086204988994,Wild Type,Ground control
+MHU3_GC08,Liver,liver_glycolysis_gluconeogenesis,mean,1.2794549004831777,Wild Type,Ground control
+MHU3_GC09,Liver,liver_glycolysis_gluconeogenesis,mean,-0.9844894080502302,Nrf2KO,Ground control
+MHU3_GC10,Liver,liver_glycolysis_gluconeogenesis,mean,0.4893251268721071,Wild Type,Ground control
+MHU3_GC11,Liver,liver_glycolysis_gluconeogenesis,mean,0.5171345780337915,Nrf2KO,Ground control
+MHU3_GC12,Liver,liver_glycolysis_gluconeogenesis,mean,-1.337090599542808,Nrf2KO,Ground control
+MHU3_FL01,Liver,liver_glycolysis_gluconeogenesis,rank,1.3270705890245476,Nrf2KO,Space Flight
+MHU3_FL02,Liver,liver_glycolysis_gluconeogenesis,rank,-0.2338255774231902,Nrf2KO,Space Flight
+MHU3_FL03,Liver,liver_glycolysis_gluconeogenesis,rank,-1.9383656852920528,Wild Type,Space Flight
+MHU3_FL04,Liver,liver_glycolysis_gluconeogenesis,rank,-0.6114066166548201,Nrf2KO,Space Flight
+MHU3_FL05,Liver,liver_glycolysis_gluconeogenesis,rank,-0.8731399934217919,Wild Type,Space Flight
+MHU3_FL06,Liver,liver_glycolysis_gluconeogenesis,rank,-0.988135270760546,Wild Type,Space Flight
+MHU3_FL07,Liver,liver_glycolysis_gluconeogenesis,rank,0.7685367114099799,Wild Type,Space Flight
+MHU3_FL08,Liver,liver_glycolysis_gluconeogenesis,rank,-0.4053936555696426,Wild Type,Space Flight
+MHU3_FL09,Liver,liver_glycolysis_gluconeogenesis,rank,-0.4820571737954785,Nrf2KO,Space Flight
+MHU3_FL10,Liver,liver_glycolysis_gluconeogenesis,rank,-0.7691404842074997,Wild Type,Space Flight
+MHU3_FL11,Liver,liver_glycolysis_gluconeogenesis,rank,0.5033937941393298,Nrf2KO,Space Flight
+MHU3_FL12,Liver,liver_glycolysis_gluconeogenesis,rank,-1.0140222070348932,Nrf2KO,Space Flight
+MHU3_GC01,Liver,liver_glycolysis_gluconeogenesis,rank,0.4595471032616362,Nrf2KO,Ground control
+MHU3_GC02,Liver,liver_glycolysis_gluconeogenesis,rank,0.8283997188038104,Nrf2KO,Ground control
+MHU3_GC03,Liver,liver_glycolysis_gluconeogenesis,rank,-0.1492348775262504,Wild Type,Ground control
+MHU3_GC04,Liver,liver_glycolysis_gluconeogenesis,rank,0.3514646692941942,Nrf2KO,Ground control
+MHU3_GC05,Liver,liver_glycolysis_gluconeogenesis,rank,1.732260382484919,Wild Type,Ground control
+MHU3_GC06,Liver,liver_glycolysis_gluconeogenesis,rank,0.1978137264946849,Wild Type,Ground control
+MHU3_GC07,Liver,liver_glycolysis_gluconeogenesis,rank,1.9284453430681656,Wild Type,Ground control
+MHU3_GC08,Liver,liver_glycolysis_gluconeogenesis,rank,1.4023958626026511,Wild Type,Ground control
+MHU3_GC09,Liver,liver_glycolysis_gluconeogenesis,rank,-0.857515774063569,Nrf2KO,Ground control
+MHU3_GC10,Liver,liver_glycolysis_gluconeogenesis,rank,0.2420269429764957,Wild Type,Ground control
+MHU3_GC11,Liver,liver_glycolysis_gluconeogenesis,rank,-0.0446557464263597,Nrf2KO,Ground control
+MHU3_GC12,Liver,liver_glycolysis_gluconeogenesis,rank,-1.3744617813841558,Nrf2KO,Ground control
+MHU3_FL01,Liver,liver_mitochondrial_metabolism,mean,1.697070237924955,Nrf2KO,Space Flight
+MHU3_FL02,Liver,liver_mitochondrial_metabolism,mean,-0.0561064873167321,Nrf2KO,Space Flight
+MHU3_FL03,Liver,liver_mitochondrial_metabolism,mean,0.1502822868917614,Wild Type,Space Flight
+MHU3_FL04,Liver,liver_mitochondrial_metabolism,mean,0.7378479927159779,Nrf2KO,Space Flight
+MHU3_FL05,Liver,liver_mitochondrial_metabolism,mean,-0.6382660926854106,Wild Type,Space Flight
+MHU3_FL06,Liver,liver_mitochondrial_metabolism,mean,-0.1428785228739748,Wild Type,Space Flight
+MHU3_FL07,Liver,liver_mitochondrial_metabolism,mean,0.2146675796456843,Wild Type,Space Flight
+MHU3_FL08,Liver,liver_mitochondrial_metabolism,mean,-1.4081175120010356,Wild Type,Space Flight
+MHU3_FL09,Liver,liver_mitochondrial_metabolism,mean,-0.8262588958295367,Nrf2KO,Space Flight
+MHU3_FL10,Liver,liver_mitochondrial_metabolism,mean,-2.009208839881602,Wild Type,Space Flight
+MHU3_FL11,Liver,liver_mitochondrial_metabolism,mean,-0.8641840921365863,Nrf2KO,Space Flight
+MHU3_FL12,Liver,liver_mitochondrial_metabolism,mean,-0.4543455790334028,Nrf2KO,Space Flight
+MHU3_GC01,Liver,liver_mitochondrial_metabolism,mean,0.2446999846929311,Nrf2KO,Ground control
+MHU3_GC02,Liver,liver_mitochondrial_metabolism,mean,2.184832773743789,Nrf2KO,Ground control
+MHU3_GC03,Liver,liver_mitochondrial_metabolism,mean,0.3969578591402303,Wild Type,Ground control
+MHU3_GC04,Liver,liver_mitochondrial_metabolism,mean,1.2227442118788407,Nrf2KO,Ground control
+MHU3_GC05,Liver,liver_mitochondrial_metabolism,mean,0.5986466914823817,Wild Type,Ground control
+MHU3_GC06,Liver,liver_mitochondrial_metabolism,mean,0.3764899619288075,Wild Type,Ground control
+MHU3_GC07,Liver,liver_mitochondrial_metabolism,mean,-0.5124644620573812,Wild Type,Ground control
+MHU3_GC08,Liver,liver_mitochondrial_metabolism,mean,-0.9161414971475896,Wild Type,Ground control
+MHU3_GC09,Liver,liver_mitochondrial_metabolism,mean,0.2871932701072912,Nrf2KO,Ground control
+MHU3_GC10,Liver,liver_mitochondrial_metabolism,mean,-1.5015781863304432,Wild Type,Ground control
+MHU3_GC11,Liver,liver_mitochondrial_metabolism,mean,0.9647456476633256,Nrf2KO,Ground control
+MHU3_GC12,Liver,liver_mitochondrial_metabolism,mean,0.2533716694781693,Nrf2KO,Ground control
+MHU3_FL01,Liver,liver_mitochondrial_metabolism,rank,2.146544587555562,Nrf2KO,Space Flight
+MHU3_FL02,Liver,liver_mitochondrial_metabolism,rank,0.0037660504472312,Nrf2KO,Space Flight
+MHU3_FL03,Liver,liver_mitochondrial_metabolism,rank,-0.5899878604848823,Wild Type,Space Flight
+MHU3_FL04,Liver,liver_mitochondrial_metabolism,rank,0.6422558329682462,Nrf2KO,Space Flight
+MHU3_FL05,Liver,liver_mitochondrial_metabolism,rank,-0.3732556636846764,Wild Type,Space Flight
+MHU3_FL06,Liver,liver_mitochondrial_metabolism,rank,-0.0674123030049987,Wild Type,Space Flight
+MHU3_FL07,Liver,liver_mitochondrial_metabolism,rank,0.1294639937777526,Wild Type,Space Flight
+MHU3_FL08,Liver,liver_mitochondrial_metabolism,rank,-0.990903962773318,Wild Type,Space Flight
+MHU3_FL09,Liver,liver_mitochondrial_metabolism,rank,-1.3862190666307503,Nrf2KO,Space Flight
+MHU3_FL10,Liver,liver_mitochondrial_metabolism,rank,-1.4467963887177246,Wild Type,Space Flight
+MHU3_FL11,Liver,liver_mitochondrial_metabolism,rank,-1.478863907632039,Nrf2KO,Space Flight
+MHU3_FL12,Liver,liver_mitochondrial_metabolism,rank,0.661943462646502,Nrf2KO,Space Flight
+MHU3_GC01,Liver,liver_mitochondrial_metabolism,rank,-0.7148684907395864,Nrf2KO,Ground control
+MHU3_GC02,Liver,liver_mitochondrial_metabolism,rank,0.7383141579918749,Nrf2KO,Ground control
+MHU3_GC03,Liver,liver_mitochondrial_metabolism,rank,0.2624216003108457,Wild Type,Ground control
+MHU3_GC04,Liver,liver_mitochondrial_metabolism,rank,1.8420473895889409,Nrf2KO,Ground control
+MHU3_GC05,Liver,liver_mitochondrial_metabolism,rank,0.4444660686301838,Wild Type,Ground control
+MHU3_GC06,Liver,liver_mitochondrial_metabolism,rank,0.2682870235604929,Wild Type,Ground control
+MHU3_GC07,Liver,liver_mitochondrial_metabolism,rank,0.5198752191805232,Wild Type,Ground control
+MHU3_GC08,Liver,liver_mitochondrial_metabolism,rank,-0.6421997428550833,Wild Type,Ground control
+MHU3_GC09,Liver,liver_mitochondrial_metabolism,rank,-0.7070559392799863,Nrf2KO,Ground control
+MHU3_GC10,Liver,liver_mitochondrial_metabolism,rank,-1.0776833805249106,Wild Type,Ground control
+MHU3_GC11,Liver,liver_mitochondrial_metabolism,rank,1.6389691288782418,Nrf2KO,Ground control
+MHU3_GC12,Liver,liver_mitochondrial_metabolism,rank,0.1768921907927193,Nrf2KO,Ground control
+MHU3_FL01,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-1.270924336269546,Nrf2KO,Space Flight
+MHU3_FL02,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-1.46383651215871,Nrf2KO,Space Flight
+MHU3_FL03,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-0.6206284321360684,Wild Type,Space Flight
+MHU3_FL04,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-2.2088386981192896,Nrf2KO,Space Flight
+MHU3_FL05,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-0.500117937786023,Wild Type,Space Flight
+MHU3_FL06,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,0.5305610034395548,Wild Type,Space Flight
+MHU3_FL07,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,0.0269690426913328,Wild Type,Space Flight
+MHU3_FL08,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-0.1442862449113803,Wild Type,Space Flight
+MHU3_FL09,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-0.1528990129557844,Nrf2KO,Space Flight
+MHU3_FL10,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-0.9615693123461596,Wild Type,Space Flight
+MHU3_FL11,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-0.4751086266530769,Nrf2KO,Space Flight
+MHU3_FL12,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-1.1748634053554274,Nrf2KO,Space Flight
+MHU3_GC01,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,1.2204665642042438,Nrf2KO,Ground control
+MHU3_GC02,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,1.0582821262937872,Nrf2KO,Ground control
+MHU3_GC03,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,1.5258782423020003,Wild Type,Ground control
+MHU3_GC04,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,0.2003948988979555,Nrf2KO,Ground control
+MHU3_GC05,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,1.5506616362799828,Wild Type,Ground control
+MHU3_GC06,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,1.0175587441669622,Wild Type,Ground control
+MHU3_GC07,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,0.1571541608768855,Wild Type,Ground control
+MHU3_GC08,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-0.0060501588218999,Wild Type,Ground control
+MHU3_GC09,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,0.2630737129801337,Nrf2KO,Ground control
+MHU3_GC10,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,0.9493888540451544,Wild Type,Ground control
+MHU3_GC11,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,-0.580019443960565,Nrf2KO,Ground control
+MHU3_GC12,brown adipose tissue,brown_adipose_mitochondrial_metabolism,mean,1.0587531352965556,Nrf2KO,Ground control
+MHU3_FL01,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-1.3863267369653365,Nrf2KO,Space Flight
+MHU3_FL02,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-1.574410555950157,Nrf2KO,Space Flight
+MHU3_FL03,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-0.6860886769788725,Wild Type,Space Flight
+MHU3_FL04,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-2.1261739336919137,Nrf2KO,Space Flight
+MHU3_FL05,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-0.551389013407827,Wild Type,Space Flight
+MHU3_FL06,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,0.5567850234620234,Wild Type,Space Flight
+MHU3_FL07,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-0.0119230571810928,Wild Type,Space Flight
+MHU3_FL08,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,0.0681055115151634,Wild Type,Space Flight
+MHU3_FL09,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-0.179940153461291,Nrf2KO,Space Flight
+MHU3_FL10,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-1.0520561281105358,Wild Type,Space Flight
+MHU3_FL11,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-0.5080382193463343,Nrf2KO,Space Flight
+MHU3_FL12,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-1.2698348835444473,Nrf2KO,Space Flight
+MHU3_GC01,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,1.2774949537612683,Nrf2KO,Ground control
+MHU3_GC02,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,1.0979192345454831,Nrf2KO,Ground control
+MHU3_GC03,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,1.5887674778060976,Wild Type,Ground control
+MHU3_GC04,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,0.4234914604131374,Nrf2KO,Ground control
+MHU3_GC05,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,0.7615275588014779,Wild Type,Ground control
+MHU3_GC06,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,1.0487295484856816,Wild Type,Ground control
+MHU3_GC07,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,0.3814276058124864,Wild Type,Ground control
+MHU3_GC08,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-0.0515321939211483,Wild Type,Ground control
+MHU3_GC09,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,0.516580081416011,Nrf2KO,Ground control
+MHU3_GC10,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,0.9769707574359968,Wild Type,Ground control
+MHU3_GC11,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,-0.4064414985741958,Nrf2KO,Ground control
+MHU3_GC12,brown adipose tissue,brown_adipose_mitochondrial_metabolism,rank,1.1063558376778653,Nrf2KO,Ground control
+MHU3_FL01,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-1.3430737874389522,Nrf2KO,Space Flight
+MHU3_FL02,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-1.4148870036346517,Nrf2KO,Space Flight
+MHU3_FL03,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-0.9318392871805636,Wild Type,Space Flight
+MHU3_FL04,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-1.2391847137265857,Nrf2KO,Space Flight
+MHU3_FL05,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-1.020312169323101,Wild Type,Space Flight
+MHU3_FL06,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-0.0969326623125437,Wild Type,Space Flight
+MHU3_FL07,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-0.2125505380310149,Wild Type,Space Flight
+MHU3_FL08,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-0.3725649506770201,Wild Type,Space Flight
+MHU3_FL09,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-0.4925852015071542,Nrf2KO,Space Flight
+MHU3_FL10,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-1.118024468911944,Wild Type,Space Flight
+MHU3_FL11,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-1.1708127856274886,Nrf2KO,Space Flight
+MHU3_FL12,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-1.359696362272924,Nrf2KO,Space Flight
+MHU3_GC01,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,0.8408861356119814,Nrf2KO,Ground control
+MHU3_GC02,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,0.9027236735779628,Nrf2KO,Ground control
+MHU3_GC03,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,1.0889632171246522,Wild Type,Ground control
+MHU3_GC04,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,1.0135712452765078,Nrf2KO,Ground control
+MHU3_GC05,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,1.281741930496038,Wild Type,Ground control
+MHU3_GC06,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,0.9542523213288052,Wild Type,Ground control
+MHU3_GC07,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,1.0072697961659265,Wild Type,Ground control
+MHU3_GC08,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,-0.0118840246587569,Wild Type,Ground control
+MHU3_GC09,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,1.1250365571864875,Nrf2KO,Ground control
+MHU3_GC10,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,1.027049350501655,Wild Type,Ground control
+MHU3_GC11,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,0.8931568712092035,Nrf2KO,Ground control
+MHU3_GC12,brown adipose tissue,brown_adipose_mitochondrial_respiration,mean,0.6496968568237887,Nrf2KO,Ground control
+MHU3_FL01,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-0.7011281182280026,Nrf2KO,Space Flight
+MHU3_FL02,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-1.4172970959991458,Nrf2KO,Space Flight
+MHU3_FL03,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-1.5238106948398695,Wild Type,Space Flight
+MHU3_FL04,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-1.2602619412126694,Nrf2KO,Space Flight
+MHU3_FL05,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-1.07192344443743,Wild Type,Space Flight
+MHU3_FL06,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,0.5161267376745338,Wild Type,Space Flight
+MHU3_FL07,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-0.3316557202350863,Wild Type,Space Flight
+MHU3_FL08,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-0.3575600849078791,Wild Type,Space Flight
+MHU3_FL09,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-0.5862121374712538,Nrf2KO,Space Flight
+MHU3_FL10,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-0.4851690255800726,Wild Type,Space Flight
+MHU3_FL11,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-1.1806002096863464,Nrf2KO,Space Flight
+MHU3_FL12,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-1.360143021562355,Nrf2KO,Space Flight
+MHU3_GC01,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,0.0513856306816342,Nrf2KO,Ground control
+MHU3_GC02,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,0.7085412835494849,Nrf2KO,Ground control
+MHU3_GC03,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,1.552801892017795,Wild Type,Ground control
+MHU3_GC04,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,1.419740341804362,Nrf2KO,Ground control
+MHU3_GC05,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,1.095765948015915,Wild Type,Ground control
+MHU3_GC06,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,0.7517152246707463,Wild Type,Ground control
+MHU3_GC07,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,0.7469062018294952,Wild Type,Ground control
+MHU3_GC08,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,-0.1580839627418251,Wild Type,Ground control
+MHU3_GC09,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,0.8721553246019467,Nrf2KO,Ground control
+MHU3_GC10,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,1.5299188093531435,Wild Type,Ground control
+MHU3_GC11,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,0.7067714201246783,Nrf2KO,Ground control
+MHU3_GC12,brown adipose tissue,brown_adipose_mitochondrial_respiration,rank,0.482016642577517,Nrf2KO,Ground control
+MHU3_FL01,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-1.270924336269546,Nrf2KO,Space Flight
+MHU3_FL02,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-1.46383651215871,Nrf2KO,Space Flight
+MHU3_FL03,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-0.6206284321360684,Wild Type,Space Flight
+MHU3_FL04,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-2.2088386981192896,Nrf2KO,Space Flight
+MHU3_FL05,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-0.500117937786023,Wild Type,Space Flight
+MHU3_FL06,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,0.5305610034395548,Wild Type,Space Flight
+MHU3_FL07,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,0.0269690426913328,Wild Type,Space Flight
+MHU3_FL08,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-0.1442862449113803,Wild Type,Space Flight
+MHU3_FL09,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-0.1528990129557844,Nrf2KO,Space Flight
+MHU3_FL10,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-0.9615693123461596,Wild Type,Space Flight
+MHU3_FL11,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-0.4751086266530769,Nrf2KO,Space Flight
+MHU3_FL12,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-1.1748634053554274,Nrf2KO,Space Flight
+MHU3_GC01,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,1.2204665642042438,Nrf2KO,Ground control
+MHU3_GC02,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,1.0582821262937872,Nrf2KO,Ground control
+MHU3_GC03,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,1.5258782423020003,Wild Type,Ground control
+MHU3_GC04,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,0.2003948988979555,Nrf2KO,Ground control
+MHU3_GC05,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,1.5506616362799828,Wild Type,Ground control
+MHU3_GC06,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,1.0175587441669622,Wild Type,Ground control
+MHU3_GC07,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,0.1571541608768855,Wild Type,Ground control
+MHU3_GC08,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-0.0060501588218999,Wild Type,Ground control
+MHU3_GC09,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,0.2630737129801337,Nrf2KO,Ground control
+MHU3_GC10,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,0.9493888540451544,Wild Type,Ground control
+MHU3_GC11,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,-0.580019443960565,Nrf2KO,Ground control
+MHU3_GC12,brown adipose tissue,brown_adipose_oxidative_metabolism,mean,1.0587531352965556,Nrf2KO,Ground control
+MHU3_FL01,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-1.3863267369653365,Nrf2KO,Space Flight
+MHU3_FL02,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-1.574410555950157,Nrf2KO,Space Flight
+MHU3_FL03,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-0.6860886769788725,Wild Type,Space Flight
+MHU3_FL04,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-2.1261739336919137,Nrf2KO,Space Flight
+MHU3_FL05,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-0.551389013407827,Wild Type,Space Flight
+MHU3_FL06,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,0.5567850234620234,Wild Type,Space Flight
+MHU3_FL07,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-0.0119230571810928,Wild Type,Space Flight
+MHU3_FL08,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,0.0681055115151634,Wild Type,Space Flight
+MHU3_FL09,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-0.179940153461291,Nrf2KO,Space Flight
+MHU3_FL10,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-1.0520561281105358,Wild Type,Space Flight
+MHU3_FL11,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-0.5080382193463343,Nrf2KO,Space Flight
+MHU3_FL12,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-1.2698348835444473,Nrf2KO,Space Flight
+MHU3_GC01,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,1.2774949537612683,Nrf2KO,Ground control
+MHU3_GC02,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,1.0979192345454831,Nrf2KO,Ground control
+MHU3_GC03,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,1.5887674778060976,Wild Type,Ground control
+MHU3_GC04,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,0.4234914604131374,Nrf2KO,Ground control
+MHU3_GC05,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,0.7615275588014779,Wild Type,Ground control
+MHU3_GC06,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,1.0487295484856816,Wild Type,Ground control
+MHU3_GC07,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,0.3814276058124864,Wild Type,Ground control
+MHU3_GC08,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-0.0515321939211483,Wild Type,Ground control
+MHU3_GC09,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,0.516580081416011,Nrf2KO,Ground control
+MHU3_GC10,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,0.9769707574359968,Wild Type,Ground control
+MHU3_GC11,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,-0.4064414985741958,Nrf2KO,Ground control
+MHU3_GC12,brown adipose tissue,brown_adipose_oxidative_metabolism,rank,1.1063558376778653,Nrf2KO,Ground control
+MHU3_FL01,brown adipose tissue,brown_adipose_thermogenesis,mean,0.9753057092576024,Nrf2KO,Space Flight
+MHU3_FL02,brown adipose tissue,brown_adipose_thermogenesis,mean,-1.254945235801426,Nrf2KO,Space Flight
+MHU3_FL03,brown adipose tissue,brown_adipose_thermogenesis,mean,-0.2172600710826905,Wild Type,Space Flight
+MHU3_FL04,brown adipose tissue,brown_adipose_thermogenesis,mean,0.2091722379068802,Nrf2KO,Space Flight
+MHU3_FL05,brown adipose tissue,brown_adipose_thermogenesis,mean,-0.3683461218633964,Wild Type,Space Flight
+MHU3_FL06,brown adipose tissue,brown_adipose_thermogenesis,mean,1.4725115280997456,Wild Type,Space Flight
+MHU3_FL07,brown adipose tissue,brown_adipose_thermogenesis,mean,-0.7518403941602138,Wild Type,Space Flight
+MHU3_FL08,brown adipose tissue,brown_adipose_thermogenesis,mean,1.455371335396347,Wild Type,Space Flight
+MHU3_FL09,brown adipose tissue,brown_adipose_thermogenesis,mean,0.3495141300882342,Nrf2KO,Space Flight
+MHU3_FL10,brown adipose tissue,brown_adipose_thermogenesis,mean,-0.321086043376732,Wild Type,Space Flight
+MHU3_FL11,brown adipose tissue,brown_adipose_thermogenesis,mean,1.336659360005095,Nrf2KO,Space Flight
+MHU3_FL12,brown adipose tissue,brown_adipose_thermogenesis,mean,-1.5423680338293786,Nrf2KO,Space Flight
+MHU3_GC01,brown adipose tissue,brown_adipose_thermogenesis,mean,-1.1117766263508564,Nrf2KO,Ground control
+MHU3_GC02,brown adipose tissue,brown_adipose_thermogenesis,mean,-0.646748447645134,Nrf2KO,Ground control
+MHU3_GC03,brown adipose tissue,brown_adipose_thermogenesis,mean,-0.5901898564131771,Wild Type,Ground control
+MHU3_GC04,brown adipose tissue,brown_adipose_thermogenesis,mean,-1.404023265634177,Nrf2KO,Ground control
+MHU3_GC05,brown adipose tissue,brown_adipose_thermogenesis,mean,-0.7208465416414866,Wild Type,Ground control
+MHU3_GC06,brown adipose tissue,brown_adipose_thermogenesis,mean,-1.1521371453120812,Wild Type,Ground control
+MHU3_GC07,brown adipose tissue,brown_adipose_thermogenesis,mean,0.7849495755801228,Wild Type,Ground control
+MHU3_GC08,brown adipose tissue,brown_adipose_thermogenesis,mean,0.2809807796691428,Wild Type,Ground control
+MHU3_GC09,brown adipose tissue,brown_adipose_thermogenesis,mean,0.2576862607753571,Nrf2KO,Ground control
+MHU3_GC10,brown adipose tissue,brown_adipose_thermogenesis,mean,1.4940462475707188,Wild Type,Ground control
+MHU3_GC11,brown adipose tissue,brown_adipose_thermogenesis,mean,-0.0144692297354278,Nrf2KO,Ground control
+MHU3_GC12,brown adipose tissue,brown_adipose_thermogenesis,mean,1.4798398484965034,Nrf2KO,Ground control
+MHU3_FL01,brown adipose tissue,brown_adipose_thermogenesis,rank,0.6763636605938382,Nrf2KO,Space Flight
+MHU3_FL02,brown adipose tissue,brown_adipose_thermogenesis,rank,-1.0583440010473577,Nrf2KO,Space Flight
+MHU3_FL03,brown adipose tissue,brown_adipose_thermogenesis,rank,-0.5489561468810621,Wild Type,Space Flight
+MHU3_FL04,brown adipose tissue,brown_adipose_thermogenesis,rank,0.156594355152623,Nrf2KO,Space Flight
+MHU3_FL05,brown adipose tissue,brown_adipose_thermogenesis,rank,-0.3374751351478684,Wild Type,Space Flight
+MHU3_FL06,brown adipose tissue,brown_adipose_thermogenesis,rank,1.645839917186706,Wild Type,Space Flight
+MHU3_FL07,brown adipose tissue,brown_adipose_thermogenesis,rank,-0.5762485144704915,Wild Type,Space Flight
+MHU3_FL08,brown adipose tissue,brown_adipose_thermogenesis,rank,1.601069286472924,Wild Type,Space Flight
+MHU3_FL09,brown adipose tissue,brown_adipose_thermogenesis,rank,-0.1007919809140907,Nrf2KO,Space Flight
+MHU3_FL10,brown adipose tissue,brown_adipose_thermogenesis,rank,0.0730948395772565,Wild Type,Space Flight
+MHU3_FL11,brown adipose tissue,brown_adipose_thermogenesis,rank,1.096050998087697,Nrf2KO,Space Flight
+MHU3_FL12,brown adipose tissue,brown_adipose_thermogenesis,rank,-1.270919892589091,Nrf2KO,Space Flight
+MHU3_GC01,brown adipose tissue,brown_adipose_thermogenesis,rank,-1.4747367456630092,Nrf2KO,Ground control
+MHU3_GC02,brown adipose tissue,brown_adipose_thermogenesis,rank,-1.1240865568198766,Nrf2KO,Ground control
+MHU3_GC03,brown adipose tissue,brown_adipose_thermogenesis,rank,-0.713098537077009,Wild Type,Ground control
+MHU3_GC04,brown adipose tissue,brown_adipose_thermogenesis,rank,-1.2661720956014255,Nrf2KO,Ground control
+MHU3_GC05,brown adipose tissue,brown_adipose_thermogenesis,rank,-0.3969271087479881,Wild Type,Ground control
+MHU3_GC06,brown adipose tissue,brown_adipose_thermogenesis,rank,-0.8203868048547,Wild Type,Ground control
+MHU3_GC07,brown adipose tissue,brown_adipose_thermogenesis,rank,0.7113400937482216,Wild Type,Ground control
+MHU3_GC08,brown adipose tissue,brown_adipose_thermogenesis,rank,-0.1432434571245038,Wild Type,Ground control
+MHU3_GC09,brown adipose tissue,brown_adipose_thermogenesis,rank,0.4558548671671075,Nrf2KO,Ground control
+MHU3_GC10,brown adipose tissue,brown_adipose_thermogenesis,rank,1.6713406632713317,Wild Type,Ground control
+MHU3_GC11,brown adipose tissue,brown_adipose_thermogenesis,rank,0.1244447025946795,Nrf2KO,Ground control
+MHU3_GC12,brown adipose tissue,brown_adipose_thermogenesis,rank,1.619393593085641,Nrf2KO,Ground control
+MHU3_FL01,white adipose tissue,white_adipose_insulin_lipid_storage,mean,0.0809856419603143,Nrf2KO,Space Flight
+MHU3_FL02,white adipose tissue,white_adipose_insulin_lipid_storage,mean,-0.3862526983331319,Nrf2KO,Space Flight
+MHU3_FL03,white adipose tissue,white_adipose_insulin_lipid_storage,mean,-2.446516113961149,Wild Type,Space Flight
+MHU3_FL04,white adipose tissue,white_adipose_insulin_lipid_storage,mean,-1.656187033242991,Nrf2KO,Space Flight
+MHU3_FL05,white adipose tissue,white_adipose_insulin_lipid_storage,mean,0.0088809737750191,Wild Type,Space Flight
+MHU3_FL06,white adipose tissue,white_adipose_insulin_lipid_storage,mean,-0.6694710519869982,Wild Type,Space Flight
+MHU3_FL07,white adipose tissue,white_adipose_insulin_lipid_storage,mean,0.3062310272250363,Wild Type,Space Flight
+MHU3_FL08,white adipose tissue,white_adipose_insulin_lipid_storage,mean,-0.5654015396207642,Wild Type,Space Flight
+MHU3_FL09,white adipose tissue,white_adipose_insulin_lipid_storage,mean,0.3684653252979369,Nrf2KO,Space Flight
+MHU3_FL10,white adipose tissue,white_adipose_insulin_lipid_storage,mean,-0.7472810107785539,Wild Type,Space Flight
+MHU3_FL11,white adipose tissue,white_adipose_insulin_lipid_storage,mean,-0.6434845602965289,Nrf2KO,Space Flight
+MHU3_FL12,white adipose tissue,white_adipose_insulin_lipid_storage,mean,-0.614989068335696,Nrf2KO,Space Flight
+MHU3_GC01,white adipose tissue,white_adipose_insulin_lipid_storage,mean,-1.0769291850680405,Nrf2KO,Ground control
+MHU3_GC02,white adipose tissue,white_adipose_insulin_lipid_storage,mean,1.4017329984261075,Nrf2KO,Ground control
+MHU3_GC03,white adipose tissue,white_adipose_insulin_lipid_storage,mean,1.7886657777189234,Wild Type,Ground control
+MHU3_GC04,white adipose tissue,white_adipose_insulin_lipid_storage,mean,0.8186642298936695,Nrf2KO,Ground control
+MHU3_GC05,white adipose tissue,white_adipose_insulin_lipid_storage,mean,0.5655389017435299,Wild Type,Ground control
+MHU3_GC06,white adipose tissue,white_adipose_insulin_lipid_storage,mean,0.1046311928379593,Wild Type,Ground control
+MHU3_GC07,white adipose tissue,white_adipose_insulin_lipid_storage,mean,0.5777901456937007,Wild Type,Ground control
+MHU3_GC08,white adipose tissue,white_adipose_insulin_lipid_storage,mean,1.6636151761927749,Wild Type,Ground control
+MHU3_GC09,white adipose tissue,white_adipose_insulin_lipid_storage,mean,0.5926847146683107,Nrf2KO,Ground control
+MHU3_GC10,white adipose tissue,white_adipose_insulin_lipid_storage,mean,0.6076128666855606,Wild Type,Ground control
+MHU3_GC11,white adipose tissue,white_adipose_insulin_lipid_storage,mean,0.5162279045314796,Nrf2KO,Ground control
+MHU3_GC12,white adipose tissue,white_adipose_insulin_lipid_storage,mean,-0.5952146150260503,Nrf2KO,Ground control
+MHU3_FL01,white adipose tissue,white_adipose_insulin_lipid_storage,rank,0.0756902017124794,Nrf2KO,Space Flight
+MHU3_FL02,white adipose tissue,white_adipose_insulin_lipid_storage,rank,-0.3907406440224717,Nrf2KO,Space Flight
+MHU3_FL03,white adipose tissue,white_adipose_insulin_lipid_storage,rank,-2.4553200493190235,Wild Type,Space Flight
+MHU3_FL04,white adipose tissue,white_adipose_insulin_lipid_storage,rank,-1.6450174665998971,Nrf2KO,Space Flight
+MHU3_FL05,white adipose tissue,white_adipose_insulin_lipid_storage,rank,-0.0041180363103443,Wild Type,Space Flight
+MHU3_FL06,white adipose tissue,white_adipose_insulin_lipid_storage,rank,-0.6731146087295516,Wild Type,Space Flight
+MHU3_FL07,white adipose tissue,white_adipose_insulin_lipid_storage,rank,0.3018631377546786,Wild Type,Space Flight
+MHU3_FL08,white adipose tissue,white_adipose_insulin_lipid_storage,rank,-0.5754323407642649,Wild Type,Space Flight
+MHU3_FL09,white adipose tissue,white_adipose_insulin_lipid_storage,rank,0.3703240448928471,Nrf2KO,Space Flight
+MHU3_FL10,white adipose tissue,white_adipose_insulin_lipid_storage,rank,-0.7585965121946286,Wild Type,Space Flight
+MHU3_FL11,white adipose tissue,white_adipose_insulin_lipid_storage,rank,-0.6343710121949441,Nrf2KO,Space Flight
+MHU3_FL12,white adipose tissue,white_adipose_insulin_lipid_storage,rank,-0.6181236975191888,Nrf2KO,Space Flight
+MHU3_GC01,white adipose tissue,white_adipose_insulin_lipid_storage,rank,-1.0716598490670295,Nrf2KO,Ground control
+MHU3_GC02,white adipose tissue,white_adipose_insulin_lipid_storage,rank,1.4078708151711616,Nrf2KO,Ground control
+MHU3_GC03,white adipose tissue,white_adipose_insulin_lipid_storage,rank,1.779376873697799,Wild Type,Ground control
+MHU3_GC04,white adipose tissue,white_adipose_insulin_lipid_storage,rank,0.8231261907715866,Nrf2KO,Ground control
+MHU3_GC05,white adipose tissue,white_adipose_insulin_lipid_storage,rank,0.5630104520305019,Wild Type,Ground control
+MHU3_GC06,white adipose tissue,white_adipose_insulin_lipid_storage,rank,0.1082641830282424,Wild Type,Ground control
+MHU3_GC07,white adipose tissue,white_adipose_insulin_lipid_storage,rank,0.5767780178242425,Wild Type,Ground control
+MHU3_GC08,white adipose tissue,white_adipose_insulin_lipid_storage,rank,1.653266764547722,Wild Type,Ground control
+MHU3_GC09,white adipose tissue,white_adipose_insulin_lipid_storage,rank,0.6115936921294607,Nrf2KO,Ground control
+MHU3_GC10,white adipose tissue,white_adipose_insulin_lipid_storage,rank,0.6073086860611574,Wild Type,Ground control
+MHU3_GC11,white adipose tissue,white_adipose_insulin_lipid_storage,rank,0.5313688562945461,Nrf2KO,Ground control
+MHU3_GC12,white adipose tissue,white_adipose_insulin_lipid_storage,rank,-0.5833476991960722,Nrf2KO,Ground control
+MHU3_FL01,white adipose tissue,white_adipose_insulin_response,mean,-0.0500098748731535,Nrf2KO,Space Flight
+MHU3_FL02,white adipose tissue,white_adipose_insulin_response,mean,0.2932022193691826,Nrf2KO,Space Flight
+MHU3_FL03,white adipose tissue,white_adipose_insulin_response,mean,-0.7732871464892705,Wild Type,Space Flight
+MHU3_FL04,white adipose tissue,white_adipose_insulin_response,mean,0.3594121368447047,Nrf2KO,Space Flight
+MHU3_FL05,white adipose tissue,white_adipose_insulin_response,mean,1.3596810784658158,Wild Type,Space Flight
+MHU3_FL06,white adipose tissue,white_adipose_insulin_response,mean,-0.8077324109114233,Wild Type,Space Flight
+MHU3_FL07,white adipose tissue,white_adipose_insulin_response,mean,0.3108801835225174,Wild Type,Space Flight
+MHU3_FL08,white adipose tissue,white_adipose_insulin_response,mean,-0.8049567014596654,Wild Type,Space Flight
+MHU3_FL09,white adipose tissue,white_adipose_insulin_response,mean,-0.974997901797694,Nrf2KO,Space Flight
+MHU3_FL10,white adipose tissue,white_adipose_insulin_response,mean,-1.6713712161950802,Wild Type,Space Flight
+MHU3_FL11,white adipose tissue,white_adipose_insulin_response,mean,-0.3216229647924197,Nrf2KO,Space Flight
+MHU3_FL12,white adipose tissue,white_adipose_insulin_response,mean,-0.5729203128502954,Nrf2KO,Space Flight
+MHU3_GC01,white adipose tissue,white_adipose_insulin_response,mean,0.5349890982798639,Nrf2KO,Ground control
+MHU3_GC02,white adipose tissue,white_adipose_insulin_response,mean,1.338383793444603,Nrf2KO,Ground control
+MHU3_GC03,white adipose tissue,white_adipose_insulin_response,mean,-0.2017328529248158,Wild Type,Ground control
+MHU3_GC04,white adipose tissue,white_adipose_insulin_response,mean,-1.341058758950881,Nrf2KO,Ground control
+MHU3_GC05,white adipose tissue,white_adipose_insulin_response,mean,1.2878243231670266,Wild Type,Ground control
+MHU3_GC06,white adipose tissue,white_adipose_insulin_response,mean,0.1243843126458133,Wild Type,Ground control
+MHU3_GC07,white adipose tissue,white_adipose_insulin_response,mean,0.2181235962325534,Wild Type,Ground control
+MHU3_GC08,white adipose tissue,white_adipose_insulin_response,mean,-2.08939015686895,Wild Type,Ground control
+MHU3_GC09,white adipose tissue,white_adipose_insulin_response,mean,1.6863231547218964,Nrf2KO,Ground control
+MHU3_GC10,white adipose tissue,white_adipose_insulin_response,mean,0.4376580050113325,Wild Type,Ground control
+MHU3_GC11,white adipose tissue,white_adipose_insulin_response,mean,1.2468698243233547,Nrf2KO,Ground control
+MHU3_GC12,white adipose tissue,white_adipose_insulin_response,mean,0.4113485720851291,Nrf2KO,Ground control
+MHU3_FL01,white adipose tissue,white_adipose_insulin_response,rank,-0.4462920171633218,Nrf2KO,Space Flight
+MHU3_FL02,white adipose tissue,white_adipose_insulin_response,rank,0.0769932760368447,Nrf2KO,Space Flight
+MHU3_FL03,white adipose tissue,white_adipose_insulin_response,rank,-1.2126279004629958,Wild Type,Space Flight
+MHU3_FL04,white adipose tissue,white_adipose_insulin_response,rank,0.0673152192283178,Nrf2KO,Space Flight
+MHU3_FL05,white adipose tissue,white_adipose_insulin_response,rank,0.9989287208782756,Wild Type,Space Flight
+MHU3_FL06,white adipose tissue,white_adipose_insulin_response,rank,-0.2161365664679121,Wild Type,Space Flight
+MHU3_FL07,white adipose tissue,white_adipose_insulin_response,rank,0.1676077691469795,Wild Type,Space Flight
+MHU3_FL08,white adipose tissue,white_adipose_insulin_response,rank,-0.8472745536864474,Wild Type,Space Flight
+MHU3_FL09,white adipose tissue,white_adipose_insulin_response,rank,-1.1250428267970822,Nrf2KO,Space Flight
+MHU3_FL10,white adipose tissue,white_adipose_insulin_response,rank,-1.021667239390939,Wild Type,Space Flight
+MHU3_FL11,white adipose tissue,white_adipose_insulin_response,rank,0.2302872617184072,Nrf2KO,Space Flight
+MHU3_FL12,white adipose tissue,white_adipose_insulin_response,rank,-0.6808441474060543,Nrf2KO,Space Flight
+MHU3_GC01,white adipose tissue,white_adipose_insulin_response,rank,0.7654489515007499,Nrf2KO,Ground control
+MHU3_GC02,white adipose tissue,white_adipose_insulin_response,rank,0.9540236096476608,Nrf2KO,Ground control
+MHU3_GC03,white adipose tissue,white_adipose_insulin_response,rank,-0.5154592929692499,Wild Type,Ground control
+MHU3_GC04,white adipose tissue,white_adipose_insulin_response,rank,-1.408360567385198,Nrf2KO,Ground control
+MHU3_GC05,white adipose tissue,white_adipose_insulin_response,rank,1.0262203048978344,Wild Type,Ground control
+MHU3_GC06,white adipose tissue,white_adipose_insulin_response,rank,0.0217666914785789,Wild Type,Ground control
+MHU3_GC07,white adipose tissue,white_adipose_insulin_response,rank,0.6364975574593787,Wild Type,Ground control
+MHU3_GC08,white adipose tissue,white_adipose_insulin_response,rank,-2.053197964656712,Wild Type,Ground control
+MHU3_GC09,white adipose tissue,white_adipose_insulin_response,rank,2.013382099365596,Nrf2KO,Ground control
+MHU3_GC10,white adipose tissue,white_adipose_insulin_response,rank,0.8761702108335342,Wild Type,Ground control
+MHU3_GC11,white adipose tissue,white_adipose_insulin_response,rank,1.5639020427134371,Nrf2KO,Ground control
+MHU3_GC12,white adipose tissue,white_adipose_insulin_response,rank,0.128359361480342,Nrf2KO,Ground control
+MHU3_FL01,white adipose tissue,white_adipose_lipolysis,mean,0.7642587338515034,Nrf2KO,Space Flight
+MHU3_FL02,white adipose tissue,white_adipose_lipolysis,mean,0.9459949023935,Nrf2KO,Space Flight
+MHU3_FL03,white adipose tissue,white_adipose_lipolysis,mean,-1.6148149074857494,Wild Type,Space Flight
+MHU3_FL04,white adipose tissue,white_adipose_lipolysis,mean,-0.7860609794358586,Nrf2KO,Space Flight
+MHU3_FL05,white adipose tissue,white_adipose_lipolysis,mean,0.2384637629425474,Wild Type,Space Flight
+MHU3_FL06,white adipose tissue,white_adipose_lipolysis,mean,-0.2357809462256045,Wild Type,Space Flight
+MHU3_FL07,white adipose tissue,white_adipose_lipolysis,mean,0.5801232738704358,Wild Type,Space Flight
+MHU3_FL08,white adipose tissue,white_adipose_lipolysis,mean,0.9094650304230052,Wild Type,Space Flight
+MHU3_FL09,white adipose tissue,white_adipose_lipolysis,mean,1.0543825346771896,Nrf2KO,Space Flight
+MHU3_FL10,white adipose tissue,white_adipose_lipolysis,mean,1.1761969331377675,Wild Type,Space Flight
+MHU3_FL11,white adipose tissue,white_adipose_lipolysis,mean,-0.3894267712191229,Nrf2KO,Space Flight
+MHU3_FL12,white adipose tissue,white_adipose_lipolysis,mean,-0.008162669060469,Nrf2KO,Space Flight
+MHU3_GC01,white adipose tissue,white_adipose_lipolysis,mean,-0.7937380037500336,Nrf2KO,Ground control
+MHU3_GC02,white adipose tissue,white_adipose_lipolysis,mean,-0.7744311531591325,Nrf2KO,Ground control
+MHU3_GC03,white adipose tissue,white_adipose_lipolysis,mean,0.5047439516720282,Wild Type,Ground control
+MHU3_GC04,white adipose tissue,white_adipose_lipolysis,mean,1.3981620789333726,Nrf2KO,Ground control
+MHU3_GC05,white adipose tissue,white_adipose_lipolysis,mean,-1.4134591071926743,Wild Type,Ground control
+MHU3_GC06,white adipose tissue,white_adipose_lipolysis,mean,1.6918523902969895,Wild Type,Ground control
+MHU3_GC07,white adipose tissue,white_adipose_lipolysis,mean,0.8965615917080203,Wild Type,Ground control
+MHU3_GC08,white adipose tissue,white_adipose_lipolysis,mean,-1.3861452404413868,Wild Type,Ground control
+MHU3_GC09,white adipose tissue,white_adipose_lipolysis,mean,-0.8490305635421391,Nrf2KO,Ground control
+MHU3_GC10,white adipose tissue,white_adipose_lipolysis,mean,0.0350841855578414,Wild Type,Ground control
+MHU3_GC11,white adipose tissue,white_adipose_lipolysis,mean,-1.578550902635747,Nrf2KO,Ground control
+MHU3_GC12,white adipose tissue,white_adipose_lipolysis,mean,-0.3656881253166044,Nrf2KO,Ground control
+MHU3_FL01,white adipose tissue,white_adipose_lipolysis,rank,0.7619364899663074,Nrf2KO,Space Flight
+MHU3_FL02,white adipose tissue,white_adipose_lipolysis,rank,0.9524836240763654,Nrf2KO,Space Flight
+MHU3_FL03,white adipose tissue,white_adipose_lipolysis,rank,-1.615365849882427,Wild Type,Space Flight
+MHU3_FL04,white adipose tissue,white_adipose_lipolysis,rank,-0.7644569547032866,Nrf2KO,Space Flight
+MHU3_FL05,white adipose tissue,white_adipose_lipolysis,rank,0.2326388952163002,Wild Type,Space Flight
+MHU3_FL06,white adipose tissue,white_adipose_lipolysis,rank,-0.2311266163742639,Wild Type,Space Flight
+MHU3_FL07,white adipose tissue,white_adipose_lipolysis,rank,0.5723975417510032,Wild Type,Space Flight
+MHU3_FL08,white adipose tissue,white_adipose_lipolysis,rank,0.8990497716539059,Wild Type,Space Flight
+MHU3_FL09,white adipose tissue,white_adipose_lipolysis,rank,1.0603595148158491,Nrf2KO,Space Flight
+MHU3_FL10,white adipose tissue,white_adipose_lipolysis,rank,1.1763008927134904,Wild Type,Space Flight
+MHU3_FL11,white adipose tissue,white_adipose_lipolysis,rank,-0.379329942904218,Nrf2KO,Space Flight
+MHU3_FL12,white adipose tissue,white_adipose_lipolysis,rank,-0.0002520464737357,Nrf2KO,Space Flight
+MHU3_GC01,white adipose tissue,white_adipose_lipolysis,rank,-0.802768018704312,Nrf2KO,Ground control
+MHU3_GC02,white adipose tissue,white_adipose_lipolysis,rank,-0.78562885849337,Nrf2KO,Ground control
+MHU3_GC03,white adipose tissue,white_adipose_lipolysis,rank,0.49980815732822,Wild Type,Ground control
+MHU3_GC04,white adipose tissue,white_adipose_lipolysis,rank,1.3970936036662909,Nrf2KO,Ground control
+MHU3_GC05,white adipose tissue,white_adipose_lipolysis,rank,-1.4137286709300765,Wild Type,Ground control
+MHU3_GC06,white adipose tissue,white_adipose_lipolysis,rank,1.681402025989153,Wild Type,Ground control
+MHU3_GC07,white adipose tissue,white_adipose_lipolysis,rank,0.906107072917246,Wild Type,Ground control
+MHU3_GC08,white adipose tissue,white_adipose_lipolysis,rank,-1.3854994658767157,Wild Type,Ground control
+MHU3_GC09,white adipose tissue,white_adipose_lipolysis,rank,-0.8501527557580593,Nrf2KO,Ground control
+MHU3_GC10,white adipose tissue,white_adipose_lipolysis,rank,0.043099947000996,Wild Type,Ground control
+MHU3_GC11,white adipose tissue,white_adipose_lipolysis,rank,-1.593185760197653,Nrf2KO,Ground control
+MHU3_GC12,white adipose tissue,white_adipose_lipolysis,rank,-0.3611825967984592,Nrf2KO,Ground control
+MHU3_FL01,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,0.3408008513552214,Nrf2KO,Space Flight
+MHU3_FL02,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-0.059379448944888,Nrf2KO,Space Flight
+MHU3_FL03,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-2.7091033527213857,Wild Type,Space Flight
+MHU3_FL04,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-1.563282703353179,Nrf2KO,Space Flight
+MHU3_FL05,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,0.7898339376018172,Wild Type,Space Flight
+MHU3_FL06,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-0.0461635205499145,Wild Type,Space Flight
+MHU3_FL07,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,0.2423072549978449,Wild Type,Space Flight
+MHU3_FL08,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-0.26891498305276,Wild Type,Space Flight
+MHU3_FL09,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,1.0309683599474706,Nrf2KO,Space Flight
+MHU3_FL10,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-0.643369424448,Wild Type,Space Flight
+MHU3_FL11,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-0.1705271186402764,Nrf2KO,Space Flight
+MHU3_FL12,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-0.4989804571676352,Nrf2KO,Space Flight
+MHU3_GC01,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-1.1474217057001437,Nrf2KO,Ground control
+MHU3_GC02,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,1.6495433903187644,Nrf2KO,Ground control
+MHU3_GC03,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,1.2311572854064323,Wild Type,Ground control
+MHU3_GC04,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,1.4752177358975782,Nrf2KO,Ground control
+MHU3_GC05,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,0.453923927151015,Wild Type,Ground control
+MHU3_GC06,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-0.6659538916842415,Wild Type,Ground control
+MHU3_GC07,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,0.0571922295034054,Wild Type,Ground control
+MHU3_GC08,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,1.0577772885631247,Wild Type,Ground control
+MHU3_GC09,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-0.727139389887479,Nrf2KO,Ground control
+MHU3_GC10,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,0.6035840529097541,Wild Type,Ground control
+MHU3_GC11,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,0.0049610763514626,Nrf2KO,Ground control
+MHU3_GC12,white adipose tissue,white_adipose_mitochondrial_metabolism,mean,-0.4370313938539503,Nrf2KO,Ground control
+MHU3_FL01,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,-0.1213731317993958,Nrf2KO,Space Flight
+MHU3_FL02,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,-0.8332729056674073,Nrf2KO,Space Flight
+MHU3_FL03,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,-2.551167741143217,Wild Type,Space Flight
+MHU3_FL04,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,-1.1562781138473286,Nrf2KO,Space Flight
+MHU3_FL05,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,0.7959414505553322,Wild Type,Space Flight
+MHU3_FL06,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,0.5209323238827895,Wild Type,Space Flight
+MHU3_FL07,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,0.364103022465921,Wild Type,Space Flight
+MHU3_FL08,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,-0.5923802919026363,Wild Type,Space Flight
+MHU3_FL09,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,1.4275670764050128,Nrf2KO,Space Flight
+MHU3_FL10,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,-0.500822854547477,Wild Type,Space Flight
+MHU3_FL11,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,0.412028934263578,Nrf2KO,Space Flight
+MHU3_FL12,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,-0.2657823945805674,Nrf2KO,Space Flight
+MHU3_GC01,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,-0.8397846547373751,Nrf2KO,Ground control
+MHU3_GC02,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,1.543894421321816,Nrf2KO,Ground control
+MHU3_GC03,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,0.6651310775345703,Wild Type,Ground control
+MHU3_GC04,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,1.7803803773106686,Nrf2KO,Ground control
+MHU3_GC05,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,0.0639450717988535,Wild Type,Ground control
+MHU3_GC06,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,-1.3460871788731563,Wild Type,Ground control
+MHU3_GC07,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,0.1540991149578574,Wild Type,Ground control
+MHU3_GC08,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,0.5886741617296882,Wild Type,Ground control
+MHU3_GC09,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,-0.5681015723096369,Nrf2KO,Ground control
+MHU3_GC10,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,0.6125318630638495,Wild Type,Ground control
+MHU3_GC11,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,0.6051079077663709,Nrf2KO,Ground control
+MHU3_GC12,white adipose tissue,white_adipose_mitochondrial_metabolism,rank,-0.7592859636477146,Nrf2KO,Ground control
+MHU3_FL01,pooled_primary_6,apoptosis,mean,0.2967082564833233,Nrf2KO,Space Flight
+MHU3_FL01,pooled_primary_6,apoptosis,rank,0.3761997583206088,Nrf2KO,Space Flight
+MHU3_FL01,pooled_primary_6,autophagy,mean,0.2470150382465354,Nrf2KO,Space Flight
+MHU3_FL01,pooled_primary_6,autophagy,rank,0.0610987814108452,Nrf2KO,Space Flight
+MHU3_FL01,pooled_primary_6,dna_damage_response,mean,0.5085749603789463,Nrf2KO,Space Flight
+MHU3_FL01,pooled_primary_6,dna_damage_response,rank,0.4940440594198021,Nrf2KO,Space Flight
+MHU3_FL01,pooled_primary_6,ecm_repair,mean,0.4211577058506584,Nrf2KO,Space Flight
+MHU3_FL01,pooled_primary_6,ecm_repair,rank,0.6796578460365263,Nrf2KO,Space Flight
+MHU3_FL01,pooled_primary_6,oxidative_stress,mean,-0.2777234118675731,Nrf2KO,Space Flight
+MHU3_FL01,pooled_primary_6,oxidative_stress,rank,-0.1838597869462962,Nrf2KO,Space Flight
+MHU3_FL01,pooled_primary_6,tissue_remodeling,mean,0.3806566101050384,Nrf2KO,Space Flight
+MHU3_FL01,pooled_primary_6,tissue_remodeling,rank,0.7689844530374867,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,apoptosis,mean,0.3647638723200981,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,apoptosis,rank,0.4887530714392188,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,autophagy,mean,0.1638000205553521,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,autophagy,rank,0.2056771876004306,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,dna_damage_response,mean,0.2756664191108997,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,dna_damage_response,rank,0.1949846012254545,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,ecm_repair,mean,0.2683319711116773,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,ecm_repair,rank,-0.0081928950145944,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,oxidative_stress,mean,-0.9488850156405854,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,oxidative_stress,rank,-0.6809216749445124,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,tissue_remodeling,mean,0.5478957105613632,Nrf2KO,Space Flight
+MHU3_FL02,pooled_primary_6,tissue_remodeling,rank,0.3474327993521052,Nrf2KO,Space Flight
+MHU3_FL03,pooled_primary_6,apoptosis,mean,-0.0388280311175203,Wild Type,Space Flight
+MHU3_FL03,pooled_primary_6,apoptosis,rank,-0.0859382280351129,Wild Type,Space Flight
+MHU3_FL03,pooled_primary_6,autophagy,mean,0.2846750765331483,Wild Type,Space Flight
+MHU3_FL03,pooled_primary_6,autophagy,rank,-0.0085789852535342,Wild Type,Space Flight
+MHU3_FL03,pooled_primary_6,dna_damage_response,mean,0.1752957506615161,Wild Type,Space Flight
+MHU3_FL03,pooled_primary_6,dna_damage_response,rank,0.0712897943139314,Wild Type,Space Flight
+MHU3_FL03,pooled_primary_6,ecm_repair,mean,0.2905548693340738,Wild Type,Space Flight
+MHU3_FL03,pooled_primary_6,ecm_repair,rank,-0.0048087764731818,Wild Type,Space Flight
+MHU3_FL03,pooled_primary_6,oxidative_stress,mean,0.1683657023393985,Wild Type,Space Flight
+MHU3_FL03,pooled_primary_6,oxidative_stress,rank,0.4772780551009785,Wild Type,Space Flight
+MHU3_FL03,pooled_primary_6,tissue_remodeling,mean,0.5551190580436829,Wild Type,Space Flight
+MHU3_FL03,pooled_primary_6,tissue_remodeling,rank,0.3472247686362804,Wild Type,Space Flight
+MHU3_FL04,pooled_primary_6,apoptosis,mean,0.3823445852905999,Nrf2KO,Space Flight
+MHU3_FL04,pooled_primary_6,apoptosis,rank,0.423254417703675,Nrf2KO,Space Flight
+MHU3_FL04,pooled_primary_6,autophagy,mean,-0.5261720420415646,Nrf2KO,Space Flight
+MHU3_FL04,pooled_primary_6,autophagy,rank,-0.4412033845265408,Nrf2KO,Space Flight
+MHU3_FL04,pooled_primary_6,dna_damage_response,mean,-0.5313252492028371,Nrf2KO,Space Flight
+MHU3_FL04,pooled_primary_6,dna_damage_response,rank,-0.4599295496534739,Nrf2KO,Space Flight
+MHU3_FL04,pooled_primary_6,ecm_repair,mean,0.4576070072049442,Nrf2KO,Space Flight
+MHU3_FL04,pooled_primary_6,ecm_repair,rank,0.6851063164477184,Nrf2KO,Space Flight
+MHU3_FL04,pooled_primary_6,oxidative_stress,mean,-0.5014007680412157,Nrf2KO,Space Flight
+MHU3_FL04,pooled_primary_6,oxidative_stress,rank,-0.1842126291585538,Nrf2KO,Space Flight
+MHU3_FL04,pooled_primary_6,tissue_remodeling,mean,0.6540528408001411,Nrf2KO,Space Flight
+MHU3_FL04,pooled_primary_6,tissue_remodeling,rank,0.9164425575037908,Nrf2KO,Space Flight
+MHU3_FL05,pooled_primary_6,apoptosis,mean,0.3037948968610796,Wild Type,Space Flight
+MHU3_FL05,pooled_primary_6,apoptosis,rank,0.3550266510409099,Wild Type,Space Flight
+MHU3_FL05,pooled_primary_6,autophagy,mean,0.0761913681472754,Wild Type,Space Flight
+MHU3_FL05,pooled_primary_6,autophagy,rank,0.1858090998160582,Wild Type,Space Flight
+MHU3_FL05,pooled_primary_6,dna_damage_response,mean,0.694925212117156,Wild Type,Space Flight
+MHU3_FL05,pooled_primary_6,dna_damage_response,rank,0.7187556167697485,Wild Type,Space Flight
+MHU3_FL05,pooled_primary_6,ecm_repair,mean,-0.2966789975845094,Wild Type,Space Flight
+MHU3_FL05,pooled_primary_6,ecm_repair,rank,-0.0083798290583491,Wild Type,Space Flight
+MHU3_FL05,pooled_primary_6,oxidative_stress,mean,0.3841201852015877,Wild Type,Space Flight
+MHU3_FL05,pooled_primary_6,oxidative_stress,rank,0.2206599575608143,Wild Type,Space Flight
+MHU3_FL05,pooled_primary_6,tissue_remodeling,mean,-0.16646632013657,Wild Type,Space Flight
+MHU3_FL05,pooled_primary_6,tissue_remodeling,rank,-0.0038510353438148,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,apoptosis,mean,-0.6682292552267007,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,apoptosis,rank,-0.4737149537711648,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,autophagy,mean,-0.2313027297007302,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,autophagy,rank,0.1655324196433405,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,dna_damage_response,mean,0.8712259541261331,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,dna_damage_response,rank,0.8524239130732151,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,ecm_repair,mean,0.0181225122963201,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,ecm_repair,rank,-0.0622633530990282,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,oxidative_stress,mean,0.0238421654556415,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,oxidative_stress,rank,-0.1147127153522368,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,tissue_remodeling,mean,-0.2371635119959163,Wild Type,Space Flight
+MHU3_FL06,pooled_primary_6,tissue_remodeling,rank,-0.3412516659223087,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,apoptosis,mean,-0.2773012316199793,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,apoptosis,rank,-0.3720703011448525,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,autophagy,mean,-0.5211289961007725,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,autophagy,rank,-0.4624360843579171,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,dna_damage_response,mean,0.1689783749559363,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,dna_damage_response,rank,0.0135806777590946,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,ecm_repair,mean,-0.845718181513705,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,ecm_repair,rank,-0.6290588836870518,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,oxidative_stress,mean,0.3948861516539619,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,oxidative_stress,rank,0.2959998118318489,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,tissue_remodeling,mean,-0.6699385572164287,Wild Type,Space Flight
+MHU3_FL07,pooled_primary_6,tissue_remodeling,rank,-0.3815105982140214,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,apoptosis,mean,0.6575869035849465,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,apoptosis,rank,0.5296272497230153,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,autophagy,mean,0.1418893632566992,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,autophagy,rank,0.3364050778312708,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,dna_damage_response,mean,0.1288194223744987,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,dna_damage_response,rank,0.2403934474164157,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,ecm_repair,mean,0.5998853309705439,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,ecm_repair,rank,0.6156682284800559,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,oxidative_stress,mean,0.3611202438445366,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,oxidative_stress,rank,0.2969271698358597,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,tissue_remodeling,mean,0.1655123225959548,Wild Type,Space Flight
+MHU3_FL08,pooled_primary_6,tissue_remodeling,rank,0.2390873294537558,Wild Type,Space Flight
+MHU3_FL09,pooled_primary_6,apoptosis,mean,-0.279460682483497,Nrf2KO,Space Flight
+MHU3_FL09,pooled_primary_6,apoptosis,rank,0.1821801601032328,Nrf2KO,Space Flight
+MHU3_FL09,pooled_primary_6,autophagy,mean,-0.3724865320134832,Nrf2KO,Space Flight
+MHU3_FL09,pooled_primary_6,autophagy,rank,-0.6309179432035911,Nrf2KO,Space Flight
+MHU3_FL09,pooled_primary_6,dna_damage_response,mean,0.4185489535397573,Nrf2KO,Space Flight
+MHU3_FL09,pooled_primary_6,dna_damage_response,rank,0.48749689854137,Nrf2KO,Space Flight
+MHU3_FL09,pooled_primary_6,ecm_repair,mean,0.4504080428168719,Nrf2KO,Space Flight
+MHU3_FL09,pooled_primary_6,ecm_repair,rank,0.6267366121063117,Nrf2KO,Space Flight
+MHU3_FL09,pooled_primary_6,oxidative_stress,mean,0.0431997942342739,Nrf2KO,Space Flight
+MHU3_FL09,pooled_primary_6,oxidative_stress,rank,-0.0086511957528718,Nrf2KO,Space Flight
+MHU3_FL09,pooled_primary_6,tissue_remodeling,mean,0.6632140380687064,Nrf2KO,Space Flight
+MHU3_FL09,pooled_primary_6,tissue_remodeling,rank,0.7549304068032922,Nrf2KO,Space Flight
+MHU3_FL10,pooled_primary_6,apoptosis,mean,0.1127334226637803,Wild Type,Space Flight
+MHU3_FL10,pooled_primary_6,apoptosis,rank,0.1364784526443289,Wild Type,Space Flight
+MHU3_FL10,pooled_primary_6,autophagy,mean,0.3348607678615505,Wild Type,Space Flight
+MHU3_FL10,pooled_primary_6,autophagy,rank,0.4169996059167291,Wild Type,Space Flight
+MHU3_FL10,pooled_primary_6,dna_damage_response,mean,-0.491084678956135,Wild Type,Space Flight
+MHU3_FL10,pooled_primary_6,dna_damage_response,rank,-0.2897504586346656,Wild Type,Space Flight
+MHU3_FL10,pooled_primary_6,ecm_repair,mean,-0.0815004739007107,Wild Type,Space Flight
+MHU3_FL10,pooled_primary_6,ecm_repair,rank,-0.0763197526721193,Wild Type,Space Flight
+MHU3_FL10,pooled_primary_6,oxidative_stress,mean,0.1511152162067856,Wild Type,Space Flight
+MHU3_FL10,pooled_primary_6,oxidative_stress,rank,-0.0058314266793876,Wild Type,Space Flight
+MHU3_FL10,pooled_primary_6,tissue_remodeling,mean,-0.0026623884361734,Wild Type,Space Flight
+MHU3_FL10,pooled_primary_6,tissue_remodeling,rank,0.0942845133027832,Wild Type,Space Flight
+MHU3_FL11,pooled_primary_6,apoptosis,mean,-0.0389611143037457,Nrf2KO,Space Flight
+MHU3_FL11,pooled_primary_6,apoptosis,rank,0.1921726669097433,Nrf2KO,Space Flight
+MHU3_FL11,pooled_primary_6,autophagy,mean,-0.5089886777106173,Nrf2KO,Space Flight
+MHU3_FL11,pooled_primary_6,autophagy,rank,-0.4398245584346703,Nrf2KO,Space Flight
+MHU3_FL11,pooled_primary_6,dna_damage_response,mean,-0.0808388507909555,Nrf2KO,Space Flight
+MHU3_FL11,pooled_primary_6,dna_damage_response,rank,0.0440102452489148,Nrf2KO,Space Flight
+MHU3_FL11,pooled_primary_6,ecm_repair,mean,0.6596666960114119,Nrf2KO,Space Flight
+MHU3_FL11,pooled_primary_6,ecm_repair,rank,0.4834634743036674,Nrf2KO,Space Flight
+MHU3_FL11,pooled_primary_6,oxidative_stress,mean,-0.0636390521352976,Nrf2KO,Space Flight
+MHU3_FL11,pooled_primary_6,oxidative_stress,rank,0.1059128082906882,Nrf2KO,Space Flight
+MHU3_FL11,pooled_primary_6,tissue_remodeling,mean,0.6130793571774132,Nrf2KO,Space Flight
+MHU3_FL11,pooled_primary_6,tissue_remodeling,rank,0.3861313408395097,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,apoptosis,mean,0.1888101137517672,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,apoptosis,rank,0.4574190960728985,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,autophagy,mean,-0.6031174588581126,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,autophagy,rank,-0.5943367995982993,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,dna_damage_response,mean,-0.0257172674683465,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,dna_damage_response,rank,0.0547418662244397,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,ecm_repair,mean,0.2307427201494163,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,ecm_repair,rank,0.275139359103258,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,oxidative_stress,mean,-0.6057144326425754,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,oxidative_stress,rank,-0.7024457430230483,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,tissue_remodeling,mean,0.1028955631901773,Nrf2KO,Space Flight
+MHU3_FL12,pooled_primary_6,tissue_remodeling,rank,0.209584638473978,Nrf2KO,Space Flight
+MHU3_GC01,pooled_primary_6,apoptosis,mean,0.0339777577644801,Nrf2KO,Ground control
+MHU3_GC01,pooled_primary_6,apoptosis,rank,-0.2723560403227272,Nrf2KO,Ground control
+MHU3_GC01,pooled_primary_6,autophagy,mean,0.6829918483790229,Nrf2KO,Ground control
+MHU3_GC01,pooled_primary_6,autophagy,rank,0.7339990308067929,Nrf2KO,Ground control
+MHU3_GC01,pooled_primary_6,dna_damage_response,mean,0.2723183765388653,Nrf2KO,Ground control
+MHU3_GC01,pooled_primary_6,dna_damage_response,rank,0.3001634759930588,Nrf2KO,Ground control
+MHU3_GC01,pooled_primary_6,ecm_repair,mean,-0.044356908548483,Nrf2KO,Ground control
+MHU3_GC01,pooled_primary_6,ecm_repair,rank,-0.244025158301249,Nrf2KO,Ground control
+MHU3_GC01,pooled_primary_6,oxidative_stress,mean,-0.8507814583716119,Nrf2KO,Ground control
+MHU3_GC01,pooled_primary_6,oxidative_stress,rank,-0.7644620947557353,Nrf2KO,Ground control
+MHU3_GC01,pooled_primary_6,tissue_remodeling,mean,-0.2400150546595925,Nrf2KO,Ground control
+MHU3_GC01,pooled_primary_6,tissue_remodeling,rank,-0.4135649581319,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,apoptosis,mean,-0.2945417801629577,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,apoptosis,rank,-0.1548361932900029,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,autophagy,mean,-0.1094237667822682,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,autophagy,rank,-0.5035988776464331,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,dna_damage_response,mean,-0.2853767239601277,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,dna_damage_response,rank,-0.6848276105923506,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,ecm_repair,mean,-0.1629070725790085,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,ecm_repair,rank,-0.223207532618763,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,oxidative_stress,mean,0.0108941557971414,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,oxidative_stress,rank,-0.0811087653183233,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,tissue_remodeling,mean,-0.3437318685043181,Nrf2KO,Ground control
+MHU3_GC02,pooled_primary_6,tissue_remodeling,rank,-0.2589779131402849,Nrf2KO,Ground control
+MHU3_GC03,pooled_primary_6,apoptosis,mean,-0.3726050474522426,Wild Type,Ground control
+MHU3_GC03,pooled_primary_6,apoptosis,rank,-0.6836628650377484,Wild Type,Ground control
+MHU3_GC03,pooled_primary_6,autophagy,mean,-0.0066166202238911,Wild Type,Ground control
+MHU3_GC03,pooled_primary_6,autophagy,rank,-0.0801809155457978,Wild Type,Ground control
+MHU3_GC03,pooled_primary_6,dna_damage_response,mean,0.170673944288491,Wild Type,Ground control
+MHU3_GC03,pooled_primary_6,dna_damage_response,rank,0.0249681380845825,Wild Type,Ground control
+MHU3_GC03,pooled_primary_6,ecm_repair,mean,-0.4041978897664511,Wild Type,Ground control
+MHU3_GC03,pooled_primary_6,ecm_repair,rank,-0.4680884080535583,Wild Type,Ground control
+MHU3_GC03,pooled_primary_6,oxidative_stress,mean,0.0242932374568914,Wild Type,Ground control
+MHU3_GC03,pooled_primary_6,oxidative_stress,rank,0.0153722946441032,Wild Type,Ground control
+MHU3_GC03,pooled_primary_6,tissue_remodeling,mean,-0.3541726401278157,Wild Type,Ground control
+MHU3_GC03,pooled_primary_6,tissue_remodeling,rank,-0.2663989373473284,Wild Type,Ground control
+MHU3_GC04,pooled_primary_6,apoptosis,mean,-0.184170784269777,Nrf2KO,Ground control
+MHU3_GC04,pooled_primary_6,apoptosis,rank,-0.239644891001369,Nrf2KO,Ground control
+MHU3_GC04,pooled_primary_6,autophagy,mean,0.0480820920835458,Nrf2KO,Ground control
+MHU3_GC04,pooled_primary_6,autophagy,rank,0.2165929494805764,Nrf2KO,Ground control
+MHU3_GC04,pooled_primary_6,dna_damage_response,mean,-0.2561434911593065,Nrf2KO,Ground control
+MHU3_GC04,pooled_primary_6,dna_damage_response,rank,-0.2368686202068347,Nrf2KO,Ground control
+MHU3_GC04,pooled_primary_6,ecm_repair,mean,0.1594998455423507,Nrf2KO,Ground control
+MHU3_GC04,pooled_primary_6,ecm_repair,rank,0.0333053397443214,Nrf2KO,Ground control
+MHU3_GC04,pooled_primary_6,oxidative_stress,mean,-0.2382201618131934,Nrf2KO,Ground control
+MHU3_GC04,pooled_primary_6,oxidative_stress,rank,0.0372773377887273,Nrf2KO,Ground control
+MHU3_GC04,pooled_primary_6,tissue_remodeling,mean,-0.1984214759672962,Nrf2KO,Ground control
+MHU3_GC04,pooled_primary_6,tissue_remodeling,rank,-0.2180434264858503,Nrf2KO,Ground control
+MHU3_GC05,pooled_primary_6,apoptosis,mean,-0.2121085797314002,Wild Type,Ground control
+MHU3_GC05,pooled_primary_6,apoptosis,rank,-0.1449183720718433,Wild Type,Ground control
+MHU3_GC05,pooled_primary_6,autophagy,mean,0.6006779522945406,Wild Type,Ground control
+MHU3_GC05,pooled_primary_6,autophagy,rank,0.2351128945209667,Wild Type,Ground control
+MHU3_GC05,pooled_primary_6,dna_damage_response,mean,-0.5707280755993559,Wild Type,Ground control
+MHU3_GC05,pooled_primary_6,dna_damage_response,rank,-0.7124061901775018,Wild Type,Ground control
+MHU3_GC05,pooled_primary_6,ecm_repair,mean,-0.1878366022940792,Wild Type,Ground control
+MHU3_GC05,pooled_primary_6,ecm_repair,rank,-0.1944943125934097,Wild Type,Ground control
+MHU3_GC05,pooled_primary_6,oxidative_stress,mean,0.6132647575540453,Wild Type,Ground control
+MHU3_GC05,pooled_primary_6,oxidative_stress,rank,0.3294668883601772,Wild Type,Ground control
+MHU3_GC05,pooled_primary_6,tissue_remodeling,mean,-0.236588892112916,Wild Type,Ground control
+MHU3_GC05,pooled_primary_6,tissue_remodeling,rank,-0.3274471343025529,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,apoptosis,mean,-0.3024776451927815,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,apoptosis,rank,-0.4181919371511804,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,autophagy,mean,0.4537193169104968,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,autophagy,rank,0.5542454000469363,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,dna_damage_response,mean,0.3421584474237551,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,dna_damage_response,rank,0.2981563920106496,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,ecm_repair,mean,-0.978407544884152,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,ecm_repair,rank,-0.9597363624972997,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,oxidative_stress,mean,0.3247813533022276,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,oxidative_stress,rank,0.0420728792071951,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,tissue_remodeling,mean,-1.0227645971186252,Wild Type,Ground control
+MHU3_GC06,pooled_primary_6,tissue_remodeling,rank,-1.0075333832515057,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,apoptosis,mean,0.180872165516338,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,apoptosis,rank,-0.1034934692256539,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,autophagy,mean,0.2194714006351905,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,autophagy,rank,0.0866394968732972,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,dna_damage_response,mean,-0.0396734039672903,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,dna_damage_response,rank,-0.0278302239259818,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,ecm_repair,mean,-0.1161863882663541,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,ecm_repair,rank,-0.1501073419503184,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,oxidative_stress,mean,0.4604095526214157,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,oxidative_stress,rank,0.3943750781170731,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,tissue_remodeling,mean,0.2243223460184321,Wild Type,Ground control
+MHU3_GC07,pooled_primary_6,tissue_remodeling,rank,0.0379331951386122,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,apoptosis,mean,-0.2076470775131766,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,apoptosis,rank,-0.3533426082051976,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,autophagy,mean,-0.7939781081491434,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,autophagy,rank,-0.6262474299915749,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,dna_damage_response,mean,-1.0024172029419394,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,dna_damage_response,rank,-0.8763877824647603,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,ecm_repair,mean,-0.4047272801316412,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,ecm_repair,rank,-0.3998647145377865,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,oxidative_stress,mean,0.1783862561627377,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,oxidative_stress,rank,0.0037026248443026,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,tissue_remodeling,mean,-0.0348417891870367,Wild Type,Ground control
+MHU3_GC08,pooled_primary_6,tissue_remodeling,rank,-0.2192484116112278,Wild Type,Ground control
+MHU3_GC09,pooled_primary_6,apoptosis,mean,0.173357047698911,Nrf2KO,Ground control
+MHU3_GC09,pooled_primary_6,apoptosis,rank,-0.0031393688778619,Nrf2KO,Ground control
+MHU3_GC09,pooled_primary_6,autophagy,mean,-0.1706544875470189,Nrf2KO,Ground control
+MHU3_GC09,pooled_primary_6,autophagy,rank,-0.0934745997525968,Nrf2KO,Ground control
+MHU3_GC09,pooled_primary_6,dna_damage_response,mean,-0.0493185044924393,Nrf2KO,Ground control
+MHU3_GC09,pooled_primary_6,dna_damage_response,rank,0.1207589430996898,Nrf2KO,Ground control
+MHU3_GC09,pooled_primary_6,ecm_repair,mean,0.0578141711756449,Nrf2KO,Ground control
+MHU3_GC09,pooled_primary_6,ecm_repair,rank,-0.0370932479230109,Nrf2KO,Ground control
+MHU3_GC09,pooled_primary_6,oxidative_stress,mean,-0.2875035141908431,Nrf2KO,Ground control
+MHU3_GC09,pooled_primary_6,oxidative_stress,rank,0.1077669348785177,Nrf2KO,Ground control
+MHU3_GC09,pooled_primary_6,tissue_remodeling,mean,-0.2716530381433283,Nrf2KO,Ground control
+MHU3_GC09,pooled_primary_6,tissue_remodeling,rank,-0.3426043148856947,Nrf2KO,Ground control
+MHU3_GC10,pooled_primary_6,apoptosis,mean,-0.018486708031442,Wild Type,Ground control
+MHU3_GC10,pooled_primary_6,apoptosis,rank,0.0244477504667059,Wild Type,Ground control
+MHU3_GC10,pooled_primary_6,autophagy,mean,0.3163283755165402,Wild Type,Ground control
+MHU3_GC10,pooled_primary_6,autophagy,rank,0.3546463307276591,Wild Type,Ground control
+MHU3_GC10,pooled_primary_6,dna_damage_response,mean,-0.012853050586831,Wild Type,Ground control
+MHU3_GC10,pooled_primary_6,dna_damage_response,rank,0.0837349573836694,Wild Type,Ground control
+MHU3_GC10,pooled_primary_6,ecm_repair,mean,-0.1064332297562861,Wild Type,Ground control
+MHU3_GC10,pooled_primary_6,ecm_repair,rank,-0.0551485809426148,Wild Type,Ground control
+MHU3_GC10,pooled_primary_6,oxidative_stress,mean,0.5815912757055804,Wild Type,Ground control
+MHU3_GC10,pooled_primary_6,oxidative_stress,rank,0.420080510155951,Wild Type,Ground control
+MHU3_GC10,pooled_primary_6,tissue_remodeling,mean,-0.340610010500785,Wild Type,Ground control
+MHU3_GC10,pooled_primary_6,tissue_remodeling,rank,-0.3211618431005932,Wild Type,Ground control
+MHU3_GC11,pooled_primary_6,apoptosis,mean,-0.1199171598190888,Nrf2KO,Ground control
+MHU3_GC11,pooled_primary_6,apoptosis,rank,-0.2348194047205929,Nrf2KO,Ground control
+MHU3_GC11,pooled_primary_6,autophagy,mean,0.4372585615557319,Nrf2KO,Ground control
+MHU3_GC11,pooled_primary_6,autophagy,rank,0.4117744096372175,Nrf2KO,Ground control
+MHU3_GC11,pooled_primary_6,dna_damage_response,mean,-0.3053126357400568,Nrf2KO,Ground control
+MHU3_GC11,pooled_primary_6,dna_damage_response,rank,-0.4369129327354052,Nrf2KO,Ground control
+MHU3_GC11,pooled_primary_6,ecm_repair,mean,-0.2208554674361293,Nrf2KO,Ground control
+MHU3_GC11,pooled_primary_6,ecm_repair,rank,-0.0669154926736663,Nrf2KO,Ground control
+MHU3_GC11,pooled_primary_6,oxidative_stress,mean,0.0791005461885033,Nrf2KO,Ground control
+MHU3_GC11,pooled_primary_6,oxidative_stress,rank,0.1201538223379227,Nrf2KO,Ground control
+MHU3_GC11,pooled_primary_6,tissue_remodeling,mean,-0.1458610987679897,Nrf2KO,Ground control
+MHU3_GC11,pooled_primary_6,tissue_remodeling,rank,-0.327262615372879,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,apoptosis,mean,0.3197860749888202,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,apoptosis,rank,0.3745693584312249,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,autophagy,mean,-0.1630917628481213,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,autophagy,rank,-0.0837331060012183,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,dna_damage_response,mean,-0.3763966806500516,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,dna_damage_response,rank,-0.2745896581735257,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,ecm_repair,mean,0.2360151641975225,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,ecm_repair,rank,0.1886274658740176,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,oxidative_stress,mean,-0.0255027790220835,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,oxidative_stress,rank,-0.1408401410229833,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,tissue_remodeling,mean,0.3581433963138618,Nrf2KO,Ground control
+MHU3_GC12,pooled_primary_6,tissue_remodeling,rank,0.3268202345683773,Nrf2KO,Ground control

@@ -1,0 +1,10 @@
+tissue,consistent_assay_prep,n_qc_variables_flagged,flagged_variables,animal_pairing_available,animal_pairing_full,eligible_primary,eligible_extended
+Spleen,True,0,[],24,True,True,True
+Cerebrum,True,0,[],24,True,True,True
+Liver,True,2,"['uniquely_mapped_percent', 'multimapped_percent']",24,True,False,False
+Temporal Bone,True,0,[],24,True,True,True
+brown adipose tissue,True,3,"['raw_percent_duplicates_f', 'uniquely_mapped_percent', 'multimapped_percent']",24,True,False,False
+white adipose tissue,True,0,[],24,True,True,True
+Kidney,True,0,[],12,False,False,True
+Mandibular bone,True,1,['raw_percent_gc_f'],12,False,False,False
+thymus,False,4,"['rrna_contamination', 'gene_detected_gt10_pct', 'raw_percent_duplicates_f', 'multimapped_percent']",24,True,False,False

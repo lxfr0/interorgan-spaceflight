@@ -1,0 +1,750 @@
+mouse,age,arm,euthanasia_location,dissection_condition,tissue,osd_id
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_ISS_02,3,Vivarium Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_12,8,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_ISS_13,8,Ground Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_11,8,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+VC_LAR_03,8,Vivarium Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_ISS_14,8,Ground Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+HC_ISS_03,3,Ground Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_ISS_04,3,Space Flight,On ISS,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+HC_ISS_12,8,Ground Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_ISS_14,8,Space Flight,On ISS,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_ISS_03,3,Space Flight,On ISS,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_03,8,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_ISS_14,8,Vivarium Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+VC_ISS_11,8,Vivarium Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+VC_ISS_04,3,Vivarium Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+HC_ISS_04,3,Ground Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_ISS_16,8,Ground Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_03,8,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_LAR_01,3,Vivarium Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_04,8,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_01,3,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_LAR_02,3,Vivarium Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_LAR_14,3,Vivarium Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_02,3,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_ISS_01,3,Ground Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_01,3,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+FL_ISS_05,3,Space Flight,On ISS,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_ISS_12,8,Space Flight,On ISS,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_16,8,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_LAR_04,8,Vivarium Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_04,8,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_ISS_13,8,Space Flight,On ISS,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+VC_ISS_05,3,Vivarium Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_02,3,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_ISS_11,8,Ground Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+VC_LAR_12,8,Vivarium Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_ISS_12,8,Vivarium Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+VC_LAR_11,8,Vivarium Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_14,3,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_16,8,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_LAR_16,8,Vivarium Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_ISS_13,8,Vivarium Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+FL_ISS_11,8,Space Flight,On ISS,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_ISS_16,8,Vivarium Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_14,3,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+VC_ISS_01,3,Vivarium Control,On Earth,Carcass,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_11,8,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_09,3,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_19,8,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_10,3,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_20,8,Ground Control,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_09,3,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_19,8,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_10,3,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+FL_LAR_20,8,Space Flight,On Earth,Upon euthanasia,Subcutaneous Adipose Tissue (SCAT),904
+HC_LAR_09,3,Ground Control,On Earth,Upon euthanasia,Liver,905
+HC_LAR_19,8,Ground Control,On Earth,Upon euthanasia,Liver,905
+HC_LAR_10,3,Ground Control,On Earth,Upon euthanasia,Liver,905
+HC_LAR_20,8,Ground Control,On Earth,Upon euthanasia,Liver,905
+FL_LAR_09,3,Space Flight,On Earth,Upon euthanasia,Liver,905
+FL_LAR_19,8,Space Flight,On Earth,Upon euthanasia,Liver,905
+FL_LAR_10,3,Space Flight,On Earth,Upon euthanasia,Liver,905
+FL_LAR_20,8,Space Flight,On Earth,Upon euthanasia,Liver,905
+VC_LAR_11,8,Vivarium Control,On Earth,Upon euthanasia,Liver,905
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Liver,905
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Liver,905
+HC_LAR_12,8,Ground Control,On Earth,Upon euthanasia,Liver,905
+VC_LAR_12,8,Vivarium Control,On Earth,Upon euthanasia,Liver,905
+FL_LAR_04,8,Space Flight,On Earth,Upon euthanasia,Liver,905
+HC_ISS_11,8,Ground Control,On Earth,Carcass,Liver,905
+FL_LAR_02,3,Space Flight,On Earth,Upon euthanasia,Liver,905
+HC_LAR_01,3,Ground Control,On Earth,Upon euthanasia,Liver,905
+HC_ISS_04,3,Ground Control,On Earth,Carcass,Liver,905
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Liver,905
+HC_ISS_01,3,Ground Control,On Earth,Carcass,Liver,905
+VC_ISS_02,3,Vivarium Control,On Earth,Carcass,Liver,905
+FL_LAR_12,8,Space Flight,On Earth,Upon euthanasia,Liver,905
+VC_LAR_04,8,Vivarium Control,On Earth,Upon euthanasia,Liver,905
+VC_LAR_02,3,Vivarium Control,On Earth,Upon euthanasia,Liver,905
+VC_ISS_05,3,Vivarium Control,On Earth,Carcass,Liver,905
+HC_LAR_02,3,Ground Control,On Earth,Upon euthanasia,Liver,905
+HC_LAR_11,8,Ground Control,On Earth,Upon euthanasia,Liver,905
+FL_ISS_14,8,Space Flight,On ISS,Carcass,Liver,905
+FL_ISS_05,3,Space Flight,On ISS,Carcass,Liver,905
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Liver,905
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Liver,905
+FL_ISS_11,8,Space Flight,On ISS,Carcass,Liver,905
+FL_ISS_12,8,Space Flight,On ISS,Carcass,Liver,905
+VC_ISS_04,3,Vivarium Control,On Earth,Carcass,Liver,905
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Liver,905
+VC_LAR_01,3,Vivarium Control,On Earth,Upon euthanasia,Liver,905
+HC_ISS_14,8,Ground Control,On Earth,Carcass,Liver,905
+VC_LAR_03,8,Vivarium Control,On Earth,Upon euthanasia,Liver,905
+VC_ISS_11,8,Vivarium Control,On Earth,Carcass,Liver,905
+HC_ISS_16,8,Ground Control,On Earth,Carcass,Liver,905
+HC_LAR_14,3,Ground Control,On Earth,Upon euthanasia,Liver,905
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Liver,905
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Liver,905
+VC_ISS_01,3,Vivarium Control,On Earth,Carcass,Liver,905
+VC_LAR_16,8,Vivarium Control,On Earth,Upon euthanasia,Liver,905
+HC_LAR_04,8,Ground Control,On Earth,Upon euthanasia,Liver,905
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Liver,905
+FL_LAR_03,8,Space Flight,On Earth,Upon euthanasia,Liver,905
+FL_ISS_03,3,Space Flight,On ISS,Carcass,Liver,905
+FL_ISS_16,8,Space Flight,On ISS,Carcass,Liver,905
+FL_LAR_16,8,Space Flight,On Earth,Upon euthanasia,Liver,905
+VC_ISS_12,8,Vivarium Control,On Earth,Carcass,Liver,905
+FL_LAR_01,3,Space Flight,On Earth,Upon euthanasia,Liver,905
+FL_LAR_14,3,Space Flight,On Earth,Upon euthanasia,Liver,905
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Liver,905
+FL_ISS_04,3,Space Flight,On ISS,Carcass,Liver,905
+HC_ISS_12,8,Ground Control,On Earth,Carcass,Liver,905
+HC_ISS_13,8,Ground Control,On Earth,Carcass,Liver,905
+HC_ISS_03,3,Ground Control,On Earth,Carcass,Liver,905
+VC_ISS_16,8,Vivarium Control,On Earth,Carcass,Liver,905
+VC_LAR_14,3,Vivarium Control,On Earth,Upon euthanasia,Liver,905
+FL_LAR_11,8,Space Flight,On Earth,Upon euthanasia,Liver,905
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Liver,905
+HC_LAR_03,8,Ground Control,On Earth,Upon euthanasia,Liver,905
+VC_ISS_14,8,Vivarium Control,On Earth,Carcass,Liver,905
+FL_ISS_13,8,Space Flight,On ISS,Carcass,Liver,905
+HC_LAR_09,3,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_LAR_19,8,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_LAR_10,3,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_LAR_20,8,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_LAR_09,3,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_LAR_19,8,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_LAR_10,3,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_LAR_20,8,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_ISS_12,8,Space Flight,On ISS,Carcass,Brown Adipose Tissue (BAT),906
+FL_ISS_13,8,Space Flight,On ISS,Carcass,Brown Adipose Tissue (BAT),906
+VC_ISS_13,8,Vivarium Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+HC_ISS_16,8,Ground Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+VC_ISS_12,8,Vivarium Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+FL_ISS_03,3,Space Flight,On ISS,Carcass,Brown Adipose Tissue (BAT),906
+HC_ISS_03,3,Ground Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+VC_ISS_04,3,Vivarium Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+VC_LAR_16,8,Vivarium Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_LAR_14,3,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_LAR_02,3,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Brown Adipose Tissue (BAT),906
+FL_LAR_16,8,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+VC_LAR_01,3,Vivarium Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+VC_LAR_03,8,Vivarium Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Brown Adipose Tissue (BAT),906
+FL_LAR_11,8,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+VC_ISS_01,3,Vivarium Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+HC_ISS_11,8,Ground Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+HC_LAR_12,8,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_ISS_13,8,Ground Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+FL_ISS_04,3,Space Flight,On ISS,Carcass,Brown Adipose Tissue (BAT),906
+VC_LAR_02,3,Vivarium Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_LAR_01,3,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_ISS_16,8,Space Flight,On ISS,Carcass,Brown Adipose Tissue (BAT),906
+FL_LAR_04,8,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+VC_LAR_04,8,Vivarium Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+VC_LAR_11,8,Vivarium Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_LAR_14,3,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_LAR_01,3,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+VC_ISS_11,8,Vivarium Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+FL_ISS_05,3,Space Flight,On ISS,Carcass,Brown Adipose Tissue (BAT),906
+VC_LAR_14,3,Vivarium Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_LAR_04,8,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_LAR_03,8,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_LAR_16,8,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_ISS_12,8,Ground Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+HC_ISS_04,3,Ground Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+VC_ISS_16,8,Vivarium Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+HC_ISS_01,3,Ground Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+VC_ISS_02,3,Vivarium Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+FL_LAR_03,8,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_LAR_11,8,Ground Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_LAR_12,8,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+VC_ISS_14,8,Vivarium Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+FL_ISS_14,8,Space Flight,On ISS,Carcass,Brown Adipose Tissue (BAT),906
+FL_LAR_02,3,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+VC_LAR_12,8,Vivarium Control,On Earth,Upon euthanasia,Brown Adipose Tissue (BAT),906
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+HC_ISS_14,8,Ground Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+VC_ISS_05,3,Vivarium Control,On Earth,Carcass,Brown Adipose Tissue (BAT),906
+FL_ISS_11,8,Space Flight,On ISS,Carcass,Brown Adipose Tissue (BAT),906
+HC_LAR_04,8,Ground Control,On Earth,Upon euthanasia,Thymus,907
+FL_LAR_11,8,Space Flight,On Earth,Upon euthanasia,Thymus,907
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Thymus,907
+FL_LAR_02,3,Space Flight,On Earth,Upon euthanasia,Thymus,907
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Thymus,907
+VC_ISS_11,8,Vivarium Control,On Earth,Carcass,Thymus,907
+VC_LAR_04,8,Vivarium Control,On Earth,Upon euthanasia,Thymus,907
+FL_ISS_12,8,Space Flight,On ISS,Carcass,Thymus,907
+FL_LAR_14,3,Space Flight,On Earth,Upon euthanasia,Thymus,907
+FL_LAR_12,8,Space Flight,On Earth,Upon euthanasia,Thymus,907
+VC_LAR_12,8,Vivarium Control,On Earth,Upon euthanasia,Thymus,907
+HC_LAR_01,3,Ground Control,On Earth,Upon euthanasia,Thymus,907
+HC_ISS_13,8,Ground Control,On Earth,Carcass,Thymus,907
+FL_LAR_16,8,Space Flight,On Earth,Upon euthanasia,Thymus,907
+VC_ISS_13,8,Vivarium Control,On Earth,Carcass,Thymus,907
+VC_ISS_01,3,Vivarium Control,On Earth,Carcass,Thymus,907
+FL_ISS_05,3,Space Flight,On ISS,Carcass,Thymus,907
+FL_ISS_11,8,Space Flight,On ISS,Carcass,Thymus,907
+VC_LAR_01,3,Vivarium Control,On Earth,Upon euthanasia,Thymus,907
+VC_ISS_02,3,Vivarium Control,On Earth,Carcass,Thymus,907
+HC_ISS_14,8,Ground Control,On Earth,Carcass,Thymus,907
+FL_LAR_03,8,Space Flight,On Earth,Upon euthanasia,Thymus,907
+FL_ISS_03,3,Space Flight,On ISS,Carcass,Thymus,907
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Thymus,907
+HC_LAR_16,8,Ground Control,On Earth,Upon euthanasia,Thymus,907
+HC_LAR_11,8,Ground Control,On Earth,Upon euthanasia,Thymus,907
+HC_LAR_14,3,Ground Control,On Earth,Upon euthanasia,Thymus,907
+HC_ISS_03,3,Ground Control,On Earth,Carcass,Thymus,907
+VC_ISS_16,8,Vivarium Control,On Earth,Carcass,Thymus,907
+FL_ISS_13,8,Space Flight,On ISS,Carcass,Thymus,907
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Thymus,907
+VC_LAR_02,3,Vivarium Control,On Earth,Upon euthanasia,Thymus,907
+VC_ISS_14,8,Vivarium Control,On Earth,Carcass,Thymus,907
+FL_LAR_01,3,Space Flight,On Earth,Upon euthanasia,Thymus,907
+FL_LAR_04,8,Space Flight,On Earth,Upon euthanasia,Thymus,907
+HC_ISS_16,8,Ground Control,On Earth,Carcass,Thymus,907
+HC_ISS_01,3,Ground Control,On Earth,Carcass,Thymus,907
+VC_LAR_14,3,Vivarium Control,On Earth,Upon euthanasia,Thymus,907
+HC_LAR_02,3,Ground Control,On Earth,Upon euthanasia,Thymus,907
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Thymus,907
+FL_ISS_14,8,Space Flight,On ISS,Carcass,Thymus,907
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Thymus,907
+VC_LAR_03,8,Vivarium Control,On Earth,Upon euthanasia,Thymus,907
+HC_LAR_12,8,Ground Control,On Earth,Upon euthanasia,Thymus,907
+VC_ISS_12,8,Vivarium Control,On Earth,Carcass,Thymus,907
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Thymus,907
+FL_ISS_04,3,Space Flight,On ISS,Carcass,Thymus,907
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Thymus,907
+HC_ISS_12,8,Ground Control,On Earth,Carcass,Thymus,907
+HC_ISS_11,8,Ground Control,On Earth,Carcass,Thymus,907
+VC_ISS_05,3,Vivarium Control,On Earth,Carcass,Thymus,907
+VC_LAR_16,8,Vivarium Control,On Earth,Upon euthanasia,Thymus,907
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Thymus,907
+FL_ISS_16,8,Space Flight,On ISS,Carcass,Thymus,907
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Thymus,907
+HC_LAR_03,8,Ground Control,On Earth,Upon euthanasia,Thymus,907
+VC_LAR_11,8,Vivarium Control,On Earth,Upon euthanasia,Thymus,907
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Thymus,907
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Heart,908
+VC_LAR_09,3,Vivarium Control,On Earth,Upon euthanasia,Heart,908
+HC_ISS_12,8,Ground Control,On Earth,Carcass,Heart,908
+VC_ISS_12,8,Vivarium Control,On Earth,Carcass,Heart,908
+HC_ISS_04,3,Ground Control,On Earth,Carcass,Heart,908
+FL_ISS_12,8,Space Flight,On ISS,Carcass,Heart,908
+VC_LAR_16,8,Vivarium Control,On Earth,Upon euthanasia,Heart,908
+VC_LAR_19,8,Vivarium Control,On Earth,Upon euthanasia,Heart,908
+VC_ISS_05,3,Vivarium Control,On Earth,Carcass,Heart,908
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Heart,908
+FL_LAR_12,8,Space Flight,On Earth,Upon euthanasia,Heart,908
+HC_LAR_17,3,Ground Control,On Earth,Upon euthanasia,Heart,908
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Heart,908
+VC_LAR_10,3,Vivarium Control,On Earth,Upon euthanasia,Heart,908
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Heart,908
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Heart,908
+HC_ISS_01,3,Ground Control,On Earth,Carcass,Heart,908
+VC_ISS_02,3,Vivarium Control,On Earth,Carcass,Heart,908
+VC_ISS_01,3,Vivarium Control,On Earth,Carcass,Heart,908
+FL_LAR_08,8,Space Flight,On Earth,Upon euthanasia,Heart,908
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Heart,908
+FL_LAR_16,8,Space Flight,On Earth,Upon euthanasia,Heart,908
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Heart,908
+VC_LAR_20,8,Vivarium Control,On Earth,Upon euthanasia,Heart,908
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Heart,908
+FL_ISS_04,3,Space Flight,On ISS,Carcass,Heart,908
+FL_ISS_05,3,Space Flight,On ISS,Carcass,Heart,908
+VC_ISS_14,8,Vivarium Control,On Earth,Carcass,Heart,908
+HC_ISS_16,8,Ground Control,On Earth,Carcass,Heart,908
+VC_LAR_12,8,Vivarium Control,On Earth,Upon euthanasia,Heart,908
+VC_ISS_11,8,Vivarium Control,On Earth,Carcass,Heart,908
+VC_ISS_16,8,Vivarium Control,On Earth,Carcass,Heart,908
+VC_LAR_08,8,Vivarium Control,On Earth,Upon euthanasia,Heart,908
+HC_LAR_12,8,Ground Control,On Earth,Upon euthanasia,Heart,908
+FL_ISS_16,8,Space Flight,On ISS,Carcass,Heart,908
+HC_ISS_14,8,Ground Control,On Earth,Carcass,Heart,908
+FL_ISS_14,8,Space Flight,On ISS,Carcass,Heart,908
+FL_ISS_11,8,Space Flight,On ISS,Carcass,Heart,908
+VC_ISS_13,8,Vivarium Control,On Earth,Carcass,Heart,908
+FL_ISS_13,8,Space Flight,On ISS,Carcass,Heart,908
+FL_LAR_17,3,Space Flight,On Earth,Upon euthanasia,Heart,908
+HC_ISS_11,8,Ground Control,On Earth,Carcass,Heart,908
+VC_LAR_17,3,Vivarium Control,On Earth,Upon euthanasia,Heart,908
+HC_LAR_16,8,Ground Control,On Earth,Upon euthanasia,Heart,908
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Heart,908
+HC_LAR_08,8,Ground Control,On Earth,Upon euthanasia,Heart,908
+HC_ISS_03,3,Ground Control,On Earth,Carcass,Heart,908
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Heart,908
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Heart,908
+VC_ISS_04,3,Vivarium Control,On Earth,Carcass,Heart,908
+HC_LAR_09,3,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+HC_LAR_19,8,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+HC_LAR_10,3,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+HC_LAR_20,8,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_09,3,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_19,8,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_10,3,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_20,8,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+HC_ISS_04,3,Ground Control,On Earth,Carcass,Pancreas,909
+FL_ISS_03,3,Space Flight,On ISS,Carcass,Pancreas,909
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+HC_LAR_02,3,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+VC_LAR_01,3,Vivarium Control,On Earth,Upon euthanasia,Pancreas,909
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+VC_LAR_12,8,Vivarium Control,On Earth,Upon euthanasia,Pancreas,909
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Pancreas,909
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Pancreas,909
+HC_ISS_01,3,Ground Control,On Earth,Carcass,Pancreas,909
+VC_LAR_03,8,Vivarium Control,On Earth,Upon euthanasia,Pancreas,909
+HC_LAR_03,8,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+HC_LAR_14,3,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_04,8,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_16,8,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_03,8,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+VC_LAR_11,8,Vivarium Control,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_12,8,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+VC_ISS_02,3,Vivarium Control,On Earth,Carcass,Pancreas,909
+VC_LAR_14,3,Vivarium Control,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_14,3,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+HC_ISS_03,3,Ground Control,On Earth,Carcass,Pancreas,909
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Pancreas,909
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+HC_LAR_12,8,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+VC_LAR_02,3,Vivarium Control,On Earth,Upon euthanasia,Pancreas,909
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+VC_LAR_16,8,Vivarium Control,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_01,3,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+HC_LAR_01,3,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_11,8,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+FL_LAR_02,3,Space Flight,On Earth,Upon euthanasia,Pancreas,909
+FL_ISS_04,3,Space Flight,On ISS,Carcass,Pancreas,909
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Pancreas,909
+HC_LAR_16,8,Ground Control,On Earth,Upon euthanasia,Pancreas,909
+VC_LAR_04,8,Vivarium Control,On Earth,Upon euthanasia,Pancreas,909
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Pancreas,909
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Pancreas,909
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Spleen,910
+HC_ISS_03,3,Ground Control,On Earth,Carcass,Spleen,910
+FL_ISS_12,8,Space Flight,On ISS,Carcass,Spleen,910
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Spleen,910
+VC_ISS_13,8,Vivarium Control,On Earth,Carcass,Spleen,910
+HC_ISS_13,8,Ground Control,On Earth,Carcass,Spleen,910
+FL_ISS_11,8,Space Flight,On ISS,Carcass,Spleen,910
+VC_ISS_04,3,Vivarium Control,On Earth,Carcass,Spleen,910
+VC_LAR_19,8,Vivarium Control,On Earth,Upon euthanasia,Spleen,910
+FL_LAR_17,3,Space Flight,On Earth,Upon euthanasia,Spleen,910
+FL_ISS_05,3,Space Flight,On ISS,Carcass,Spleen,910
+HC_LAR_08,8,Ground Control,On Earth,Upon euthanasia,Spleen,910
+VC_LAR_20,8,Vivarium Control,On Earth,Upon euthanasia,Spleen,910
+VC_LAR_12,8,Vivarium Control,On Earth,Upon euthanasia,Spleen,910
+VC_LAR_08,8,Vivarium Control,On Earth,Upon euthanasia,Spleen,910
+FL_ISS_14,8,Space Flight,On ISS,Carcass,Spleen,910
+VC_ISS_11,8,Vivarium Control,On Earth,Carcass,Spleen,910
+HC_ISS_14,8,Ground Control,On Earth,Carcass,Spleen,910
+VC_ISS_02,3,Vivarium Control,On Earth,Carcass,Spleen,910
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Spleen,910
+HC_LAR_12,8,Ground Control,On Earth,Upon euthanasia,Spleen,910
+FL_ISS_13,8,Space Flight,On ISS,Carcass,Spleen,910
+HC_ISS_01,3,Ground Control,On Earth,Carcass,Spleen,910
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Spleen,910
+HC_ISS_04,3,Ground Control,On Earth,Carcass,Spleen,910
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Spleen,910
+FL_LAR_08,8,Space Flight,On Earth,Upon euthanasia,Spleen,910
+VC_LAR_16,8,Vivarium Control,On Earth,Upon euthanasia,Spleen,910
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Spleen,910
+HC_ISS_16,8,Ground Control,On Earth,Carcass,Spleen,910
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Spleen,910
+VC_LAR_09,3,Vivarium Control,On Earth,Upon euthanasia,Spleen,910
+HC_ISS_11,8,Ground Control,On Earth,Carcass,Spleen,910
+FL_LAR_16,8,Space Flight,On Earth,Upon euthanasia,Spleen,910
+VC_ISS_16,8,Vivarium Control,On Earth,Carcass,Spleen,910
+HC_LAR_17,3,Ground Control,On Earth,Upon euthanasia,Spleen,910
+FL_ISS_16,8,Space Flight,On ISS,Carcass,Spleen,910
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Spleen,910
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Spleen,910
+VC_LAR_17,3,Vivarium Control,On Earth,Upon euthanasia,Spleen,910
+HC_LAR_16,8,Ground Control,On Earth,Upon euthanasia,Spleen,910
+VC_ISS_14,8,Vivarium Control,On Earth,Carcass,Spleen,910
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Spleen,910
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Spleen,910
+FL_LAR_12,8,Space Flight,On Earth,Upon euthanasia,Spleen,910
+VC_ISS_01,3,Vivarium Control,On Earth,Carcass,Spleen,910
+FL_ISS_03,3,Space Flight,On ISS,Carcass,Spleen,910
+HC_LAR_09,3,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_LAR_19,8,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_LAR_10,3,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_LAR_20,8,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_LAR_09,3,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_LAR_19,8,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_LAR_10,3,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_LAR_20,8,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Gonadal Adipose Tissue (GAT),911
+FL_LAR_04,8,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+VC_LAR_04,8,Vivarium Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+VC_LAR_11,8,Vivarium Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_ISS_03,3,Space Flight,On ISS,Carcass,Gonadal Adipose Tissue (GAT),911
+FL_LAR_02,3,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_LAR_02,3,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_ISS_11,8,Ground Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_ISS_14,8,Vivarium Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_LAR_04,8,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+VC_LAR_03,8,Vivarium Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+VC_ISS_02,3,Vivarium Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_LAR_12,8,Vivarium Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_ISS_01,3,Ground Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+HC_LAR_12,8,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_LAR_03,8,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_ISS_12,8,Ground Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+HC_ISS_14,8,Ground Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+FL_ISS_11,8,Space Flight,On ISS,Carcass,Gonadal Adipose Tissue (GAT),911
+HC_LAR_11,8,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_LAR_11,8,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_ISS_04,3,Ground Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+HC_LAR_14,3,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_ISS_03,3,Ground Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_LAR_02,3,Vivarium Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_ISS_16,8,Space Flight,On ISS,Carcass,Gonadal Adipose Tissue (GAT),911
+FL_ISS_13,8,Space Flight,On ISS,Carcass,Gonadal Adipose Tissue (GAT),911
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_LAR_01,3,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_LAR_16,8,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_ISS_12,8,Vivarium Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_ISS_04,3,Vivarium Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+FL_ISS_05,3,Space Flight,On ISS,Carcass,Gonadal Adipose Tissue (GAT),911
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+VC_ISS_11,8,Vivarium Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_LAR_14,3,Vivarium Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+VC_ISS_13,8,Vivarium Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_ISS_16,8,Vivarium Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+HC_ISS_16,8,Ground Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+FL_LAR_12,8,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_LAR_01,3,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_ISS_13,8,Ground Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+FL_LAR_14,3,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_LAR_16,8,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+VC_LAR_01,3,Vivarium Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+HC_LAR_03,8,Ground Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+VC_LAR_16,8,Vivarium Control,On Earth,Upon euthanasia,Gonadal Adipose Tissue (GAT),911
+FL_ISS_12,8,Space Flight,On ISS,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_ISS_05,3,Vivarium Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_ISS_01,3,Vivarium Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+FL_ISS_14,8,Space Flight,On ISS,Carcass,Gonadal Adipose Tissue (GAT),911
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Gonadal Adipose Tissue (GAT),911
+FL_ISS_04,3,Space Flight,On ISS,Carcass,Gonadal Adipose Tissue (GAT),911
+HC_LAR_09,3,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_19,8,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_10,3,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_20,8,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_09,3,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_19,8,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_10,3,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_20,8,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_ISS_05,3,Space Flight,On ISS,Carcass,Mesenteric Adipose Tissue (MAT),912
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+FL_ISS_16,8,Space Flight,On ISS,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_ISS_05,3,Vivarium Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_03,8,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_ISS_04,3,Space Flight,On ISS,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_ISS_11,8,Vivarium Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_LAR_02,3,Vivarium Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_12,8,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_3,8,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+VC_ISS_12,8,Vivarium Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+HC_ISS_13,8,Ground Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_02,3,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_ISS_16,8,Ground Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_LAR_16,8,Vivarium Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+VC_LAR_11,8,Vivarium Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_14,3,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_11,8,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+VC_ISS_01,3,Vivarium Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_14,3,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_04,8,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_11,8,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_ISS_03,3,Ground Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_LAR_12,8,Vivarium Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_12,8,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_ISS_11,8,Space Flight,On ISS,Carcass,Mesenteric Adipose Tissue (MAT),912
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_ISS_14,8,Vivarium Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_LAR_01,3,Vivarium Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+VC_ISS_13,8,Vivarium Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+VC_LAR_14,3,Vivarium Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_04,8,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_ISS_11,8,Ground Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_ISS_16,8,Vivarium Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_ISS_14,8,Ground Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+FL_ISS_13,8,Space Flight,On ISS,Carcass,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_16,8,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_02,3,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+VC_ISS_04,3,Vivarium Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+FL_ISS_03,3,Space Flight,On ISS,Carcass,Mesenteric Adipose Tissue (MAT),912
+FL_LAR_16,8,Space Flight,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_ISS_04,3,Ground Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_ISS_02,3,Vivarium Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+HC_LAR_01,3,Ground Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+FL_ISS_14,8,Space Flight,On ISS,Carcass,Mesenteric Adipose Tissue (MAT),912
+VC_LAR_03,8,Vivarium Control,On Earth,Upon euthanasia,Mesenteric Adipose Tissue (MAT),912
+HC_ISS_01,3,Ground Control,On Earth,Carcass,Mesenteric Adipose Tissue (MAT),912
+FL_ISS_12,8,Space Flight,On ISS,Carcass,Mesenteric Adipose Tissue (MAT),912
+FL_ISS_12,8,Space Flight,On ISS,Carcass,Kidney,913
+HC_LAR_01,3,Ground Control,On Earth,Upon euthanasia,Kidney,913
+VC_LAR_11,8,Vivarium Control,On Earth,Upon euthanasia,Kidney,913
+VC_ISS_16,8,Vivarium Control,On Earth,Carcass,Kidney,913
+VC_ISS_11,8,Vivarium Control,On Earth,Carcass,Kidney,913
+VC_ISS_01,3,Vivarium Control,On Earth,Carcass,Kidney,913
+FL_ISS_14,8,Space Flight,On ISS,Carcass,Kidney,913
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Kidney,913
+VC_LAR_04,8,Vivarium Control,On Earth,Upon euthanasia,Kidney,913
+HC_LAR_14,3,Ground Control,On Earth,Upon euthanasia,Kidney,913
+VC_LAR_14,3,Vivarium Control,On Earth,Upon euthanasia,Kidney,913
+VC_ISS_14,8,Vivarium Control,On Earth,Carcass,Kidney,913
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Kidney,913
+HC_LAR_16,8,Ground Control,On Earth,Upon euthanasia,Kidney,913
+FL_ISS_11,8,Space Flight,On ISS,Carcass,Kidney,913
+HC_ISS_04,3,Ground Control,On Earth,Carcass,Kidney,913
+VC_LAR_03,8,Vivarium Control,On Earth,Upon euthanasia,Kidney,913
+FL_ISS_13,8,Space Flight,On ISS,Carcass,Kidney,913
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Kidney,913
+HC_ISS_11,8,Ground Control,On Earth,Carcass,Kidney,913
+FL_LAR_16,8,Space Flight,On Earth,Upon euthanasia,Kidney,913
+FL_LAR_01,3,Space Flight,On Earth,Upon euthanasia,Kidney,913
+FL_ISS_05,3,Space Flight,On ISS,Carcass,Kidney,913
+VC_LAR_02,3,Vivarium Control,On Earth,Upon euthanasia,Kidney,913
+HC_LAR_11,8,Ground Control,On Earth,Upon euthanasia,Kidney,913
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Kidney,913
+FL_LAR_11,8,Space Flight,On Earth,Upon euthanasia,Kidney,913
+VC_ISS_12,8,Vivarium Control,On Earth,Carcass,Kidney,913
+HC_LAR_03,8,Ground Control,On Earth,Upon euthanasia,Kidney,913
+VC_LAR_01,3,Vivarium Control,On Earth,Upon euthanasia,Kidney,913
+HC_ISS_16,8,Ground Control,On Earth,Carcass,Kidney,913
+HC_ISS_13,8,Ground Control,On Earth,Carcass,Kidney,913
+FL_ISS_16,8,Space Flight,On ISS,Carcass,Kidney,913
+FL_ISS_04,3,Space Flight,On ISS,Carcass,Kidney,913
+VC_LAR_16,8,Vivarium Control,On Earth,Upon euthanasia,Kidney,913
+FL_LAR_04,8,Space Flight,On Earth,Upon euthanasia,Kidney,913
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Kidney,913
+FL_LAR_02,3,Space Flight,On Earth,Upon euthanasia,Kidney,913
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Kidney,913
+HC_ISS_14,8,Ground Control,On Earth,Carcass,Kidney,913
+HC_ISS_01,3,Ground Control,On Earth,Carcass,Kidney,913
+HC_ISS_12,8,Ground Control,On Earth,Carcass,Kidney,913
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Kidney,913
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Kidney,913
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Kidney,913
+VC_ISS_04,3,Vivarium Control,On Earth,Carcass,Kidney,913
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Kidney,913
+HC_LAR_04,8,Ground Control,On Earth,Upon euthanasia,Kidney,913
+FL_LAR_14,3,Space Flight,On Earth,Upon euthanasia,Kidney,913
+FL_LAR_03,8,Space Flight,On Earth,Upon euthanasia,Kidney,913
+VC_ISS_05,3,Vivarium Control,On Earth,Carcass,Kidney,913
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Kidney,913
+FL_ISS_03,3,Space Flight,On ISS,Carcass,Kidney,913
+FL_LAR_12,8,Space Flight,On Earth,Upon euthanasia,Kidney,913
+HC_LAR_12,8,Ground Control,On Earth,Upon euthanasia,Kidney,913
+HC_LAR_02,3,Ground Control,On Earth,Upon euthanasia,Kidney,913
+VC_ISS_02,3,Vivarium Control,On Earth,Carcass,Kidney,913
+HC_LAR_19,8,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_10,3,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_20,8,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_09,3,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+FL_LAR_09,3,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+FL_LAR_19,8,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+FL_LAR_10,3,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+FL_LAR_20,8,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+VC_ISS_04,3,Vivarium Control,On Earth,Carcass,Diaphragm,914
+HC_LAR_11,8,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+FL_ISS_05,3,Space Flight,On ISS,Carcass,Diaphragm,914
+VC_LAR_04,8,Vivarium Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_ISS_16,8,Ground Control,On Earth,Carcass,Diaphragm,914
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_02,3,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+FL_ISS_13,8,Space Flight,On ISS,Carcass,Diaphragm,914
+FL_ISS_04,3,Space Flight,On ISS,Carcass,Diaphragm,914
+FL_LAR_16,8,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_01,3,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+VC_ISS_16,8,Vivarium Control,On Earth,Carcass,Diaphragm,914
+HC_ISS_13,8,Ground Control,On Earth,Carcass,Diaphragm,914
+HC_ISS_11,8,Ground Control,On Earth,Carcass,Diaphragm,914
+HC_ISS_04,3,Ground Control,On Earth,Carcass,Diaphragm,914
+FL_LAR_11,8,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+FL_LAR_12,8,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_16,8,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Diaphragm,914
+VC_ISS_13,8,Vivarium Control,On Earth,Carcass,Diaphragm,914
+VC_ISS_01,3,Vivarium Control,On Earth,Carcass,Diaphragm,914
+FL_ISS_16,8,Space Flight,On ISS,Carcass,Diaphragm,914
+FL_LAR_01,3,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+FL_ISS_03,3,Space Flight,On ISS,Carcass,Diaphragm,914
+HC_ISS_12,8,Ground Control,On Earth,Carcass,Diaphragm,914
+VC_ISS_12,8,Vivarium Control,On Earth,Carcass,Diaphragm,914
+HC_ISS_03,3,Ground Control,On Earth,Carcass,Diaphragm,914
+HC_ISS_01,3,Ground Control,On Earth,Carcass,Diaphragm,914
+FL_ISS_14,8,Space Flight,On ISS,Carcass,Diaphragm,914
+VC_LAR_16,8,Vivarium Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_ISS_14,8,Ground Control,On Earth,Carcass,Diaphragm,914
+VC_LAR_02,3,Vivarium Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Diaphragm,914
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Diaphragm,914
+VC_ISS_11,8,Vivarium Control,On Earth,Carcass,Diaphragm,914
+FL_ISS_11,8,Space Flight,On ISS,Carcass,Diaphragm,914
+VC_LAR_01,3,Vivarium Control,On Earth,Upon euthanasia,Diaphragm,914
+VC_LAR_12,8,Vivarium Control,On Earth,Upon euthanasia,Diaphragm,914
+FL_ISS_12,8,Space Flight,On ISS,Carcass,Diaphragm,914
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_12,8,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+FL_LAR_04,8,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+FL_LAR_14,3,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+VC_ISS_14,8,Vivarium Control,On Earth,Carcass,Diaphragm,914
+VC_ISS_05,3,Vivarium Control,On Earth,Carcass,Diaphragm,914
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_14,3,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+FL_LAR_03,8,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+FL_LAR_02,3,Space Flight,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_03,8,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+VC_LAR_11,8,Vivarium Control,On Earth,Upon euthanasia,Diaphragm,914
+VC_LAR_14,3,Vivarium Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_04,8,Ground Control,On Earth,Upon euthanasia,Diaphragm,914
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Diaphragm,914
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Diaphragm,914
+VC_LAR_03,8,Vivarium Control,On Earth,Upon euthanasia,Diaphragm,914
+HC_LAR_09,3,Ground Control,On Earth,Upon Euthanasia,Lung,915
+HC_LAR_19,8,Ground Control,On Earth,Upon Euthanasia,Lung,915
+HC_LAR_10,3,Ground Control,On Earth,Upon Euthanasia,Lung,915
+HC_LAR_20,8,Ground Control,On Earth,Upon Euthanasia,Lung,915
+FL_LAR_09,3,Space Flight,On Earth,Upon Euthanasia,Lung,915
+FL_LAR_19,8,Space Flight,On Earth,Upon Euthanasia,Lung,915
+FL_LAR_10,3,Space Flight,On Earth,Upon Euthanasia,Lung,915
+VC_ISS_03,3,Vivarium Control,On Earth,Carcass,Lung,915
+VC_ISS_14,8,Vivarium Control,On Earth,Carcass,Lung,915
+HC_ISS_16,8,Ground Control,On Earth,Carcass,Lung,915
+FL_ISS_14,8,Space Flight,On ISS,Carcass,Lung,915
+VC_ISS_04,3,Vivarium Control,On Earth,Carcass,Lung,915
+HC_ISS_12,8,Ground Control,On Earth,Carcass,Lung,915
+HC_ISS_03,3,Ground Control,On Earth,Carcass,Lung,915
+HC_LAR_02,3,Ground Control,On Earth,Upon Euthanasia,Lung,915
+FL_ISS_02,3,Space Flight,On ISS,Carcass,Lung,915
+VC_ISS_01,3,Vivarium Control,On Earth,Carcass,Lung,915
+VC_LAR_05,3,Vivarium Control,On Earth,Upon Euthanasia,Lung,915
+FL_LAR_12,8,Space Flight,On Earth,Upon Euthanasia,Lung,915
+VC_LAR_13,3,Vivarium Control,On Earth,Upon Euthanasia,Lung,915
+HC_LAR_01,3,Ground Control,On Earth,Upon Euthanasia,Lung,915
+HC_LAR_14,3,Ground Control,On Earth,Upon Euthanasia,Lung,915
+HC_LAR_03,8,Ground Control,On Earth,Upon Euthanasia,Lung,915
+HC_LAR_04,8,Ground Control,On Earth,Upon Euthanasia,Lung,915
+FL_ISS_04,3,Space Flight,On ISS,Carcass,Lung,915
+HC_LAR_13,3,Ground Control,On Earth,Upon Euthanasia,Lung,915
+VC_ISS_05,3,Vivarium Control,On Earth,Carcass,Lung,915
+HC_LAR_16,8,Ground Control,On Earth,Upon Euthanasia,Lung,915
+FL_ISS_13,8,Space Flight,On ISS,Carcass,Lung,915
+HC_ISS_13,8,Ground Control,On Earth,Carcass,Lung,915
+VC_LAR_01,3,Vivarium Control,On Earth,Upon Euthanasia,Lung,915
+HC_LAR_12,8,Ground Control,On Earth,Upon Euthanasia,Lung,915
+FL_LAR_05,3,Space Flight,On Earth,Upon Euthanasia,Lung,915
+VC_ISS_11,8,Vivarium Control,On Earth,Carcass,Lung,915
+FL_LAR_16,8,Space Flight,On Earth,Upon Euthanasia,Lung,915
+VC_LAR_03,8,Vivarium Control,On Earth,Upon Euthanasia,Lung,915
+VC_LAR_14,3,Vivarium Control,On Earth,Upon Euthanasia,Lung,915
+VC_LAR_11,8,Vivarium Control,On Earth,Upon Euthanasia,Lung,915
+HC_LAR_05,3,Ground Control,On Earth,Upon Euthanasia,Lung,915
+FL_LAR_11,8,Space Flight,On Earth,Upon Euthanasia,Lung,915
+FL_ISS_16,8,Space Flight,On ISS,Carcass,Lung,915
+HC_ISS_11,8,Ground Control,On Earth,Carcass,Lung,915
+FL_ISS_12,8,Space Flight,On ISS,Carcass,Lung,915
+FL_LAR_02,3,Space Flight,On Earth,Upon Euthanasia,Lung,915
+FL_ISS_05,3,Space Flight,On ISS,Carcass,Lung,915
+VC_ISS_12,8,Vivarium Control,On Earth,Carcass,Lung,915
+FL_ISS_01,3,Space Flight,On ISS,Carcass,Lung,915
+HC_LAR_11,8,Ground Control,On Earth,Upon Euthanasia,Lung,915
+FL_LAR_04,8,Space Flight,On Earth,Upon Euthanasia,Lung,915
+HC_ISS_14,8,Ground Control,On Earth,Carcass,Lung,915
+FL_ISS_03,3,Space Flight,On ISS,Carcass,Lung,915
+VC_ISS_02,3,Vivarium Control,On Earth,Carcass,Lung,915
+VC_LAR_12,8,Vivarium Control,On Earth,Upon Euthanasia,Lung,915
+VC_LAR_16,8,Vivarium Control,On Earth,Upon Euthanasia,Lung,915
+FL_LAR_13,3,Space Flight,On Earth,Upon Euthanasia,Lung,915
+HC_ISS_05,3,Ground Control,On Earth,Carcass,Lung,915
+FL_LAR_14,3,Space Flight,On Earth,Upon Euthanasia,Lung,915
+VC_ISS_13,8,Vivarium Control,On Earth,Carcass,Lung,915
+FL_ISS_11,8,Space Flight,On ISS,Carcass,Lung,915
+VC_LAR_02,3,Vivarium Control,On Earth,Upon Euthanasia,Lung,915
+FL_LAR_03,8,Space Flight,On Earth,Upon Euthanasia,Lung,915
+VC_LAR_04,8,Vivarium Control,On Earth,Upon Euthanasia,Lung,915
+HC_ISS_04,3,Ground Control,On Earth,Carcass,Lung,915
+FL_LAR_01,3,Space Flight,On Earth,Upon Euthanasia,Lung,915
+HC_ISS_02,3,Ground Control,On Earth,Carcass,Lung,915
+HC_LAR_05,3,Ground Control,On Earth,Upon euthanasia,Brain,916
+VC_ISS_18,8,Vivarium Control,On ISS,Carcass,Brain,916
+VC_LAR_01,3,Vivarium Control,On Earth,Upon euthanasia,Brain,916
+HC_LAR_13,3,Ground Control,On Earth,Upon euthanasia,Brain,916
+VC_LAR_17,3,Vivarium Control,On Earth,Upon euthanasia,Brain,916
+HC_ISS_07,3,Ground Control,On Earth,Carcass,Brain,916
+FL_LAR_17,3,Space Flight,On Earth,Upon euthanasia,Brain,916
+HC_LAR_17,3,Ground Control,On Earth,Upon euthanasia,Brain,916
+HC_ISS_09,3,Ground Control,On Earth,Carcass,Brain,916
+VC_LAR_05,3,Vivarium Control,On Earth,Upon euthanasia,Brain,916
+FL_ISS_17,8,Space Flight,On ISS,Carcass,Brain,916
+HC_ISS_18,8,Ground Control,On Earth,Carcass,Brain,916
+HC_LAR_01,3,Ground Control,On Earth,Upon euthanasia,Brain,916
+FL_LAR_13,3,Space Flight,On Earth,Upon euthanasia,Brain,916
+FL_ISS_07,3,Space Flight,On ISS,Carcass,Brain,916
+VC_ISS_07,3,Vivarium Control,On Earth,Carcass,Brain,916
+VC_LAR_13,3,Vivarium Control,On Earth,Upon euthanasia,Brain,916
+FL_LAR_01,3,Space Flight,On Earth,Upon euthanasia,Brain,916
+FL_ISS_08,3,Space Flight,On ISS,Carcass,Brain,916
+FL_LAR_05,3,Space Flight,On Earth,Upon euthanasia,Brain,916
+VC_ISS_08,3,Vivarium Control,On Earth,Carcass,Brain,916
+FL_ISS_18,8,Space Flight,On ISS,Carcass,Brain,916
+HC_ISS_17,8,Ground Control,On Earth,Carcass,Brain,916
+VC_ISS_09,3,Vivarium Control,On Earth,Carcass,Brain,916
+HC_ISS_08,3,Ground Control,On Earth,Carcass,Brain,916

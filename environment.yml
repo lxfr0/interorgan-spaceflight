@@ -1,0 +1,10 @@
+# Phase 11 reproducibility stub. Mirrors requirements.txt; not yet
+# validated as a working conda environment (see README "Status").
+name: interorgan-spaceflight
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements.txt
