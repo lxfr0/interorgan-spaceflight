@@ -290,6 +290,43 @@ strandedness signatures found earlier) — a correction built from those
 would likely refine this further and is the natural next step before
 treating this four-tissue set as settled.
 
+## Phase 5: MOFA+ latent factor discovery (2026-07-19, continued)
+
+Real MOFA+ (`mofapy2`, `src/state_experiment8_mofa.py`), not plain PCA —
+each tissue is its own view with its own scale/noise model, on the
+QC-corrected 6-tissue matrix, 5 factors requested (ARD/spike-slab priors
+give built-in regularization appropriate for n=24).
+
+**Factor1 (p=0.006) and Factor2 (p=0.008) both separate flight from
+ground significantly** (within-genotype permutation test per factor,
+`src/state_experiment9_mofa_interpret.py`) — two real axes, not one,
+echoing Experiment 2's PC1/PC2.
+
+**Factor1's biology is broadly distributed**, not one pathway family:
+~29% metabolic (lipid synthesis, mitochondrial respiration, fatty-acid
+oxidation, glycolysis), ~19% immune (interferon, inflammatory
+signaling), ~28% stress/repair (tissue repair, DNA-damage response,
+apoptosis), plus bone/mineral (7%) and ECM (4%).
+
+**Factor1's tissue composition is led by Spleen (44%) and BAT (30%),
+with Liver (19%) also contributing.** The encouraging detail: **Spleen
+is one of the two tissues that never flagged in any QC audit** — the
+strongest flight-separating factor is not solely propped up by the
+QC-flagged tissues.
+
+**Adaptation State Score**: Factor1, oriented so higher = more
+flight-like, is **100% bootstrap direction-stable** (1000 stratified
+resamples). Full tables in `results/state_matrix/experiment9_*.csv`.
+
+**Where this leaves things:** PCA, tissue-robustness, QC-correction, and
+now MOFA+ all converge on a real, distributed, not-purely-QC-driven
+signal spanning metabolic/immune/stress-repair programs, led by spleen
+and adipose tissue. Remaining before publication-grade: mechanistic
+interpretation of Factor2 too, cell-level resolution (needs single-cell
+data not yet pulled), and independent/human validation (still blocked
+on OSD-904-916's mRNA arm; OSD-420/690/402/403 and Inspiration4/Twins
+data not yet acquired).
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
