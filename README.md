@@ -635,6 +635,45 @@ intermediates.
 organism adaptation state → HIF1A axis + cholesterol axis, coordinated
 via mTORC1" — the more defensible, and now better-supported, model.
 
+## Tier 2: human astronaut validation (Inspiration4) (2026-07-19, continued)
+
+Re-prioritized plan: mouse bulk discovery -> mouse single-cell mechanism
+-> human validation, reordered by actual data accessibility. Ran the
+human piece first since it didn't depend on the (large, still-
+downloading) mouse scRNA data.
+([`src/human_validation_inspiration4.py`](src/human_validation_inspiration4.py),
+[`figures/human_validation_inspiration4_summary.png`](figures/human_validation_inspiration4_summary.png))
+
+- **OSD-570 roadblock, resolved by inspection as planned**: no raw
+  per-cell matrix publicly available, only Seurat differential-
+  expression tables per PBMC cell type per flight comparison. Still
+  directly answers the Factor2 question: **STAT1 is significantly up
+  at R+1 vs. preflight in PBMC Pseudobulk, CD8+ T cells, and "Other T
+  Cell"** (not in monocytes/DCs/NK/B cells/CD4+ T cells — a
+  T-cell-weighted signal). STAT2 and IRF9 didn't clear Seurat's
+  effect-size filter in any cell type (a filtering limitation, not
+  evidence against them).
+- **Factor1/HIF1A proxies (OSD-571 proteomics/metabolomics)**: HIF1A,
+  EPAS1, VEGFA, EPO not detected in this ~1765-protein plasma panel (a
+  real coverage gap). Of what was measured — LDHA/PGK1/lactate/
+  cholesterol — signals are small and mostly don't survive FDR
+  correction in this N=4 cohort; reported descriptively, not as
+  confirmation.
+- **Full interferon family + VEGF, longitudinal (OSD-575 Alamar panel,
+  407 analytes, real per-sample data)**: IFNA/IFNB/IFNG/IFNW mostly
+  trend down, not supporting sustained serum interferon elevation —
+  a distinct observation from, not a contradiction of, the STAT1/PBMC
+  finding (cell-intrinsic transcription doesn't require elevated
+  circulating ligand). **VEGFD stands out: all 4/4 astronauts increased
+  post-flight** (mean +0.98 log2FC, ~2-fold; Wilcoxon p=0.125, the
+  strongest signal obtainable at N=4) — a hypoxia-inducible factor in
+  the same family as HIF1A's target VEGFA, directionally consistent
+  with a real human Factor1-like response.
+- **Environment note**: upgrading scanpy for the mouse single-cell
+  pipeline pulled in numpy 2.x; verified the entire existing bulk
+  pipeline (pydeseq2, gseapy, mofapy2, sklearn, statsmodels) still
+  works unchanged before proceeding.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
