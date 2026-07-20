@@ -22,3 +22,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .venv/
+
+# Copyrighted reference material (user-supplied example paper) -- kept on
+# disk for local reference only, not redistributed via this repository.
+paper/s41467-024-48916-8.pdf
+paper/s41467_extracted.txt
