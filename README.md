@@ -415,6 +415,48 @@ validated causal regulator call. Factor2's regulator picture is more
 tissue-specific and mixed, consistent with it being a more localized
 WAT/inflammation axis rather than one dominant regulator's story.
 
+## Strengthening the HIF1A mechanism (2026-07-19, continued)
+
+Three follow-up analyses, per explicit instruction, each independently
+converging on the same conclusion.
+
+**Directionality**: spaceflight *increases* HIF1A activity in most
+tissues (Spleen p=0.0005, BAT p=0.019, WAT p=0.026). Resolved a sign
+mix-up first: Experiment 14's negative correlations used raw Factor1
+(lower in flight, an arbitrary MOFA orientation); against the
+sign-corrected Adaptation State Score, HIF1A correlates *positively*
+across the same tissues — fully consistent once you track the sign, not
+a contradiction. Clean statement: spaceflight increases both the
+Adaptation State Score and HIF1A activity together.
+
+**Expanded regulator panel** (5→13 candidates: added HIF2A, PGC1A,
+SREBF1/2, PPARA/PPARG individually, ATF4, XBP1, STAT1, IRF7): **HIF1A
+remains the clear strongest** (mean |r|=0.575 across 6 tissues, ~46%
+above the runner-up PPARA at 0.394, and ~2.5x its own paralog HIF2A at
+0.233) — it stands apart from the broader hypoxia/metabolic regulator
+family it belongs to, not just correlated among several similar ones.
+
+**Gene-level enrichment** (real GSEA on individually-correlated genes,
+not pathway-score correlation — independent Hallmark gene sets never
+used to build any score in this project): **Hallmark Hypoxia is
+significantly enriched in all 6 tissues** (NES 1.58–2.49, FDR q<0.024
+everywhere) — the single most cross-tissue-universal result in this
+entire project, more consistent even than HIF1A's own direct targets
+(significant in 3 of 6: Spleen, Liver, BAT — the same three tissues
+with the clearest flight-driven HIF1A increase). Glycolysis is
+restricted to Spleen/Liver. Angiogenesis is genuinely split by tissue
+— positive in metabolic/immune organs (BAT, Spleen), negative in
+neural/skeletal ones (Cerebrum, Temporal Bone) — flagged as an
+interesting open question, not yet explained.
+
+**This is now the best-supported specific mechanism in the whole
+project**: a broadly distributed hypoxia-response transcriptional
+signature tracks the Adaptation State Score almost everywhere, with
+HIF1A's own targets and activity concentrated in a consistent tissue
+subset. Still correlational, not causal or perturbation-tested — but
+three independent analytical approaches (score correlation,
+directionality, gene-level GSEA) now agree.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
