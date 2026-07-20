@@ -505,6 +505,42 @@ Temporal-Bone-skeletal (Factor5) — entirely independent of the flight
 response captured in Factor1/2.** This is the plan's "Outcome B,"
 found in Factor4/5 rather than Factor3.
 
+## Does Nrf2 modify the flight response? No — at every level tested (2026-07-19, continued)
+
+Five analyses (formal interaction models with effect sizes/CIs, reaction
+norm plots, pathway-level tests reusing already-scored data, two
+specific tissue-level tests, and a scenario classification) all point
+the same way.
+
+**No significant genotype×flight interaction anywhere**: Factor1
+p=0.576, Factor2 p=0.700 (factor-level, permutation-tested). Reaction
+norm plots ([`figures/reaction_norms_factor1_2_4_5.png`](figures/reaction_norms_factor1_2_4_5.png))
+show Factor1's lines visibly parallel; Factor2's show a slight visual
+convergence that doesn't hold up statistically.
+
+**Pathway-level check (66 tests: 6 Factor1-biology pathways × 6 tissues,
+5 Factor2-biology pathways × 6 tissues), reusing scores already computed
+in this project** (only Hallmark Hypoxia needed fresh scoring): 3 tests
+looked significant uncorrected (all in Liver — Hypoxia, Glycolysis,
+NF-kB pathway), but **none survive BH-FDR correction** (min q=0.26 and
+0.19 in the two families). With 66 uncorrected tests, ~3.3 false
+positives are expected by chance alone — this is exactly that, not a
+real Liver-specific effect, and is reported as checked-and-ruled-out
+rather than glossed over. The two specifically requested tissue tests
+(STAT1 in White Adipose, NF-kB targets in Brown Adipose) both show
+non-significant interactions too; NF-kB in BAT does show a significant
+**flight** main effect (p=0.0037) regardless of genotype.
+
+**Classification: Scenario 1 (Nrf2-independent adaptation) for both
+Factor1 and Factor2.** The HIF1A/hypoxia-linked metabolic response and
+the WAT/STAT1-linked interferon response both occur in a flight-
+dependent, genotype-independent way, at every level tested. Scenario 2
+(Nrf2 buffers the inflammatory response) is *not* supported, despite
+being plausible a priori. Scenario 3 (Nrf2 required for adaptation) is
+not supported at all. The real Nrf2-dependent findings in this project
+remain exactly where already established — Factor4/5's own baseline
+signature — not a modifier of the flight response captured in Factor1/2.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the

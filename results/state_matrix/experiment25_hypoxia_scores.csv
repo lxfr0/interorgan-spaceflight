@@ -1,0 +1,145 @@
+mouse,program,score_z,tissue
+MHU3_FL01,Hallmark_Hypoxia,1.5257473788539595,Spleen
+MHU3_FL02,Hallmark_Hypoxia,1.1542583612263482,Spleen
+MHU3_FL03,Hallmark_Hypoxia,0.270442686944207,Spleen
+MHU3_FL04,Hallmark_Hypoxia,2.3289801889285653,Spleen
+MHU3_FL05,Hallmark_Hypoxia,0.2747486355221157,Spleen
+MHU3_FL06,Hallmark_Hypoxia,-0.37819400497244365,Spleen
+MHU3_FL07,Hallmark_Hypoxia,0.7605720858947331,Spleen
+MHU3_FL08,Hallmark_Hypoxia,0.5951139702470858,Spleen
+MHU3_FL09,Hallmark_Hypoxia,0.7380206246772166,Spleen
+MHU3_FL10,Hallmark_Hypoxia,0.6734048991341638,Spleen
+MHU3_FL11,Hallmark_Hypoxia,-1.7820964262694723,Spleen
+MHU3_FL12,Hallmark_Hypoxia,-0.8042377560686005,Spleen
+MHU3_GC01,Hallmark_Hypoxia,0.21087828401307243,Spleen
+MHU3_GC02,Hallmark_Hypoxia,0.800845211328659,Spleen
+MHU3_GC03,Hallmark_Hypoxia,-0.30967755005216563,Spleen
+MHU3_GC04,Hallmark_Hypoxia,-0.39214927438632796,Spleen
+MHU3_GC05,Hallmark_Hypoxia,-0.19949792207376565,Spleen
+MHU3_GC06,Hallmark_Hypoxia,-0.3619810092404806,Spleen
+MHU3_GC07,Hallmark_Hypoxia,0.18277532682749614,Spleen
+MHU3_GC08,Hallmark_Hypoxia,-1.3026608004515625,Spleen
+MHU3_GC09,Hallmark_Hypoxia,-0.30757330041145897,Spleen
+MHU3_GC10,Hallmark_Hypoxia,-1.2397747800947054,Spleen
+MHU3_GC11,Hallmark_Hypoxia,-1.6828883435648214,Spleen
+MHU3_GC12,Hallmark_Hypoxia,-0.7550564860118031,Spleen
+MHU3_FL01,Hallmark_Hypoxia,1.2381532514720952,Cerebrum
+MHU3_FL02,Hallmark_Hypoxia,-0.051237573931551386,Cerebrum
+MHU3_FL03,Hallmark_Hypoxia,1.1285755579834376,Cerebrum
+MHU3_FL04,Hallmark_Hypoxia,-0.17635374055085884,Cerebrum
+MHU3_FL05,Hallmark_Hypoxia,-2.0700143682630032,Cerebrum
+MHU3_FL06,Hallmark_Hypoxia,0.21766903065801346,Cerebrum
+MHU3_FL07,Hallmark_Hypoxia,-0.023605450832176036,Cerebrum
+MHU3_FL08,Hallmark_Hypoxia,-0.5802111350902529,Cerebrum
+MHU3_FL09,Hallmark_Hypoxia,-0.19704771642745364,Cerebrum
+MHU3_FL10,Hallmark_Hypoxia,0.4828566476842618,Cerebrum
+MHU3_FL11,Hallmark_Hypoxia,-0.19276336476008027,Cerebrum
+MHU3_FL12,Hallmark_Hypoxia,-1.31645865330342,Cerebrum
+MHU3_GC01,Hallmark_Hypoxia,2.5433819549433685,Cerebrum
+MHU3_GC02,Hallmark_Hypoxia,1.5476452893960335,Cerebrum
+MHU3_GC03,Hallmark_Hypoxia,0.8583705161041212,Cerebrum
+MHU3_GC04,Hallmark_Hypoxia,0.4664789534002482,Cerebrum
+MHU3_GC05,Hallmark_Hypoxia,-0.6685727801362367,Cerebrum
+MHU3_GC06,Hallmark_Hypoxia,-1.2172416598701847,Cerebrum
+MHU3_GC07,Hallmark_Hypoxia,0.4144723622588504,Cerebrum
+MHU3_GC08,Hallmark_Hypoxia,-0.5172211459867881,Cerebrum
+MHU3_GC09,Hallmark_Hypoxia,-0.15239156704080242,Cerebrum
+MHU3_GC10,Hallmark_Hypoxia,-0.19929015258564478,Cerebrum
+MHU3_GC11,Hallmark_Hypoxia,-0.8678575209718081,Cerebrum
+MHU3_GC12,Hallmark_Hypoxia,-0.6673367341502998,Cerebrum
+MHU3_FL01,Hallmark_Hypoxia,2.69688242395367,Liver
+MHU3_FL02,Hallmark_Hypoxia,0.36157767352579556,Liver
+MHU3_FL03,Hallmark_Hypoxia,-0.9530183155183126,Liver
+MHU3_FL04,Hallmark_Hypoxia,-0.29566146852240943,Liver
+MHU3_FL05,Hallmark_Hypoxia,-1.1680585215440868,Liver
+MHU3_FL06,Hallmark_Hypoxia,-1.4100877054967367,Liver
+MHU3_FL07,Hallmark_Hypoxia,0.4277029083613767,Liver
+MHU3_FL08,Hallmark_Hypoxia,-0.2518857611639379,Liver
+MHU3_FL09,Hallmark_Hypoxia,-0.13518197682032496,Liver
+MHU3_FL10,Hallmark_Hypoxia,-0.4857912051264808,Liver
+MHU3_FL11,Hallmark_Hypoxia,0.21610505274729153,Liver
+MHU3_FL12,Hallmark_Hypoxia,0.008562915844436938,Liver
+MHU3_GC01,Hallmark_Hypoxia,0.26739446815998036,Liver
+MHU3_GC02,Hallmark_Hypoxia,1.0198519210325268,Liver
+MHU3_GC03,Hallmark_Hypoxia,0.7099265063196265,Liver
+MHU3_GC04,Hallmark_Hypoxia,-0.4560583273872021,Liver
+MHU3_GC05,Hallmark_Hypoxia,1.3435715276067288,Liver
+MHU3_GC06,Hallmark_Hypoxia,-0.6899717353661421,Liver
+MHU3_GC07,Hallmark_Hypoxia,1.582773038255288,Liver
+MHU3_GC08,Hallmark_Hypoxia,-0.4245794282913589,Liver
+MHU3_GC09,Hallmark_Hypoxia,-1.1196799123518375,Liver
+MHU3_GC10,Hallmark_Hypoxia,0.38927076678007067,Liver
+MHU3_GC11,Hallmark_Hypoxia,-0.051831528588305704,Liver
+MHU3_GC12,Hallmark_Hypoxia,-1.58181331640955,Liver
+MHU3_FL01,Hallmark_Hypoxia,-0.8965812267429327,Temporal Bone
+MHU3_FL02,Hallmark_Hypoxia,1.2600341739410306,Temporal Bone
+MHU3_FL03,Hallmark_Hypoxia,1.5866110446576018,Temporal Bone
+MHU3_FL04,Hallmark_Hypoxia,0.5439047803879471,Temporal Bone
+MHU3_FL05,Hallmark_Hypoxia,0.5065457031128928,Temporal Bone
+MHU3_FL06,Hallmark_Hypoxia,0.164515837066524,Temporal Bone
+MHU3_FL07,Hallmark_Hypoxia,-1.8472595085547778,Temporal Bone
+MHU3_FL08,Hallmark_Hypoxia,0.7237256232306377,Temporal Bone
+MHU3_FL09,Hallmark_Hypoxia,1.0536175552940545,Temporal Bone
+MHU3_FL10,Hallmark_Hypoxia,-0.5069990536332624,Temporal Bone
+MHU3_FL11,Hallmark_Hypoxia,-1.1954119315605995,Temporal Bone
+MHU3_FL12,Hallmark_Hypoxia,-1.1379898947866365,Temporal Bone
+MHU3_GC01,Hallmark_Hypoxia,-1.1745522930461647,Temporal Bone
+MHU3_GC02,Hallmark_Hypoxia,-0.8781138753854083,Temporal Bone
+MHU3_GC03,Hallmark_Hypoxia,0.21339957467872414,Temporal Bone
+MHU3_GC04,Hallmark_Hypoxia,1.3060878950610497,Temporal Bone
+MHU3_GC05,Hallmark_Hypoxia,0.568790286485239,Temporal Bone
+MHU3_GC06,Hallmark_Hypoxia,1.2308017019668767,Temporal Bone
+MHU3_GC07,Hallmark_Hypoxia,0.08111698033923978,Temporal Bone
+MHU3_GC08,Hallmark_Hypoxia,-0.1916738980666951,Temporal Bone
+MHU3_GC09,Hallmark_Hypoxia,0.10793145006460925,Temporal Bone
+MHU3_GC10,Hallmark_Hypoxia,-0.35087544953832955,Temporal Bone
+MHU3_GC11,Hallmark_Hypoxia,-1.78466374845012,Temporal Bone
+MHU3_GC12,Hallmark_Hypoxia,0.6170382734783044,Temporal Bone
+MHU3_FL01,Hallmark_Hypoxia,0.47486074188592076,brown adipose tissue
+MHU3_FL02,Hallmark_Hypoxia,1.8472888586723784,brown adipose tissue
+MHU3_FL03,Hallmark_Hypoxia,-0.24987344298962863,brown adipose tissue
+MHU3_FL04,Hallmark_Hypoxia,0.7827452483438423,brown adipose tissue
+MHU3_FL05,Hallmark_Hypoxia,0.7153524993735173,brown adipose tissue
+MHU3_FL06,Hallmark_Hypoxia,0.4345622807595393,brown adipose tissue
+MHU3_FL07,Hallmark_Hypoxia,-0.7718214472332843,brown adipose tissue
+MHU3_FL08,Hallmark_Hypoxia,1.0138176283625115,brown adipose tissue
+MHU3_FL09,Hallmark_Hypoxia,0.2007152569527409,brown adipose tissue
+MHU3_FL10,Hallmark_Hypoxia,0.44001531695108625,brown adipose tissue
+MHU3_FL11,Hallmark_Hypoxia,1.66964764667677,brown adipose tissue
+MHU3_FL12,Hallmark_Hypoxia,-0.4179498434925883,brown adipose tissue
+MHU3_GC01,Hallmark_Hypoxia,0.12412466611001417,brown adipose tissue
+MHU3_GC02,Hallmark_Hypoxia,1.5528995064506963,brown adipose tissue
+MHU3_GC03,Hallmark_Hypoxia,0.34009613212203443,brown adipose tissue
+MHU3_GC04,Hallmark_Hypoxia,-0.14553223619984704,brown adipose tissue
+MHU3_GC05,Hallmark_Hypoxia,-0.18152197091542477,brown adipose tissue
+MHU3_GC06,Hallmark_Hypoxia,-1.1116163523065656,brown adipose tissue
+MHU3_GC07,Hallmark_Hypoxia,-2.190452929037599,brown adipose tissue
+MHU3_GC08,Hallmark_Hypoxia,-0.5202346795977797,brown adipose tissue
+MHU3_GC09,Hallmark_Hypoxia,-1.090503341755469,brown adipose tissue
+MHU3_GC10,Hallmark_Hypoxia,-1.254694528872792,brown adipose tissue
+MHU3_GC11,Hallmark_Hypoxia,-1.0768480141387085,brown adipose tissue
+MHU3_GC12,Hallmark_Hypoxia,-0.5850769961213507,brown adipose tissue
+MHU3_FL01,Hallmark_Hypoxia,1.057469183789271,white adipose tissue
+MHU3_FL02,Hallmark_Hypoxia,-0.5492782765137711,white adipose tissue
+MHU3_FL03,Hallmark_Hypoxia,1.463421178722891,white adipose tissue
+MHU3_FL04,Hallmark_Hypoxia,0.7827158361796295,white adipose tissue
+MHU3_FL05,Hallmark_Hypoxia,1.0509109484001016,white adipose tissue
+MHU3_FL06,Hallmark_Hypoxia,-0.4981107663231933,white adipose tissue
+MHU3_FL07,Hallmark_Hypoxia,-2.494445157588278,white adipose tissue
+MHU3_FL08,Hallmark_Hypoxia,0.04268310241474399,white adipose tissue
+MHU3_FL09,Hallmark_Hypoxia,-0.7001237985398662,white adipose tissue
+MHU3_FL10,Hallmark_Hypoxia,-0.03548807984284019,white adipose tissue
+MHU3_FL11,Hallmark_Hypoxia,-0.2895149977330816,white adipose tissue
+MHU3_FL12,Hallmark_Hypoxia,-0.04729199196844521,white adipose tissue
+MHU3_GC01,Hallmark_Hypoxia,1.1572568387690285,white adipose tissue
+MHU3_GC02,Hallmark_Hypoxia,0.23273747390168933,white adipose tissue
+MHU3_GC03,Hallmark_Hypoxia,-0.31466853986955357,white adipose tissue
+MHU3_GC04,Hallmark_Hypoxia,0.028248852015836424,white adipose tissue
+MHU3_GC05,Hallmark_Hypoxia,0.7117746476906984,white adipose tissue
+MHU3_GC06,Hallmark_Hypoxia,-1.32391773429487,white adipose tissue
+MHU3_GC07,Hallmark_Hypoxia,0.2550521896802874,white adipose tissue
+MHU3_GC08,Hallmark_Hypoxia,-2.038677265479472,white adipose tissue
+MHU3_GC09,Hallmark_Hypoxia,0.6322756051168298,white adipose tissue
+MHU3_GC10,Hallmark_Hypoxia,-0.33898212960002067,white adipose tissue
+MHU3_GC11,Hallmark_Hypoxia,1.4576521002754566,white adipose tissue
+MHU3_GC12,Hallmark_Hypoxia,-0.2416992192032681,white adipose tissue
