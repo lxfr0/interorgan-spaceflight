@@ -394,6 +394,27 @@ consistent with a robust *group*-level separation (what every
 permutation test here has actually tested) not translating into strong
 single-mouse classification.
 
+## Candidate regulator analysis: HIF1A stands out (2026-07-19, continued)
+
+Not a full DoRothEA/PROGENy/VIPER pipeline (a substantial undertaking on
+its own) — a declared, targeted substitute: scored each of 5 candidate
+regulators' **mouse** target genes (TRRUST via Enrichr) with the same
+ssGSEA machinery used everywhere else in this project, per tissue,
+correlated against Factor1/Factor2 (`src/state_experiment14_regulators.py`).
+
+**HIF1A is the clear standout: negatively correlated with Factor1 across
+nearly every tissue** — Spleen r=−0.81, brown adipose r=−0.74, white
+adipose r=−0.68, Liver r=−0.52, Temporal Bone r=−0.44. No other
+candidate (NRF2, PPAR, FOXO, NF-kB) shows this level of cross-tissue
+consistency. Reads as: HIF1A-target activity is broadly lower wherever
+the Adaptation State Score is elevated (flight mice), across most of
+the tissue panel — a specific, mechanistically plausible candidate
+(HIF1A governs oxygen-sensing/metabolic adaptation, directly relevant to
+spaceflight), though this is a correlational proxy association, not a
+validated causal regulator call. Factor2's regulator picture is more
+tissue-specific and mixed, consistent with it being a more localized
+WAT/inflammation axis rather than one dominant regulator's story.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
