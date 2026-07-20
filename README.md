@@ -224,8 +224,41 @@ Experiment 3 organ-driver ranking), while QC-clean tissues consistently
 underperform. That convergence is itself diagnostic — it's the pattern
 you'd expect from a shared technical confound, not two coincidentally
 central organs. **Liver's "driver" status should get the same scrutiny
-BAT already got, not be treated as a clean new lead.** A bounded Liver
-investigation (mirroring the BAT one) has not been run yet.
+BAT already got, not be treated as a clean new lead.**
+
+## Decisive result: the organismal state is real (2026-07-19, continued)
+
+Per explicit instruction, ran the fork-in-the-road experiment: does
+Experiment 2's flight/ground separation survive removing BAT and Liver,
+the way Phase 4's dysregulation score did *not*?
+
+**Yes.** `src/state_experiment4_tissue_robustness.py`: the signal
+survives removing any single tissue (all p≤0.0035), and survives
+removing **both** BAT and Liver together — using only the 4 tissues
+with zero QC flags (Spleen, Cerebrum, Temporal Bone, White adipose), the
+flight/ground separation is still significant (**p=0.0075**, effect size
+5.55 vs. the full 6-tissue baseline's 9.12). **This is Outcome 1 from
+the decision framework this was run to resolve: a true organismal state,
+not a QC artifact** — a materially different and more encouraging result
+than Phase 4's BAT-dependent score, which should not be conflated with
+it.
+
+Follow-up (`src/state_experiment5_clean_drivers.py`): re-ran the
+organ-driver ranking with BAT and Liver excluded entirely (not just
+flagged) from both target and candidates. **No single clean tissue
+emerges as a driver** — all four LOMO R² are negative. Read together:
+the state itself is real and robust, but by this linear (ElasticNet)
+framework it doesn't have one clean "master organ" — it looks genuinely
+distributed across the clean tissues rather than concentrated in one.
+Not "no discovery," but "no single-organ story" is the current honest
+description. A joint multi-tissue method (PLS/CCA) might still find a
+driver where single-tissue prediction didn't — untested.
+
+**Bottom line for this thread: don't abandon the organismal-state
+discovery.** BAT and Liver's QC caveats stay attached to the specific
+analyses that depend on them (Phase 4's score, Experiment 3's ranking),
+but they don't undermine the broader, now-validated multi-tissue
+state-separation result.
 
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
