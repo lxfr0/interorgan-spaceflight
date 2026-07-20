@@ -357,6 +357,43 @@ an interferon/inflammatory component** — a much more mechanistically
 actionable candidate than "a distributed state," and a natural target
 for the next mechanistic-interpretation step.
 
+## Factor2/3 interpretation and full score validation (2026-07-19, continued)
+
+**Factor2 (significant, p=0.008/0.0125): dominated by White Adipose
+Tissue (65%), Liver (26%) also contributing.** Reads as a WAT-centered
+inflammatory/interferon axis (microglial activation, TNF-alpha/NF-kB,
+interferon gamma/alpha, ROS pathway) counterposed against WAT's own
+cholesterol/mitochondrial programs — biologically distinct from
+Factor1's broader metabolic signature. **Checked for genotype
+dependence and found none once tested properly**: raw group means
+looked genotype-split, but a formal `factor ~ genotype*flight` test
+gives p=0.366 (genotype) and p=0.647 (interaction) — neither
+significant, for any factor. Per this project's own rule, **Factor2 is
+not called Nrf2-dependent**.
+
+**Factor3 (marginal, p=0.065, not significant — reported for
+completeness only): dominated by Temporal Bone (90%)**, with loadings
+spanning neuroinflammatory stress, interferon, apoptosis, ECM, and
+bone/mineral homeostasis (RUNX2) specifically — if significant, this
+would read as a bone-linked stress/immune axis, matching the plan's
+"neuro-skeletal" hypothesis. Not claimed as a finding at p=0.065.
+
+**Adaptation State Score, validated properly**: went beyond the earlier
+bootstrap to a **true leave-one-mouse-out refit** — MOFA+ refit 24
+times, once per held-out mouse, with factor-matching to handle the
+identifiability problem this creates. **100% direction-stability**
+across all 24 refits, and the matched factor is Factor1 itself in 22 of
+24 cases (mean match correlation 0.96) — a stronger validation than
+resampling already-fit scores, since it shows the *factor itself*
+reliably re-emerges from independent data subsets.
+
+**Predictability, reported honestly**: leave-one-mouse-out logistic
+regression on the score alone gives **62.5% accuracy, AUC=0.72** — real,
+above-chance, but modest at the individual-mouse level. This is
+consistent with a robust *group*-level separation (what every
+permutation test here has actually tested) not translating into strong
+single-mouse classification.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the

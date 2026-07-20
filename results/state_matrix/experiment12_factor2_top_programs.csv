@@ -1,0 +1,16 @@
+tissue,program,category,Factor2
+white_adipose_tissue,GO::Microglial Cell Activation (GO:0001774),neuroinflammatory_synaptic_stress,-0.9388567342450838
+white_adipose_tissue,HALLMARK::Inflammatory Response,inflammatory_signaling,-0.8992028253301593
+white_adipose_tissue,HALLMARK::TNF-alpha Signaling via NF-kB,inflammatory_signaling,-0.8948177943881812
+white_adipose_tissue,HALLMARK::Interferon Gamma Response,interferon_response,-0.8131962111084905
+white_adipose_tissue,HALLMARK::p53 Pathway,dna_damage_response,-0.6916785405503731
+white_adipose_tissue,HALLMARK::Interferon Alpha Response,interferon_response,-0.6851025135073319
+white_adipose_tissue,GO::Regulation Of Neuroinflammatory Response (GO:0150077),neuroinflammatory_synaptic_stress,-0.6795038463513078
+Liver,REACTOME::Collagen Formation R-HSA-1474290,extracellular_matrix,0.6355194569016153
+white_adipose_tissue,HALLMARK::Cholesterol Homeostasis,lipid_synthesis,0.5766610381668729
+white_adipose_tissue,REACTOME::Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,mitochondrial_respiration,0.5750282986713909
+white_adipose_tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,lipid_synthesis,0.5506335977348795
+Liver,REACTOME::Extracellular Matrix Organization R-HSA-1474244,extracellular_matrix,0.5193754579466204
+white_adipose_tissue,HALLMARK::Reactive Oxygen Species Pathway,antioxidant_stress,-0.4959790028259163
+Liver,REACTOME::Neuronal System R-HSA-112316,neuroinflammatory_synaptic_stress,0.4559474114832636
+Liver,HALLMARK::Glycolysis,glycolysis,0.4456349579215288
