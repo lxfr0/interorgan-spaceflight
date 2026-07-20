@@ -1,0 +1,7 @@
+tissue,n_features,lomo_r2_predicting_rest_of_body_pc1,note
+Liver,34,0.42015315248116325,
+Cerebrum,34,-0.006421261128781053,
+Spleen,34,-0.32350520113084924,
+Temporal_Bone,34,-0.34580523054542067,
+white_adipose_tissue,34,-0.37870734131669237,
+brown_adipose_tissue,34,-0.40085522915689253,"QC issue -- see bounded BAT investigation, interpret cautiously"

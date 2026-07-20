@@ -9,6 +9,13 @@ precedence over anything below if they disagree.
 [`NOVELTY_MATRIX.md`](NOVELTY_MATRIX.md) explains why this project does
 not repeat prior findings, including this session's own earlier drafts.
 
+**2026-07-19 reframing:** the question moved again, from "does
+inter-organ network *topology* change" to "does a reproducible
+whole-organism molecular *state* exist, and which organ drives it" (the
+"Discovery Project: Spaceflight-Induced Organismal State Transition"
+plan). Reused this repo's existing data/QC/pathway-scoring work rather
+than starting over — see "Discovery Project Experiments 1-3" below.
+
 **New, standalone repository** — not appended to `../NASAOrganCordinationProject`
 (that repo's direction changed twice in the same session and was left
 as-is; nothing here depends on its code or results, though generic
@@ -184,6 +191,41 @@ the scRNA-seq subset, confirmed first.
 **Reproducibility (Phase 11)** — `Dockerfile`, `environment.yml`,
 `renv.lock` are placeholder stubs only, explicitly marked as such in
 their own comments. Not validated; do not treat as a working build yet.
+
+## Discovery Project Experiments 1-3 (2026-07-19 reframing)
+
+Real results, reusing existing data/scoring — see PROJECT_PROTOCOL.md's
+matching addendum for full detail and reasoning.
+
+1. **Organismal State Matrix** — 24 mice x 272 (tissue, program)
+   features, reassembled from the existing secondary-atlas scores.
+   `results/state_matrix/organismal_state_matrix.csv`.
+2. **Does the state exist?** — PCA (not MOFA+/autoencoder/NMF, same
+   small-n reasoning as elsewhere in this project) on the 6 primary
+   tissues. **Flight and ground mice separate significantly: permutation
+   p<0.0005.** Reassuringly, PC1/PC2 are **not** BAT-dominated (Temporal
+   Bone and Liver lead PC1; Temporal Bone/BAT/Spleen lead PC2) — a
+   broader signal than Phase 4's BAT-concentrated result.
+3. **Which organ drives it?** — non-circular design (each tissue
+   predicts a "rest-of-body" state built from the *other* 5 tissues).
+   **Liver is the only tissue with positive predictive R² (0.42); BAT is
+   the worst (R²=-0.40)** — the opposite of the plan's assumption that
+   BAT might be central.
+
+**Important caution, checked immediately:** Liver was the *other* tissue
+flagged in the original Phase 1 QC screen (alongside BAT). Running the
+same comprehensive QC sweep on Liver found **9 of 51 variables flagged
+(q<0.05) vs. 0/48 in Spleen** — a different specific pattern than BAT
+(strandedness/GC-content vs. BAT's degradation-like signature), but the
+same *kind* of finding. **Across two independent analyses, the "winning"
+tissue is exactly the tissue independently flagged for technical QC
+anomalies** (BAT for the Phase 4 dysregulation score, Liver for the
+Experiment 3 organ-driver ranking), while QC-clean tissues consistently
+underperform. That convergence is itself diagnostic — it's the pattern
+you'd expect from a shared technical confound, not two coincidentally
+central organs. **Liver's "driver" status should get the same scrutiny
+BAT already got, not be treated as a clean new lead.** A bounded Liver
+investigation (mirroring the BAT one) has not been run yet.
 
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
