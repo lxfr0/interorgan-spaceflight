@@ -23,6 +23,9 @@ __pycache__/
 Thumbs.db
 .venv/
 
+# pybiomart local query cache
+.pybiomart.sqlite
+
 # Copyrighted reference material (user-supplied example paper) -- kept on
 # disk for local reference only, not redistributed via this repository.
 paper/s41467-024-48916-8.pdf

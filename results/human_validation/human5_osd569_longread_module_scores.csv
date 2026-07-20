@@ -1,0 +1,3 @@
+module,n_subjects,mean_preflight_NES,mean_postflight_NES,mean_diff_postvpre,per_subject_diff,wilcoxon_p_Nis4_exploratory
+Factor1_module,4,0.9390055229124513,0.9715287920604166,0.03252326914796533,C001=0.091; C002=-0.046; C003=-0.051; C004=0.136,0.625
+Factor2_module,4,1.6255148472895427,1.6510540892806904,0.025539241991147765,C001=0.091; C002=-0.051; C003=-0.022; C004=0.084,0.625

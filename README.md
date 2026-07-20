@@ -791,6 +791,37 @@ human translation; the hypoxia/glycolysis axis does not confirm cleanly
 at this sample size and warrants follow-up" — not "Factor1 is conserved
 in humans."
 
+## Three remaining "nice to have" items completed: OSD-569 whole blood, OSD-574 skin, master table (2026-07-20)
+
+([`src/human_osd569_longread_validation.py`](src/human_osd569_longread_validation.py),
+[`src/human_osd574_spatial_validation.py`](src/human_osd574_spatial_validation.py),
+[`src/human_master_validation_table.py`](src/human_master_validation_table.py),
+[`figures/human_master_cross_dataset_validation.png`](figures/human_master_cross_dataset_validation.png))
+
+- **OSD-569 whole blood, direct long-read RNA-seq**: found genuine
+  per-sample gene counts sitting unused in a file previously mined only
+  for its CBC sheet. Mapped ENSEMBL IDs to symbols (fresh BioMart
+  query), scored Factor1/Factor2 by ssGSEA directly on human per-sample
+  data — the most literal version of "apply the mouse signature to
+  human samples" done in this project. **Result: null for both modules**
+  (mixed direction, 2/4 astronauts up and 2/4 down each, p=0.625).
+- **OSD-574 deltoid skin, GeoMx spatial transcriptomics** (newly
+  acquired): **Factor1 module significantly *down* in outer epidermis
+  (p=0.039) and combined epidermis (p=0.013)**; **Factor2 significantly
+  down in outer dermis (p=0.011)** — the opposite direction from the
+  mouse-derived hypothesis, reported as such. Caught and flagged a
+  likely **data-deposit error**: the sheet labeled "All Skin Layers" is
+  numerically identical to the vasculature-only sheet — treated as a
+  duplicate, not double-counted.
+- **Master cross-dataset table**: all 18 dataset x tissue x module
+  human-validation results from this whole project, consolidated into
+  one CSV + figure. **Tally: 5 support, 7 null, 3 directionally
+  unexpected.** This is the honest, full-accounting version of "does
+  the mouse signature show up in humans" — a minority-supportive,
+  majority-null-or-unexpected pattern, consistent with (and now fully
+  evidenced behind) the "partially conserved" framing already in the
+  manuscript.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
