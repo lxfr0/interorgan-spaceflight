@@ -1,0 +1,205 @@
+column,SPC1,SPC2,SPC3,SPC4,SPC5
+Cerebrum::SEC::GO::Microglial Cell Activation (GO:0001774),0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::GO::Regulation Of Neuroinflammatory Response (GO:0150077),0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::Apoptosis,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::Cholesterol Homeostasis,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::Coagulation,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::DNA Repair,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::Fatty Acid Metabolism,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::Glycolysis,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::Inflammatory Response,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::Interferon Alpha Response,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::Interferon Gamma Response,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::Oxidative Phosphorylation,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::PI3K/AKT/mTOR  Signaling,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::Reactive Oxygen Species Pathway,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::TNF-alpha Signaling via NF-kB,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::HALLMARK::p53 Pathway,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Apoptosis R-HSA-109581,0.0,0.0,0.0,0.0,0.0
+"Cerebrum::SEC::REACTOME::BMAL1:CLOCK,NPAS2 Activates Circadian Gene Expression R-HSA-1368108",0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Circadian Clock R-HSA-400253,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Collagen Formation R-HSA-1474290,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Detoxification Of Reactive Oxygen Species R-HSA-3299685,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Extracellular Matrix Organization R-HSA-1474244,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Glycolysis R-HSA-70171,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Neuronal System R-HSA-112316,0.0,0.0,0.0,0.0,0.0
+"Cerebrum::SEC::REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Signaling By Insulin Receptor R-HSA-74752,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Signaling By TGF-beta Receptor Complex R-HSA-170834,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,0.0,0.0,0.0,0.0,0.0
+Cerebrum::SEC::REACTOME::Vitamin D (Calciferol) Metabolism R-HSA-196791,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::GO::Microglial Cell Activation (GO:0001774),0.1782754845631547,0.0,0.0,0.0,0.0
+Liver::SEC::GO::Regulation Of Neuroinflammatory Response (GO:0150077),0.0,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::Apoptosis,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::Cholesterol Homeostasis,0.5069463840083741,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::Coagulation,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::DNA Repair,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::Fatty Acid Metabolism,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::Glycolysis,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::Inflammatory Response,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::Interferon Alpha Response,0.2771148859983114,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::Interferon Gamma Response,0.15566555101852964,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::Oxidative Phosphorylation,0.0,0.0,0.6828530704822408,0.0,0.0
+Liver::SEC::HALLMARK::PI3K/AKT/mTOR  Signaling,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::Reactive Oxygen Species Pathway,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::TNF-alpha Signaling via NF-kB,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::HALLMARK::p53 Pathway,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Apoptosis R-HSA-109581,0.0,0.0,0.0,0.0,0.0
+"Liver::SEC::REACTOME::BMAL1:CLOCK,NPAS2 Activates Circadian Gene Expression R-HSA-1368108",0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.4736327802178634,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Circadian Clock R-HSA-400253,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,0.0,0.0,0.6647094935454443,0.0,0.0
+Liver::SEC::REACTOME::Collagen Formation R-HSA-1474290,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Detoxification Of Reactive Oxygen Species R-HSA-3299685,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Extracellular Matrix Organization R-HSA-1474244,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Glycolysis R-HSA-70171,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Neuronal System R-HSA-112316,0.0,0.0,0.0,0.0,0.0
+"Liver::SEC::REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Signaling By Insulin Receptor R-HSA-74752,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Signaling By TGF-beta Receptor Complex R-HSA-170834,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,0.0,0.0,0.0,0.0,0.0
+Liver::SEC::REACTOME::Vitamin D (Calciferol) Metabolism R-HSA-196791,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::GO::Microglial Cell Activation (GO:0001774),0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::GO::Regulation Of Neuroinflammatory Response (GO:0150077),0.0,0.0,0.0,0.0,1.0
+Spleen::SEC::HALLMARK::Apoptosis,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::Cholesterol Homeostasis,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::Coagulation,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::DNA Repair,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::Fatty Acid Metabolism,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::Glycolysis,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::Inflammatory Response,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::Interferon Alpha Response,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::Interferon Gamma Response,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::Oxidative Phosphorylation,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::PI3K/AKT/mTOR  Signaling,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::Reactive Oxygen Species Pathway,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::TNF-alpha Signaling via NF-kB,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::HALLMARK::p53 Pathway,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Apoptosis R-HSA-109581,0.0,0.0,0.0,0.0,0.0
+"Spleen::SEC::REACTOME::BMAL1:CLOCK,NPAS2 Activates Circadian Gene Expression R-HSA-1368108",0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.1521932544167544,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Circadian Clock R-HSA-400253,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Collagen Formation R-HSA-1474290,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Detoxification Of Reactive Oxygen Species R-HSA-3299685,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Extracellular Matrix Organization R-HSA-1474244,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Glycolysis R-HSA-70171,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Neuronal System R-HSA-112316,0.0,0.0,0.0,0.0,0.0
+"Spleen::SEC::REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Signaling By Insulin Receptor R-HSA-74752,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Signaling By TGF-beta Receptor Complex R-HSA-170834,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,0.0,0.0,0.0,0.0,0.0
+Spleen::SEC::REACTOME::Vitamin D (Calciferol) Metabolism R-HSA-196791,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::GO::Microglial Cell Activation (GO:0001774),0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::GO::Regulation Of Neuroinflammatory Response (GO:0150077),0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::Apoptosis,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::Cholesterol Homeostasis,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::Coagulation,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::DNA Repair,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::Fatty Acid Metabolism,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::Glycolysis,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::Inflammatory Response,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::Interferon Alpha Response,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::Interferon Gamma Response,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::Oxidative Phosphorylation,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::PI3K/AKT/mTOR  Signaling,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::Reactive Oxygen Species Pathway,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::TNF-alpha Signaling via NF-kB,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::HALLMARK::p53 Pathway,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Apoptosis R-HSA-109581,0.0,0.0,0.0,0.0,0.0
+"Temporal_Bone::SEC::REACTOME::BMAL1:CLOCK,NPAS2 Activates Circadian Gene Expression R-HSA-1368108",0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Circadian Clock R-HSA-400253,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Collagen Formation R-HSA-1474290,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Detoxification Of Reactive Oxygen Species R-HSA-3299685,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Extracellular Matrix Organization R-HSA-1474244,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Glycolysis R-HSA-70171,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Neuronal System R-HSA-112316,0.0,0.0,0.0,0.0,0.0
+"Temporal_Bone::SEC::REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Signaling By Insulin Receptor R-HSA-74752,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Signaling By TGF-beta Receptor Complex R-HSA-170834,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,0.0,0.0,0.0,0.0,0.0
+Temporal_Bone::SEC::REACTOME::Vitamin D (Calciferol) Metabolism R-HSA-196791,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::GO::Microglial Cell Activation (GO:0001774),0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::GO::Regulation Of Neuroinflammatory Response (GO:0150077),0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::Apoptosis,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::Cholesterol Homeostasis,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::Coagulation,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::DNA Repair,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::Fatty Acid Metabolism,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::Glycolysis,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::Inflammatory Response,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::Interferon Alpha Response,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::Interferon Gamma Response,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::Oxidative Phosphorylation,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::PI3K/AKT/mTOR  Signaling,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::Reactive Oxygen Species Pathway,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::TNF-alpha Signaling via NF-kB,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::HALLMARK::p53 Pathway,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Apoptosis R-HSA-109581,0.0,0.0,0.0,0.0,0.0
+"brown_adipose_tissue::SEC::REACTOME::BMAL1:CLOCK,NPAS2 Activates Circadian Gene Expression R-HSA-1368108",0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.4275379463479567,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Circadian Clock R-HSA-400253,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Collagen Formation R-HSA-1474290,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Detoxification Of Reactive Oxygen Species R-HSA-3299685,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Extracellular Matrix Organization R-HSA-1474244,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Glycolysis R-HSA-70171,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Neuronal System R-HSA-112316,0.0,0.0,0.0,0.0,0.0
+"brown_adipose_tissue::SEC::REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,0.0,0.7071067811865476,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,0.0,0.7071067811865476,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Signaling By Insulin Receptor R-HSA-74752,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Signaling By TGF-beta Receptor Complex R-HSA-170834,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,0.0,0.0,0.0,0.0,0.0
+brown_adipose_tissue::SEC::REACTOME::Vitamin D (Calciferol) Metabolism R-HSA-196791,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::GO::Microglial Cell Activation (GO:0001774),0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::GO::Regulation Of Neuroinflammatory Response (GO:0150077),-0.022580581324627674,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::Apoptosis,0.0,0.0,0.0,1.0,0.0
+white_adipose_tissue::SEC::HALLMARK::Cholesterol Homeostasis,0.12773126784932082,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::Coagulation,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::DNA Repair,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::Fatty Acid Metabolism,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::Glycolysis,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::Inflammatory Response,-0.14997355289500514,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::Interferon Alpha Response,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::Interferon Gamma Response,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::Oxidative Phosphorylation,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::PI3K/AKT/mTOR  Signaling,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::Reactive Oxygen Species Pathway,0.0,0.0,-0.30310554815696605,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::TNF-alpha Signaling via NF-kB,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::HALLMARK::p53 Pathway,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Apoptosis R-HSA-109581,0.0,0.0,0.0,0.0,0.0
+"white_adipose_tissue::SEC::REACTOME::BMAL1:CLOCK,NPAS2 Activates Circadian Gene Expression R-HSA-1368108",0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.37496942911022596,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Circadian Clock R-HSA-400253,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Collagen Formation R-HSA-1474290,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Detoxification Of Reactive Oxygen Species R-HSA-3299685,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Extracellular Matrix Organization R-HSA-1474244,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Glycolysis R-HSA-70171,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Neuronal System R-HSA-112316,0.0,0.0,0.0,0.0,0.0
+"white_adipose_tissue::SEC::REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Signaling By Insulin Receptor R-HSA-74752,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Signaling By TGF-beta Receptor Complex R-HSA-170834,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,0.0,0.0,0.0,0.0,0.0
+white_adipose_tissue::SEC::REACTOME::Vitamin D (Calciferol) Metabolism R-HSA-196791,0.0,0.0,0.0,0.0,0.0

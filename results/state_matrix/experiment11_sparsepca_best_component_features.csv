@@ -1,0 +1,12 @@
+column,abs_loading
+Liver::SEC::HALLMARK::Cholesterol Homeostasis,0.5069463840083741
+Liver::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.4736327802178634
+brown_adipose_tissue::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.4275379463479567
+white_adipose_tissue::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.37496942911022596
+Liver::SEC::HALLMARK::Interferon Alpha Response,0.2771148859983114
+Liver::SEC::GO::Microglial Cell Activation (GO:0001774),0.1782754845631547
+Liver::SEC::HALLMARK::Interferon Gamma Response,0.15566555101852964
+Spleen::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.1521932544167544
+white_adipose_tissue::SEC::HALLMARK::Inflammatory Response,0.14997355289500514
+white_adipose_tissue::SEC::HALLMARK::Cholesterol Homeostasis,0.12773126784932082
+white_adipose_tissue::SEC::GO::Regulation Of Neuroinflammatory Response (GO:0150077),0.022580581324627674

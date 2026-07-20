@@ -327,6 +327,36 @@ data not yet pulled), and independent/human validation (still blocked
 on OSD-904-916's mRNA arm; OSD-420/690/402/403 and Inspiration4/Twins
 data not yet acquired).
 
+## NMF and Sparse PCA: convergence, then a specific hypothesis (2026-07-19, continued)
+
+Ran the two remaining discovery methods on the same QC-corrected matrix
+as MOFA+, for direct comparability across all four.
+
+**NMF** (`src/state_experiment10_nmf.py`) — fixed the non-negativity
+issue that got it skipped earlier (min-shift each feature by its own
+minimum, preserving all relative structure) rather than skipping it
+again. **NMF1 (p=0.023) and NMF2 (p=0.0095) both separate flight from
+ground**, and NMF2 lands on the same broad, multi-tissue/multi-category
+picture as PCA and MOFA+ — a third independent method, same conclusion.
+
+**Sparse PCA** (`src/state_experiment11_sparse_pca.py`), asked
+specifically for the *minimal* feature set: alpha chosen (before looking
+at results) as the smallest value keeping ≤15 nonzero features per
+component. **SPC1 separates flight from ground very strongly (p=0.0005,
+effect size −2.96)** — the strongest single-component result of any
+method. Its 11-feature minimal set is genuinely coherent: **6 features
+are cholesterol biosynthesis/homeostasis, spread across Liver, both
+adipose depots, and Spleen**, plus interferon response in Liver and
+inflammatory/neuroinflammatory signaling in White adipose.
+
+**Put together: the broad discovery methods (PCA/MOFA+/NMF) agree the
+signal is distributed, not concentrated in one organ. Sparse PCA, asked
+for the minimal explanation, converges on a specific, concrete
+hypothesis: cross-tissue cholesterol metabolism coordination linked to
+an interferon/inflammatory component** — a much more mechanistically
+actionable candidate than "a distributed state," and a natural target
+for the next mechanistic-interpretation step.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
