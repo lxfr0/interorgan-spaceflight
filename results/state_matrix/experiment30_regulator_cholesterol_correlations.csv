@@ -1,0 +1,127 @@
+regulator,tissue,cholesterol_program,correlation,n_mice
+HIF1A,Spleen,HALLMARK::Cholesterol Homeostasis,0.14886138874929294,24
+HIF1A,Spleen,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.5515793435825793,24
+HIF1A,Spleen,SPC1 (sparse-PCA composite),-0.7909075110539393,24
+HIF1A,Cerebrum,HALLMARK::Cholesterol Homeostasis,0.17838171088280894,24
+HIF1A,Cerebrum,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.26536357974171354,24
+HIF1A,Cerebrum,SPC1 (sparse-PCA composite),0.27517955109760367,24
+HIF1A,Liver,HALLMARK::Cholesterol Homeostasis,-0.4041502095284574,24
+HIF1A,Liver,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.2507360455591824,24
+HIF1A,Liver,SPC1 (sparse-PCA composite),-0.41479687617786565,24
+HIF1A,Temporal Bone,HALLMARK::Cholesterol Homeostasis,0.2916935780786933,24
+HIF1A,Temporal Bone,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.07770590410924617,24
+HIF1A,Temporal Bone,SPC1 (sparse-PCA composite),-0.526864487963009,24
+HIF1A,brown adipose tissue,HALLMARK::Cholesterol Homeostasis,-0.3176885558158267,24
+HIF1A,brown adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.5903615311574212,24
+HIF1A,brown adipose tissue,SPC1 (sparse-PCA composite),-0.715695538779172,24
+HIF1A,white adipose tissue,HALLMARK::Cholesterol Homeostasis,-0.3800858147415157,24
+HIF1A,white adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.40832055941012885,24
+HIF1A,white adipose tissue,SPC1 (sparse-PCA composite),-0.7297653290537172,24
+SREBF1,Spleen,HALLMARK::Cholesterol Homeostasis,-0.0950573191050787,24
+SREBF1,Spleen,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.09666762223882797,24
+SREBF1,Spleen,SPC1 (sparse-PCA composite),0.16763346523628161,24
+SREBF1,Cerebrum,HALLMARK::Cholesterol Homeostasis,-0.240839068522014,24
+SREBF1,Cerebrum,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.16954559830019428,24
+SREBF1,Cerebrum,SPC1 (sparse-PCA composite),-0.12911292013978,24
+SREBF1,Liver,HALLMARK::Cholesterol Homeostasis,0.13523714995205968,24
+SREBF1,Liver,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.10943356735448381,24
+SREBF1,Liver,SPC1 (sparse-PCA composite),0.050477232067427456,24
+SREBF1,Temporal Bone,HALLMARK::Cholesterol Homeostasis,0.2140243365377833,24
+SREBF1,Temporal Bone,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.22758391723999705,24
+SREBF1,Temporal Bone,SPC1 (sparse-PCA composite),-0.0008837745027794784,24
+SREBF1,brown adipose tissue,HALLMARK::Cholesterol Homeostasis,0.314529369945063,24
+SREBF1,brown adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.058465053813947086,24
+SREBF1,brown adipose tissue,SPC1 (sparse-PCA composite),-0.0055351785166407414,24
+SREBF1,white adipose tissue,HALLMARK::Cholesterol Homeostasis,0.3247994834180229,24
+SREBF1,white adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.4279768726296339,24
+SREBF1,white adipose tissue,SPC1 (sparse-PCA composite),0.38468640138911236,24
+SREBF2,Spleen,HALLMARK::Cholesterol Homeostasis,0.1762753297677761,24
+SREBF2,Spleen,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.32044631183165756,24
+SREBF2,Spleen,SPC1 (sparse-PCA composite),0.002532964088044237,24
+SREBF2,Cerebrum,HALLMARK::Cholesterol Homeostasis,-0.06518891314288713,24
+SREBF2,Cerebrum,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.011298481383178996,24
+SREBF2,Cerebrum,SPC1 (sparse-PCA composite),-0.1862661872669226,24
+SREBF2,Liver,HALLMARK::Cholesterol Homeostasis,0.8996855021989603,24
+SREBF2,Liver,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.9181845288433975,24
+SREBF2,Liver,SPC1 (sparse-PCA composite),0.8593363147124374,24
+SREBF2,Temporal Bone,HALLMARK::Cholesterol Homeostasis,0.33800020397033576,24
+SREBF2,Temporal Bone,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.12372761473287225,24
+SREBF2,Temporal Bone,SPC1 (sparse-PCA composite),-0.3797952884725093,24
+SREBF2,brown adipose tissue,HALLMARK::Cholesterol Homeostasis,-0.012593587051743706,24
+SREBF2,brown adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.26059820583217863,24
+SREBF2,brown adipose tissue,SPC1 (sparse-PCA composite),-0.31077669063728075,24
+SREBF2,white adipose tissue,HALLMARK::Cholesterol Homeostasis,0.39170300528853486,24
+SREBF2,white adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.22771109596811118,24
+SREBF2,white adipose tissue,SPC1 (sparse-PCA composite),0.11354694417652388,24
+PPARA,Spleen,HALLMARK::Cholesterol Homeostasis,0.18149813056844874,24
+PPARA,Spleen,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.5173554101081407,24
+PPARA,Spleen,SPC1 (sparse-PCA composite),-0.4829090061385489,24
+PPARA,Cerebrum,HALLMARK::Cholesterol Homeostasis,0.09466335848225524,24
+PPARA,Cerebrum,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.1166045373468032,24
+PPARA,Cerebrum,SPC1 (sparse-PCA composite),-0.3231666780712223,24
+PPARA,Liver,HALLMARK::Cholesterol Homeostasis,-0.33580248348113806,24
+PPARA,Liver,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.30102468143515615,24
+PPARA,Liver,SPC1 (sparse-PCA composite),-0.3822324137632378,24
+PPARA,Temporal Bone,HALLMARK::Cholesterol Homeostasis,0.5039064720560122,24
+PPARA,Temporal Bone,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.08627781530976023,24
+PPARA,Temporal Bone,SPC1 (sparse-PCA composite),-0.3177876697286244,24
+PPARA,brown adipose tissue,HALLMARK::Cholesterol Homeostasis,-0.39124907658212216,24
+PPARA,brown adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.5446076940988154,24
+PPARA,brown adipose tissue,SPC1 (sparse-PCA composite),-0.5396416994075456,24
+PPARA,white adipose tissue,HALLMARK::Cholesterol Homeostasis,-0.017615735149969697,24
+PPARA,white adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.14480944101232,24
+PPARA,white adipose tissue,SPC1 (sparse-PCA composite),-0.34778424250693996,24
+PPARG,Spleen,HALLMARK::Cholesterol Homeostasis,-0.10508346492887626,24
+PPARG,Spleen,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.2999469033247987,24
+PPARG,Spleen,SPC1 (sparse-PCA composite),-0.4006579295291589,24
+PPARG,Cerebrum,HALLMARK::Cholesterol Homeostasis,-0.010560881098311726,24
+PPARG,Cerebrum,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.018782488500031558,24
+PPARG,Cerebrum,SPC1 (sparse-PCA composite),-0.2892035535991361,24
+PPARG,Liver,HALLMARK::Cholesterol Homeostasis,-0.07342416380356419,24
+PPARG,Liver,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.09319523334424361,24
+PPARG,Liver,SPC1 (sparse-PCA composite),-0.16630326044644694,24
+PPARG,Temporal Bone,HALLMARK::Cholesterol Homeostasis,0.37970851185184273,24
+PPARG,Temporal Bone,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.2187754486519703,24
+PPARG,Temporal Bone,SPC1 (sparse-PCA composite),-0.0994481313123976,24
+PPARG,brown adipose tissue,HALLMARK::Cholesterol Homeostasis,-0.3167260159194488,24
+PPARG,brown adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.5663960529528949,24
+PPARG,brown adipose tissue,SPC1 (sparse-PCA composite),-0.31241910040809817,24
+PPARG,white adipose tissue,HALLMARK::Cholesterol Homeostasis,-0.049352300438089615,24
+PPARG,white adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.18755789794156824,24
+PPARG,white adipose tissue,SPC1 (sparse-PCA composite),0.11254981807092805,24
+LXR,Spleen,HALLMARK::Cholesterol Homeostasis,0.055676209751270384,24
+LXR,Spleen,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.06439710959945173,24
+LXR,Spleen,SPC1 (sparse-PCA composite),-0.098097309454072,24
+LXR,Cerebrum,HALLMARK::Cholesterol Homeostasis,0.08011709432453937,24
+LXR,Cerebrum,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.11124474766824259,24
+LXR,Cerebrum,SPC1 (sparse-PCA composite),0.005545201552780621,24
+LXR,Liver,HALLMARK::Cholesterol Homeostasis,0.35224731411706434,24
+LXR,Liver,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.39972778988933777,24
+LXR,Liver,SPC1 (sparse-PCA composite),0.2806413664511078,24
+LXR,Temporal Bone,HALLMARK::Cholesterol Homeostasis,0.1477049047956893,24
+LXR,Temporal Bone,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.17362940920702452,24
+LXR,Temporal Bone,SPC1 (sparse-PCA composite),-0.09459162741294785,24
+LXR,brown adipose tissue,HALLMARK::Cholesterol Homeostasis,-0.04440883481828299,24
+LXR,brown adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.24497443422542206,24
+LXR,brown adipose tissue,SPC1 (sparse-PCA composite),-0.1472720016493383,24
+LXR,white adipose tissue,HALLMARK::Cholesterol Homeostasis,0.5197190751717349,24
+LXR,white adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.3182803626830139,24
+LXR,white adipose tissue,SPC1 (sparse-PCA composite),0.21164126222592367,24
+NRF2,Spleen,HALLMARK::Cholesterol Homeostasis,0.492365981911935,24
+NRF2,Spleen,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.23228466739424028,24
+NRF2,Spleen,SPC1 (sparse-PCA composite),-0.06614008062413428,24
+NRF2,Cerebrum,HALLMARK::Cholesterol Homeostasis,0.15143295053000236,24
+NRF2,Cerebrum,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.20499604055215206,24
+NRF2,Cerebrum,SPC1 (sparse-PCA composite),-0.1795319220133903,24
+NRF2,Liver,HALLMARK::Cholesterol Homeostasis,-0.4598839327694298,24
+NRF2,Liver,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.46964249024849525,24
+NRF2,Liver,SPC1 (sparse-PCA composite),-0.5195539746604468,24
+NRF2,Temporal Bone,HALLMARK::Cholesterol Homeostasis,0.4551712124994218,24
+NRF2,Temporal Bone,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.10158386213316456,24
+NRF2,Temporal Bone,SPC1 (sparse-PCA composite),-0.2687086704528782,24
+NRF2,brown adipose tissue,HALLMARK::Cholesterol Homeostasis,-0.051697355465005784,24
+NRF2,brown adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,-0.09371383519042414,24
+NRF2,brown adipose tissue,SPC1 (sparse-PCA composite),-0.0522529857373909,24
+NRF2,white adipose tissue,HALLMARK::Cholesterol Homeostasis,0.09536573035583061,24
+NRF2,white adipose tissue,REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.11350887720980384,24
+NRF2,white adipose tissue,SPC1 (sparse-PCA composite),0.0821655105836253,24

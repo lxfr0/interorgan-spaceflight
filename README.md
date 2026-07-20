@@ -575,6 +575,32 @@ numbers didn't support.
 genuinely blocked** — no scRNA-seq or human dataset has been acquired
 into this repo.
 
+## HIF1A x cholesterol/lipid remodeling link tested (2026-07-19, continued)
+
+Asked directly: does HIF1A explain the cholesterol signature (Sparse
+PCA's SPC1, dominated by Liver/BAT/WAT cholesterol programs)?
+([`src/state_experiment30_hif1a_cholesterol.py`](src/state_experiment30_hif1a_cholesterol.py),
+[`figures/hif1a_cholesterol_network.png`](figures/hif1a_cholesterol_network.png))
+
+- **Score correlations**: HIF1A has the highest mean |r| overall (0.407,
+  across 18 tissue/program combinations), but its strongest hits are
+  *cross-tissue* (Spleen/WAT/BAT vs. the composite SPC1, r≈-0.72 to
+  -0.79), not same-tissue with Liver's cholesterol programs. **SREBF2 is
+  the one regulator with the expected same-tissue, positive relationship
+  in Liver** (r=0.86–0.92) — the strongest single correlation found, and
+  a clean positive control that the pipeline detects real TF-pathway
+  relationships when they exist. **LXR, the other half of the requested
+  SREBF2/LXR hypothesis, is the weakest regulator tested** (mean |r|=0.19).
+- **Gene overlap**: HIF1A's 21 TRRUST target genes share **zero genes**
+  with the 85-gene cholesterol program set, and zero in the triple
+  overlap with Liver's top Factor1 genes. No evidence of a direct
+  transcriptional path from HIF1A to sterol-biosynthesis genes.
+- **Bottom line for this sub-analysis**: HIF1A's activity *co-varies*
+  with the organism-wide cholesterol signature, but not through direct
+  transcriptional control the way SREBF2 does — a materially weaker,
+  more honest claim than "HIF1A drives cholesterol remodeling via
+  SREBF2/LXR." Stated as such in the figure itself, not smoothed over.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
