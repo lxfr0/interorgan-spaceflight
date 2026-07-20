@@ -877,3 +877,17 @@ concern. Phase 6-9 stay implemented-but-unrun by design.
   human = non-invasive translational validation," and every human
   addendum above should be read with that framing, not as an attempt at
   organ-matched replication.
+
+## Manuscript technical-review round completed (2026-07-20)
+
+A detailed technical critique of the manuscript draft raised seven specific findings; all seven were verified against the actual code/data and fixed (see `PROJECT_PROTOCOL.md`'s matching addendum for the full account). Summary:
+
+- Human permutation batteries (OSD-570, OSD-574) are now BH-corrected within their own test families rather than reported as significant on raw $p$; most of what looked like "significant" human validation is now correctly labeled nominal-only.
+- The abstract's tissue-exclusion-robustness claim was rescoped: only the overall PCA-level multivariate signal was tested for robustness to tissue exclusion, not each MOFA+ factor individually (MOFA+ was never refit per exclusion).
+- The master cross-dataset validation table (`human_master_validation_table.py`) now reads every result from its source CSVs at run time instead of hardcoding text, fixing both a tally arithmetic error and the underlying architectural cause of that drift. New total: 43 tests (22 nominal-only, 12 null, 4 support, 4 unexpected, 1 ambiguous), up from the old, miscounted 18-row table.
+- OSD-570's most extreme STAT1 $p$-values are flagged as cell-level (pseudoreplicated) evidence, not astronaut-level ($N=4$) evidence.
+- The LOMO "predictability" test is now described accurately as reusing a full-dataset-derived score (not a fully nested, leakage-free prediction), separately from the genuinely leak-free true-refit LOMO stability analysis in the same script.
+- Six methods/manuscript-vs-code mismatches fixed: PyDESeq2-VST claim (code does manual median-of-ratios+log2), MOFA+ seed (42, not 0, confirmed at every call site), "Freedman-Lane" mislabeling (code does full joint relabeling), regulator panel count (19, not 18), missing dependencies in `requirements.txt`, and un-cached TRRUST/Hallmark gene-set fetches (now frozen at `config/factor_gene_modules_frozen.json`).
+- `sample_map.py` now raises instead of silently ignoring an absent tissue or silently resolving duplicate mouse-tissue rows.
+- Figure 5 was regenerated to show the mouse-level ($N=16$), properly-powered effect size and its bootstrap CI per cell type, replacing the pseudoreplicated cell-level Cohen's $d$ panel.
+- "Mediation analysis" language replaced with "conditional-association (partial-correlation) analysis" throughout; OSD-574 (skin) added everywhere it was previously missing (Introduction, Methods, Data availability); Reference 3 corrected to the real Overbey et al. *Nature* 2024 citation; abstract trimmed and Results headings shortened toward NC's checklist targets.

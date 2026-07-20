@@ -36,6 +36,7 @@ OUT_DIR = Path("results/mouse_scrna")
 FIG_DIR = Path("figures")
 ATLAS_PATH = OUT_DIR / "mouse_scrna_annotated_atlas.h5ad"
 SECONDARY_ATLAS_CONFIG = Path("config/secondary_atlas.json")
+FACTOR_MODULES_CACHE = Path("config/factor_gene_modules_frozen.json")
 
 
 def fetch_hallmark_sets(names: list[str]) -> dict[str, list[str]]:
@@ -51,7 +52,26 @@ def fetch_hallmark_sets(names: list[str]) -> dict[str, list[str]]:
 
 
 def build_factor_gene_sets() -> dict[str, list[str]]:
+    """Returns the Factor1/Factor2 gene modules, reading from a frozen
+    on-disk cache (`config/factor_gene_modules_frozen.json`) if present,
+    rather than re-fetching TRRUST/Hallmark from the network on every
+    call. This closes a real reproducibility gap: without a frozen
+    cache, these "frozen" modules could silently change if the upstream
+    Enrichr/TRRUST content changes, or silently come back empty/partial
+    if a network request fails without raising -- neither of which
+    would be noticed downstream. The cache is written once, the first
+    time this function successfully fetches both sources live; every
+    call after that (including in a different Python session) reuses
+    the frozen file until it is deliberately deleted or regenerated.
+    """
     import json
+
+    if FACTOR_MODULES_CACHE.exists():
+        cached = json.loads(FACTOR_MODULES_CACHE.read_text())
+        print(f"Loaded frozen gene modules from {FACTOR_MODULES_CACHE} "
+              f"(Factor1: {len(cached['Factor1_module'])} genes, Factor2: {len(cached['Factor2_module'])} genes). "
+              f"Delete this file and re-run to refresh from source.")
+        return cached
 
     trrust = fetch_trrust_targets()
     hif1a_targets = set(g.upper() for g in trrust.get("HIF1A mouse", []))
@@ -72,6 +92,10 @@ def build_factor_gene_sets() -> dict[str, list[str]]:
 
     factor1 = sorted(hif1a_targets | hypoxia | glycolysis | cholesterol)
     factor2 = sorted(stat1_targets | stat2_targets | irf9_targets | ifn_alpha | ifn_gamma)
+
+    FACTOR_MODULES_CACHE.parent.mkdir(parents=True, exist_ok=True)
+    FACTOR_MODULES_CACHE.write_text(json.dumps({"Factor1_module": factor1, "Factor2_module": factor2}, indent=1))
+    print(f"Fetched live and froze gene modules to {FACTOR_MODULES_CACHE} for all future calls.")
 
     print(f"Factor1 module: {len(factor1)} genes (HIF1A targets {len(hif1a_targets)}, "
           f"Hypoxia {len(hypoxia)}, Glycolysis {len(glycolysis)}, Cholesterol {len(cholesterol)})")
@@ -116,7 +140,14 @@ def summarize_by_celltype_and_flight(atlas: ad.AnnData) -> pd.DataFrame:
     return report
 
 
-def plot_module_summary(report: pd.DataFrame) -> None:
+def plot_module_summary(report: pd.DataFrame, mouse_level_report: pd.DataFrame) -> None:
+    """Left column: per-cell-type mean module score (which cells express each
+    signature; a compositional, well-powered comparison across all cells).
+    Right column: the properly-powered mouse-level (N=16 mice) flight-vs-ground
+    estimate and its bootstrap 95% CI for the same cell types, NOT the raw
+    per-cell Cohen's d -- that statistic pseudoreplicates across thousands of
+    cells from 16 mice and is not shown as an effect-size claim (see
+    mouse_level_pseudobulk_test)."""
     fig, axes = plt.subplots(2, 2, figsize=(15, 11))
 
     for i, module in enumerate(["Factor1_module", "Factor2_module"]):
@@ -129,11 +160,17 @@ def plot_module_summary(report: pd.DataFrame) -> None:
         ax.set_title(f"{module}: overall mean by cell type\n(which cells express this signature)")
 
         ax = axes[i, 1]
-        colors = ["#b91c1c" if d > 0 else "#1d4ed8" for d in sub["cohens_d_flight_vs_ground"]]
-        ax.barh(sub["cell_type"], sub["cohens_d_flight_vs_ground"], color=colors)
+        ml = mouse_level_report[mouse_level_report["module"] == module].set_index("cell_type")
+        ml = ml.reindex(sub["cell_type"]).dropna(subset=["mouse_level_diff_flight_minus_ground"])
+        diffs = ml["mouse_level_diff_flight_minus_ground"]
+        err_lo = diffs - ml["bootstrap_ci_lo"]
+        err_hi = ml["bootstrap_ci_hi"] - diffs
+        colors = ["#b91c1c" if d > 0 else "#1d4ed8" for d in diffs]
+        ax.barh(ml.index, diffs, xerr=[err_lo, err_hi], color=colors, capsize=3, ecolor="black")
         ax.axvline(0, color="black", linewidth=0.8)
-        ax.set_xlabel("Cohen's d (flight vs ground)")
-        ax.set_title(f"{module}: flight vs. ground effect size by cell type\n(red = up in flight, blue = down in flight)")
+        ax.set_xlabel("Mouse-level flight $-$ ground difference (95% bootstrap CI)")
+        ax.set_title(f"{module}: mouse-level effect by cell type ($N=16$ mice)\n"
+                      "(properly powered; permutation $p>0.46$ for all cell types, see text)")
 
     fig.suptitle("Mouse bone marrow scRNA: which cells carry the Factor1/Factor2 bulk signatures?\n"
                   "(OSD-402/403, femur+humerus, 168,245 cells, 10 annotated populations)",
@@ -193,10 +230,19 @@ def mouse_level_pseudobulk_test(atlas_obs: pd.DataFrame, n_perm: int = 2000, see
                 null.append(perm[:n_flt].mean() - perm[n_flt:].mean())
             p = float(np.mean(np.abs(null) >= abs(observed)))
 
+            boot = []
+            flt_vals, gc_vals = flt.values, gc.values
+            for _ in range(n_perm):
+                b_flt = rng.choice(flt_vals, size=len(flt_vals), replace=True)
+                b_gc = rng.choice(gc_vals, size=len(gc_vals), replace=True)
+                boot.append(b_flt.mean() - b_gc.mean())
+            ci_lo, ci_hi = np.percentile(boot, [2.5, 97.5])
+
             rows.append({
                 "module": module, "cell_type": cell_type, "n_mice": len(df),
                 "n_flight_mice": n_flt, "n_ground_mice": len(gc),
                 "mouse_level_diff_flight_minus_ground": observed, "permutation_p": p,
+                "bootstrap_ci_lo": ci_lo, "bootstrap_ci_hi": ci_hi,
             })
 
     report = pd.DataFrame(rows).sort_values("permutation_p")
@@ -219,15 +265,15 @@ def run_factor_module_mapping():
     report = summarize_by_celltype_and_flight(atlas)
     print(report.sort_values(["module", "mean_score_overall"], ascending=[True, False]).to_string(index=False))
 
-    print("\n=== Step 4: figures ===")
-    plot_module_summary(report)
+    print("\n=== Step 4: mouse-level (properly powered) permutation test ===")
+    perm_report = mouse_level_pseudobulk_test(atlas.obs)
+
+    print("\n=== Step 5: figures ===")
+    plot_module_summary(report, perm_report)
     plot_umap(atlas)
 
     atlas.obs.to_csv(OUT_DIR / "mouse_scrna_cell_annotations_with_modules.csv")
     print(f"\nWrote {OUT_DIR / 'mouse_scrna_cell_annotations_with_modules.csv'}")
-
-    print("\n=== Step 5: mouse-level (properly powered) permutation test ===")
-    perm_report = mouse_level_pseudobulk_test(atlas.obs)
 
     return report, perm_report
 

@@ -27,13 +27,38 @@ def load_runsheet(path: str = "data/raw/OSD-457/runsheet.csv") -> pd.DataFrame:
 
 
 def build_sample_map(df: pd.DataFrame, tissues: list[str] = ALL_TISSUES) -> pd.DataFrame:
-    """One row per mouse x tissue, restricted to the given tissues."""
+    """One row per mouse x tissue, restricted to the given tissues.
+
+    Raises rather than silently proceeding on two conditions that would
+    otherwise change tissue coverage or the experimental unit without
+    notice: (1) a requested tissue that is absent from `df` entirely
+    (e.g. a typo'd or renamed tissue label), and (2) duplicate
+    mouse-tissue rows, which `pivot_table`'s `aggfunc` would otherwise
+    silently resolve by picking one arbitrarily.
+    """
+    present_tissues = set(df["tissue"].unique())
+    missing = [t for t in tissues if t not in present_tissues]
+    if missing:
+        raise ValueError(
+            f"Requested tissue(s) not present in the runsheet at all: {missing}. "
+            f"This would otherwise silently drop them from tissue coverage."
+        )
+
     sub = df[df["tissue"].isin(tissues)].copy()
+    dup_mask = sub.duplicated(subset=["mouse", "tissue"], keep=False)
+    if dup_mask.any():
+        dups = sub.loc[dup_mask, ["mouse", "tissue", "Sample Name"]].sort_values(["mouse", "tissue"])
+        raise ValueError(
+            f"Duplicate mouse x tissue rows found (would otherwise be silently resolved by "
+            f"pivot_table's aggfunc, picking one arbitrarily and potentially altering the "
+            f"experimental unit):\n{dups.to_string(index=False)}"
+        )
+
     sample_map = sub.pivot_table(
         index=["mouse", "genotype", "flight"],
         columns="tissue",
         values="Sample Name",
-        aggfunc="first",
+        aggfunc="first",  # safe now: duplicates are ruled out above, this is just pivot_table's required API
     ).reset_index()
     return sample_map
 
