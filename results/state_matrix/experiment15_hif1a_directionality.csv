@@ -1,0 +1,7 @@
+tissue,flight_ground_diff,permutation_p,direction
+Spleen,1.40022592369344,0.0005,flight HIGHER
+brown adipose tissue,0.9281775826495087,0.019,flight HIGHER
+white adipose tissue,0.9053560768266209,0.026,flight HIGHER
+Temporal Bone,0.7639019516088779,0.0675,flight HIGHER
+Cerebrum,-0.4761665730537149,0.266,flight LOWER
+Liver,0.2489653001710767,0.543,flight HIGHER
