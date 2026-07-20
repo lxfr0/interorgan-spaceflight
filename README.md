@@ -674,6 +674,85 @@ downloading) mouse scRNA data.
   pipeline (pydeseq2, gseapy, mofapy2, sklearn, statsmodels) still
   works unchanged before proceeding.
 
+## mTORC1 mechanistic architecture: four-part deep dive (2026-07-19, continued)
+
+Direct test of whether mTORC1 is a genuine bridge or just another name
+for HIF1A.
+([`src/state_experiment32_mtorc1_mechanism.py`](src/state_experiment32_mtorc1_mechanism.py),
+[`figures/mtorc1_mechanism_summary.png`](figures/mtorc1_mechanism_summary.png))
+
+1. **mTORC1 vs. Factor1, all tissues**: strong in white adipose
+   (r=0.66), brown adipose (r=0.57), Liver (r=0.42); null in Temporal
+   Bone/Spleen/Cerebrum.
+2. **Factor1 ~ HIF1A + mTORC1 + SREBF2 regression**: mTORC1 adds
+   significant unique variance **only in white adipose tissue** (ΔR²=0.115,
+   p=0.029); borderline in brown adipose/Temporal Bone; **essentially
+   nothing in Liver** (ΔR²=0.002, p=0.77) once HIF1A+SREBF2 are already
+   in the model. mTORC1 is a real but tissue-specific bridge, strongest
+   in adipose tissue — not a universal HIF1A stand-in.
+3. **Upstream regulators**: **TSC2 is the standout** — negatively
+   correlated with mTORC1 signaling in **all 6 of 6 tissues** (mean
+   |r|=0.58), exactly matching its textbook role as a direct mTORC1
+   inhibitor. DDIT4/REDD1 tracks HIF1A as expected (mean |r|=0.34) but
+   is a weaker mTORC1 correlate — plausibly because REDD1 acts
+   post-translationally. RHEB is mixed-sign (mRNA level is a poor proxy
+   for its GTP-loading-driven activity — a declared limitation).
+4. **mTORC1 vs. immune axis**: connects to STAT1/NFkB/Factor2, but in a
+   *complementary* tissue pattern to the metabolic bridge — strongest
+   in Spleen, Liver, and Temporal Bone (immune/marrow-rich tissues)
+   rather than adipose. Picture: mTORC1's role is tissue-context-
+   dependent, touching whichever axis (metabolic or immune) dominates
+   in that tissue.
+
+**Claim stated at the strength the data support**: "mTORC1 emerges as a
+candidate regulatory bridge linking HIF1A-associated stress adaptation
+with SREBF2-driven cholesterol remodeling, tissue-specific (strongest
+in adipose), plausibly extending to immune remodeling in immune-rich
+tissues" — not "mTORC1 controls spaceflight adaptation." No
+perturbation data exists here; everything is correlational/regression
+on bulk module scores.
+
+## Tier 1: mouse single-cell mapping (OSD-402/403) (2026-07-19, continued)
+
+Which cells generate Factor1 and Factor2? Built a bone marrow scRNA
+atlas from OSD-402 (femur) + OSD-403 (humerus), 16 mice, 168,245 QC-
+passing cells, 46 Leiden clusters annotated to 10 populations via
+declared marker panels.
+([`src/mouse_scrna_atlas.py`](src/mouse_scrna_atlas.py),
+[`src/mouse_scrna_factor_modules.py`](src/mouse_scrna_factor_modules.py),
+[`figures/mouse_scrna_factor_module_by_celltype.png`](figures/mouse_scrna_factor_module_by_celltype.png),
+[`figures/mouse_scrna_umap_factor_modules.png`](figures/mouse_scrna_umap_factor_modules.png))
+
+- **Factor1 module (HIF1A/hypoxia/glycolysis/cholesterol) is highest in
+  Neutrophils and Monocyte/Macrophages** — matching known
+  immunometabolism biology (these are the most glycolysis-dependent,
+  hypoxia-adapted immune cells; HIF1A is specifically required for
+  neutrophil function in hypoxic marrow).
+- **Factor2 module (STAT1/STAT2/IRF9/interferon) is highest in T
+  cells** — and this **converges directly with the human OSD-570
+  finding** (STAT1 significantly up in CD8+ T cells, not
+  monocytes/DCs). T cells carrying the interferon signature in both an
+  independent mouse dataset and an independent human dataset is a real
+  cross-species consistency check, not something either analysis was
+  built to produce.
+- **Flight vs. ground, corrected for pseudoreplication**: naive
+  cell-level comparisons (thousands of cells/group) showed apparent
+  differences, but cells within a mouse aren't independent samples.
+  Properly aggregated to N=16 mice (8 flight/8 ground) with a
+  permutation test on the mouse-level means: **no cell type shows a
+  significant flight effect for either module** (all p>0.46). The valid
+  finding here is about **which cells carry each signature**, not
+  whether spaceflight changes it within them — that needs more mice or
+  a different design.
+- **Declared limitation**: bone marrow has no hepatocytes/adipocytes,
+  so it can't speak to Factor1's Liver/BAT/WAT-dominant loadings
+  directly — only the immune/progenitor compartment.
+- **Environment fixes along the way**: a broken tensorflow/numpy2
+  import chain inside scanpy's UMAP connectivity path (scanpy fell back
+  gracefully, verified by inspecting the saved embedding directly) and
+  a marker-panel naming bug (forward slashes aren't valid HDF5 keys) —
+  both documented in PROJECT_PROTOCOL.md for reproducibility.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
