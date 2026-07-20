@@ -1,0 +1,16 @@
+tissue,program,category,Factor5
+Temporal_Bone,REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,bone_mineral_homeostasis,1.225680723787088
+Temporal_Bone,REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,bone_mineral_homeostasis,1.204021808154136
+Temporal_Bone,HALLMARK::Reactive Oxygen Species Pathway,antioxidant_stress,-0.48832567477371963
+Temporal_Bone,"REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",vascular_coagulation,-0.3731557658320354
+Temporal_Bone,REACTOME::Glycolysis R-HSA-70171,glycolysis,-0.3449422491263872
+Temporal_Bone,HALLMARK::PI3K/AKT/mTOR  Signaling,insulin_response,-0.3404135258517647
+Temporal_Bone,REACTOME::Cholesterol Biosynthesis R-HSA-191273,lipid_synthesis,0.26112288220982693
+Temporal_Bone,HALLMARK::DNA Repair,dna_damage_response,-0.23452566755266865
+Temporal_Bone,HALLMARK::Cholesterol Homeostasis,lipid_synthesis,0.22620152164637491
+white_adipose_tissue,HALLMARK::Coagulation,vascular_coagulation,-0.19214976441801365
+white_adipose_tissue,"REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",vascular_coagulation,-0.18575376314973502
+white_adipose_tissue,REACTOME::Collagen Formation R-HSA-1474290,extracellular_matrix,0.1726071252751704
+white_adipose_tissue,REACTOME::Neuronal System R-HSA-112316,neuroinflammatory_synaptic_stress,0.167627694276492
+Liver,HALLMARK::PI3K/AKT/mTOR  Signaling,insulin_response,-0.1487820390608142
+Temporal_Bone,REACTOME::Collagen Formation R-HSA-1474290,extracellular_matrix,0.1440074755648469

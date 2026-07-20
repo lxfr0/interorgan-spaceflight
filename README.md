@@ -457,6 +457,54 @@ subset. Still correlational, not causal or perturbation-tested — but
 three independent analytical approaches (score correlation,
 directionality, gene-level GSEA) now agree.
 
+## Factor2 completed, Factor3 dropped, Factor4/5 characterized (2026-07-19, continued)
+
+Built a proper permutation battery testing flight, genotype, and
+genotype×flight interaction for all 5 MOFA factors:
+
+| Factor | Flight p | Genotype p | Interaction p |
+|---|---|---|---|
+| Factor1 | **0.006** | 0.641 | 0.576 |
+| Factor2 | **0.0085** | 0.082 | 0.700 |
+| Factor3 | 0.0685 | 0.350 | 0.328 |
+| Factor4 | 0.762 | **0.032** | 0.115 |
+| Factor5 | 0.629 | **0.021** | 0.278 |
+
+**Factor2: closed out.** Flight-associated, genotype a non-significant
+trend only. STAT1 in white adipose alone is the strongest single
+regulator correlate (r=−0.78) — the canonical interferon-response
+factor, matching Factor2's own character. 100% bootstrap/LOMO stability.
+
+**Factor3: dropped.** Doesn't pass flight, genotype, or interaction
+tests — despite interesting Temporal-Bone/bone-mineral loadings, it
+isn't tied to any experimental variable. Per instruction, not pursued
+further.
+
+**Factor4 and Factor5: characterized instead — both genuinely new,
+genotype-specific findings, distinct from the flight-associated
+Factor1/2:**
+
+- **Factor4 (87% Brown Adipose Tissue)**: elevated interferon/
+  inflammatory signaling (interferon γ/α, TNF-α/NF-κB, microglial
+  activation) specifically in Nrf2KO mice — the expected direction,
+  since NRF2 normally suppresses inflammatory programs. Top regulator
+  correlate is NF-κB in BAT (r=0.59); NRF2 itself is only moderate and
+  inconsistent across tissues — reported honestly, not oversold as a
+  clean single-regulator story. 99.9% bootstrap, 100% LOMO stability.
+- **Factor5 (88% Temporal Bone)**: dominated by bone/mineral
+  homeostasis (69% of variance) — RUNX2/osteoblast-differentiation
+  programs elevated in Nrf2KO, alongside *lower* Reactive-Oxygen-
+  Species-Pathway gene expression (mechanistically sensible, since that
+  gene set substantially overlaps NRF2's own antioxidant targets).
+  NRF2 itself correlates strongest in Liver (r=−0.40), directionally
+  right but not in the dominant tissue. 99.8% bootstrap, 100% LOMO.
+
+**Together: Nrf2 genetic background creates a distinct, robust,
+tissue-localized baseline signature — BAT-immune (Factor4) and
+Temporal-Bone-skeletal (Factor5) — entirely independent of the flight
+response captured in Factor1/2.** This is the plan's "Outcome B,"
+found in Factor4/5 rather than Factor3.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the

@@ -1,0 +1,16 @@
+tissue,program,category,Factor4
+brown_adipose_tissue,HALLMARK::Interferon Gamma Response,interferon_response,0.8724914827326639
+brown_adipose_tissue,GO::Microglial Cell Activation (GO:0001774),neuroinflammatory_synaptic_stress,0.749376688067055
+brown_adipose_tissue,HALLMARK::Inflammatory Response,inflammatory_signaling,0.7059265343306459
+brown_adipose_tissue,HALLMARK::Interferon Alpha Response,interferon_response,0.6686682406758123
+brown_adipose_tissue,REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,bone_mineral_homeostasis,0.6478588500513246
+brown_adipose_tissue,HALLMARK::TNF-alpha Signaling via NF-kB,inflammatory_signaling,0.6334053472697261
+brown_adipose_tissue,REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,bone_mineral_homeostasis,0.6140385242469836
+brown_adipose_tissue,HALLMARK::p53 Pathway,dna_damage_response,0.5011951154456021
+brown_adipose_tissue,HALLMARK::Apoptosis,apoptosis,0.4861359594909621
+brown_adipose_tissue,HALLMARK::Fatty Acid Metabolism,fatty_acid_oxidation,-0.4526251191578168
+brown_adipose_tissue,REACTOME::Extracellular Matrix Organization R-HSA-1474244,extracellular_matrix,0.4497421002294856
+brown_adipose_tissue,HALLMARK::Oxidative Phosphorylation,mitochondrial_respiration,-0.4378053727262571
+Cerebrum,HALLMARK::Reactive Oxygen Species Pathway,antioxidant_stress,-0.42992915761473555
+brown_adipose_tissue,REACTOME::Collagen Formation R-HSA-1474290,extracellular_matrix,0.385724762182713
+brown_adipose_tissue,REACTOME::Vitamin D (Calciferol) Metabolism R-HSA-196791,bone_mineral_homeostasis,-0.3476343426055357
