@@ -826,3 +826,23 @@ concern. Phase 6-9 stay implemented-but-unrun by design.
   scoring pipeline's gene-overlap filter; not yet root-caused.
 - Phase 10's usable scRNA-seq sample size is likely much smaller than
   the raw ISA row count suggests.
+- **No human dataset matches the mouse multi-organ design.** We did not
+  identify a publicly available human astronaut dataset with
+  longitudinal, multi-organ transcriptomic profiling comparable to the
+  mouse OSD-457 atlas (liver, adipose, spleen, bone, brain-adjacent
+  tissue, all from the same animals). This is **not** "human organ data
+  doesn't exist" — it may exist in restricted/future NASA/other
+  archives not searched here, or emerge later — only that a systematic
+  search of OSDR's public Inspiration4/Twins-Study-adjacent holdings
+  (OSD-569/570/571/574/575) turned up peripheral blood, PBMC, and
+  plasma data, not organ-resolved sampling. Astronauts cannot undergo
+  invasive multi-organ biopsy, so this asymmetry is close to unavoidable
+  for any human spaceflight cohort, not a gap specific to this search.
+  Consequently, mouse-to-human validation in this project tests
+  **conservation of molecular programs at the pathway/module level**
+  (does the Factor1/Factor2 "adaptation language" appear in human
+  blood/plasma), not **tissue-to-tissue correspondence** (mouse liver
+  vs. human liver) — the design is "mouse = organ-resolved discovery,
+  human = non-invasive translational validation," and every human
+  addendum above should be read with that framing, not as an attempt at
+  organ-matched replication.
