@@ -753,6 +753,44 @@ declared marker panels.
   a marker-panel naming bug (forward slashes aren't valid HDF5 keys) —
   both documented in PROJECT_PROTOCOL.md for reproducibility.
 
+## Deep human Factor1 validation: mixed, not a clean confirmation (2026-07-19, continued)
+
+User priority: strengthen the human bridge for Factor1 specifically
+(ranked above further mouse analysis). Four analyses reusing the exact
+mouse Factor1/Factor2 gene modules.
+([`src/human_factor1_deep_validation.py`](src/human_factor1_deep_validation.py),
+[`figures/human_factor1_deep_validation_summary.png`](figures/human_factor1_deep_validation_summary.png))
+
+- **Plasma proteomics GSEA (full 1765-protein panel)**: null — neither
+  Factor1 nor Factor2 module is significantly enriched postflight.
+- **PBMC snRNA, cell-type-resolved**: **Factor2 significantly down in
+  myeloid cells** (p=0.015–0.023) — this *reinforces* the T-cell-
+  specific interferon story (myeloid cells relatively down-shifted
+  while T cells carry the signal, matching both the mouse finding and
+  the earlier human STAT1-in-T-cells result). Factor1 in myeloid cells
+  is only borderline (p=0.075) — the "Factor1 in myeloid cells"
+  prediction is not clearly confirmed here.
+- **Extended serum HIF1A-network proteins (EPO, GDF15, FGF21, FTH1,
+  N=4)**: doesn't support simple activation. EPO has no clear
+  direction. **GDF15 and FGF21 — both stress hormones that normally
+  *increase* under metabolic stress — instead decrease in all 4/4
+  astronauts.** A genuinely unexpected result, reported honestly rather
+  than smoothed over.
+- **Plasma metabolomics (full 655-metabolite panel)**: **cholesterol
+  significantly up acutely** (adj.p=0.014) — the clearest, most
+  FDR-robust piece of human Factor1 evidence found. **Pyruvate
+  significantly down** in two comparisons (adj.p=0.007, 0.038) — a
+  real signal, but ambiguous for a "glycolysis increased" reading.
+
+**Honest bottom line**: the **cholesterol/lipid remodeling component of
+Factor1 has the clearest human support**; the **HIF1A/glycolysis
+component does not replicate cleanly** at N=4 and shows some
+directionally unexpected findings (GDF15, FGF21 down). The correct
+statement is "the lipid axis of Factor1 shows the strongest evidence of
+human translation; the hypoxia/glycolysis axis does not confirm cleanly
+at this sample size and warrants follow-up" — not "Factor1 is conserved
+in humans."
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
