@@ -1,0 +1,3 @@
+pathway_proxy,n_genes,n_hif1a_overlap,hif1a_overlap_genes,n_cholesterol_overlap,cholesterol_overlap_genes
+AMPK_signaling,29,0,,0,
+mTORC1_signaling,200,0,,20,CD9; CYP51A1; DHCR24; DHCR7; EBP; FADS2; HMGCR; HMGCS1; IDI1; LDLR; LGMN; NFIL3; NIBAN1; SC5D; SCD; SQLE; STARD4; TM7SF2; TMEM97; TRIB3

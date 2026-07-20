@@ -601,6 +601,40 @@ PCA's SPC1, dominated by Liver/BAT/WAT cholesterol programs)?
   more honest claim than "HIF1A drives cholesterol remodeling via
   SREBF2/LXR." Stated as such in the figure itself, not smoothed over.
 
+## What connects HIF1A and cholesterol? mTORC1 identified as the bridge (2026-07-19, continued)
+
+Direct follow-up: if HIF1A doesn't directly drive cholesterol genes,
+what does coordinate the two programs?
+([`src/state_experiment31_hif1a_cholesterol_bridge.py`](src/state_experiment31_hif1a_cholesterol_bridge.py),
+[`figures/hif1a_cholesterol_bridge_network.png`](figures/hif1a_cholesterol_bridge_network.png))
+Tested PPARA, FOXO, AMPK signaling, and mTORC1 signaling as candidate
+intermediates.
+
+- **mTORC1 signaling is the strongest bridge candidate**, especially in
+  adipose tissue: it correlates with *both* HIF1A (r=-0.58 WAT, -0.50
+  BAT) and the cholesterol axis (r=0.75–0.78 WAT, 0.59–0.67 BAT);
+  controlling for it **shrinks the raw HIF1A-cholesterol correlation by
+  25% (WAT) and 16% (BAT)**; and — the strongest piece of evidence —
+  the Hallmark mTORC1 Signaling gene set **directly shares 20 of the 85
+  cholesterol-program genes**, including nearly the whole core sterol-
+  biosynthesis cascade (HMGCR, HMGCS1, SQLE, IDI1, DHCR7, DHCR24, LDLR).
+- **AMPK signaling** is a secondary, BAT-specific candidate (24%
+  mediation shrinkage there) but shares zero genes with either side —
+  any bridging role is activity-level, not transcriptional.
+- **PPARA** gives modest, uniform mediation across every tissue (6–11%
+  shrinkage) but minimal gene overlap (2 genes). **FOXO is not
+  supported** as a bridge (~0% mediation shrinkage).
+- **Biological read, stated at the strength the data support**: this
+  pattern — HIF1A up, mTORC1 signaling down, cholesterol program down —
+  matches known biology (HIF1A/REDD1-TSC-mTORC1 inhibition under
+  hypoxia; mTORC1-driven SREBP lipogenesis). It's module-score
+  correlation and partial correlation on bulk data, not a causal
+  mediation experiment — supports plausibility, doesn't prove it.
+
+**Updated Figure 2 framing**: not "HIF1A → cholesterol," but "whole-
+organism adaptation state → HIF1A axis + cholesterol axis, coordinated
+via mTORC1" — the more defensible, and now better-supported, model.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
