@@ -541,6 +541,40 @@ not supported at all. The real Nrf2-dependent findings in this project
 remain exactly where already established — Factor4/5's own baseline
 signature — not a modifier of the flight response captured in Factor1/2.
 
+## Phase 2 (regulatory analysis) completed; Phase 3 (Two-Axis Map) built (2026-07-19, continued)
+
+**Phase 2**: added the 5 regulators from the user's list not already in
+the 13-regulator panel — LXR, IRF1, STAT2, IRF9, CEBPB (LXR scored as
+NR1H3/LXR-alpha only, since NR1H3/LXR-beta has no TRRUST entry in either
+species; STAT2/IRF9 ortholog-matched from human, same convention used
+for HSF1 earlier).
+
+**Final 18-regulator ranking**:
+- **Factor1** — HIF1A (0.575) remains the single strongest regulator
+  across *every* category (metabolic: PPARA 0.394 best; stress: HIF1A
+  0.575; immune: NF-κB 0.234 best) — confirmed again against the
+  complete requested panel.
+- **Factor2** — interferon category: **STAT1 (0.348), STAT2 (0.250),
+  and IRF9 (0.247) are the top three** — these three specifically form
+  the canonical **ISGF3 complex**, the actual STAT1-STAT2-IRF9
+  heterotrimer that drives type-I interferon signaling. An unprompted
+  biological coherence check: the panel recovered the textbook-correct
+  complex, not an arbitrary top-3. Adipose inflammation: NF-κB (0.373)
+  leads.
+
+**Phase 3 — Two-Axis Adaptation Map**
+([`figures/two_axis_adaptation_map.png`](figures/two_axis_adaptation_map.png)):
+Factor1 (x) vs. Factor2 (y) per mouse, colored by flight, shaped by
+genotype. **Ground and flight mice separate visibly along Factor1; WT
+and Nrf2KO do not form distinct sub-clusters within either flight
+group** — a direct visual match to the already-established statistical
+finding of no genotype interaction, not built to show a divergence the
+numbers didn't support.
+
+**Phase 4 (single-cell) and Phase 5 (human translation) remain
+genuinely blocked** — no scRNA-seq or human dataset has been acquired
+into this repo.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
