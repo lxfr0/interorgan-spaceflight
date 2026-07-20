@@ -260,6 +260,36 @@ analyses that depend on them (Phase 4's score, Experiment 3's ranking),
 but they don't undermine the broader, now-validated multi-tissue
 state-separation result.
 
+## QC-aware residualization recovers a richer driver picture (2026-07-19, continued)
+
+Rather than excluding BAT/Liver outright, built a per-tissue QC-PC1 (from
+the 7 core QC variables) and regressed it out of every program score
+before rebuilding the state matrix
+(`src/state_experiment6_qc_residualization.py`,
+`state_experiment7_qc_corrected_rerun.py`). Results, materially
+different from both the raw and BAT/Liver-excluded analyses:
+
+- State separation stays highly significant (p=0.0005, effect size
+  7.14 — between the raw baseline's 9.12 and the excluded-tissue
+  result's 5.55, exactly as expected from partial signal recovery).
+- PC1/PC2 tissue-variance shares are now evenly spread across all 6
+  tissues, no single one dominating.
+- **Liver remains the top driver (R²=0.246, down from 0.42 raw but
+  still clearly positive)** — a real signal, partially but not entirely
+  QC-confounded. **BAT flips from the worst raw predictor (R²=−0.40) to
+  a positive one (R²=0.153)**, on par with Temporal Bone (0.153) and
+  White adipose (0.140). Spleen (0.011) and Cerebrum (−0.143) are not
+  supported as drivers either way.
+
+**A four-tissue driver picture (Liver, Temporal Bone, BAT, White
+adipose) is now the most defensible candidate set** — replacing both
+"Liver alone" and "no driver." Caveat: this correction used only the
+original 7 QC variables, not each tissue's full comprehensively-flagged
+set (13 for BAT, 9 for Liver, including the specific degradation/
+strandedness signatures found earlier) — a correction built from those
+would likely refine this further and is the natural next step before
+treating this four-tissue set as settled.
+
 ## Bottom line (2026-07-19, updated after the bounded BAT investigation)
 
 **This project has not produced a validated biological finding, and the
