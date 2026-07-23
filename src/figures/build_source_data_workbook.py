@@ -1,11 +1,15 @@
 """Assembles paper/source_data.xlsx: one sheet per main-text and
 supplementary figure with the plotted numerical values and statistical
 annotations underlying it (n, exact P/q, CI, effect size), per Nature
-Communications' source-data requirement. Figures 1 and 4 are schematics
-with no plotted data series (Fig. 4's numeric annotations are already
-exact values quoted in its own text elements, not summarized data --
-see Methods/Results for their source computations) and are not given
-sheets here.
+Communications' source-data requirement. Figure 1 is a schematic with no
+plotted data series and is not given a sheet here. The former Figure 4
+(HIF1A/cholesterol/mTORC1 causal schematic) was retired from the
+manuscript entirely (not moved to supplementary) since it was a
+conceptual diagram, not a data figure. The former Figure 3
+(mTORC1-bridge statistics, plot_fig3_corrected.py) moved to
+Supplementary Fig. S3 -- its sheets are prefixed SuppS3 below. The new
+main Figure 3 (Factor 1's biological composition and tissue robustness,
+plot_fig3_factor1_structure.py) has no mTORC1 content.
 
 Run directly:
     python src/figures/build_source_data_workbook.py
@@ -17,7 +21,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import pandas as pd
 
-from figures.plot_fig3_corrected import main as build_fig3_data
+from figures.plot_fig3_corrected import main as build_supp_fig_s3_data
+from figures.plot_fig3_factor1_structure import main as build_fig3_data
 
 STATE_DIR = Path("results/state_matrix")
 GSE_DIR = Path("results/gse295428_replication")
@@ -53,6 +58,27 @@ def sheet_fig6expanded() -> pd.DataFrame:
     return pd.concat([primary, expanded], ignore_index=True)
 
 
+def sheet_supp_fig_s3(supp_s3_data: dict) -> dict[str, pd.DataFrame]:
+    return {
+        "SuppS3A_mTORC1_vs_Factor1": supp_s3_data["panel_a"],
+        "SuppS3A2_WAT_per_mouse": supp_s3_data["panel_a2_wat_mouse_level"].reset_index().rename(columns={"index": "mouse"}),
+        "SuppS3B_nested_regression": supp_s3_data["panel_b"],
+        "SuppS3C_upstream_regulators": supp_s3_data["panel_c"],
+        "SuppS3D_immune_axis": supp_s3_data["panel_d"],
+    }
+
+
+def sheet_fig3_structure(fig3_data: dict) -> dict[str, pd.DataFrame]:
+    return {
+        "Fig3A_composition_r": fig3_data["panel_a_r"],
+        "Fig3A_composition_p": fig3_data["panel_a_p"],
+        "Fig3A_composition_q": fig3_data["panel_a_q"],
+        "Fig3B_top_loadings": fig3_data["panel_b_top_loadings"],
+        "Fig3C_per_mouse_scores": fig3_data["panel_c_scores"],
+        "Fig3D_robustness": fig3_data["panel_d_robustness"],
+    }
+
+
 def sheet_supp_fig_s1() -> dict[str, pd.DataFrame]:
     return {
         "SuppS1_STAT1_by_celltype": pd.read_csv(HUMAN_DIR / "human1_stat_isgf3_by_celltype.csv"),
@@ -75,17 +101,14 @@ def sheet_supp_fig_s2() -> dict[str, pd.DataFrame]:
 
 def main():
     fig3_data = build_fig3_data()
+    supp_s3_data = build_supp_fig_s3_data()
 
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     with pd.ExcelWriter(OUT_PATH, engine="openpyxl") as writer:
         sheet_fig2().to_excel(writer, sheet_name="Fig2_two_axis_map", index=False)
 
-        fig3_data["panel_a"].to_excel(writer, sheet_name="Fig3A_mTORC1_vs_Factor1", index=False)
-        fig3_data["panel_a2_wat_mouse_level"].reset_index().rename(columns={"index": "mouse"}).to_excel(
-            writer, sheet_name="Fig3A2_WAT_per_mouse", index=False)
-        fig3_data["panel_b"].to_excel(writer, sheet_name="Fig3B_nested_regression", index=False)
-        fig3_data["panel_c"].to_excel(writer, sheet_name="Fig3C_upstream_regulators", index=False)
-        fig3_data["panel_d"].to_excel(writer, sheet_name="Fig3D_immune_axis", index=False)
+        for name, df in sheet_fig3_structure(fig3_data).items():
+            df.to_excel(writer, sheet_name=name, index=False)
 
         for name, df in sheet_fig5().items():
             df.to_excel(writer, sheet_name=name, index=False)
@@ -99,6 +122,9 @@ def main():
             df.to_excel(writer, sheet_name=name, index=False)
 
         for name, df in sheet_supp_fig_s2().items():
+            df.to_excel(writer, sheet_name=name, index=False)
+
+        for name, df in sheet_supp_fig_s3(supp_s3_data).items():
             df.to_excel(writer, sheet_name=name, index=False)
 
     print(f"Wrote {OUT_PATH}")
