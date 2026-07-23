@@ -123,9 +123,11 @@ def main():
             "human analyses therefore test conservation of mouse-derived molecular programs, not organ-to-organ correspondence.",
             ha="center", fontsize=11, style="italic", color="#444444", linespacing=1.6)
 
-    fig.savefig(OUT_PATH, dpi=150, facecolor="white", bbox_inches="tight")
+    for ext in ("pdf", "png"):
+        out_path = OUT_PATH.with_suffix(f".{ext}")
+        fig.savefig(out_path, dpi=300 if ext == "png" else None, facecolor="white", bbox_inches="tight")
+        print("Wrote", out_path)
     plt.close(fig)
-    print("Wrote", OUT_PATH)
 
 
 if __name__ == "__main__":

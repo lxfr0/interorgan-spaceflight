@@ -11,6 +11,21 @@ import numpy as np
 from scipy import stats
 
 
+def pearson_r_ci(r: float, n: int, alpha: float = 0.05) -> dict:
+    """Exact two-sided P-value (Student t on r) and a Fisher z-transform
+    95% CI for a Pearson correlation coefficient, from r and n alone."""
+    df = n - 2
+    if df <= 0 or abs(r) >= 1:
+        return {"n": n, "p": np.nan, "ci_lo": np.nan, "ci_hi": np.nan}
+    t = r * np.sqrt(df / (1 - r**2))
+    p = 2 * stats.t.sf(abs(t), df)
+    z = np.arctanh(r)
+    se_z = 1 / np.sqrt(n - 3)
+    zcrit = stats.norm.ppf(1 - alpha / 2)
+    ci_lo, ci_hi = np.tanh(z - zcrit * se_z), np.tanh(z + zcrit * se_z)
+    return {"n": n, "p": p, "ci_lo": ci_lo, "ci_hi": ci_hi}
+
+
 def welch_stats(a, b) -> dict:
     """Welch's t-test plus Hedges' g (bias-corrected pooled-SD effect size,
     with delta-method 95% CI) and a separate 95% CI for the raw mean difference."""

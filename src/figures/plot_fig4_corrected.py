@@ -105,10 +105,11 @@ def main():
     ax.text(0.5, 0.02, caveat, ha="center", va="bottom", fontsize=7.5, style="italic", color="#4b5563")
 
     FIG_DIR.mkdir(parents=True, exist_ok=True)
-    out_path = FIG_DIR / "fig4_hif1a_cholesterol_coordination.png"
-    fig.savefig(out_path, dpi=150, bbox_inches="tight")
+    for ext in ("pdf", "png"):
+        out_path = FIG_DIR / f"fig4_hif1a_cholesterol_coordination.{ext}"
+        fig.savefig(out_path, dpi=300 if ext == "png" else None, bbox_inches="tight")
+        print("Wrote", out_path)
     plt.close(fig)
-    print("Wrote", out_path)
 
 
 if __name__ == "__main__":

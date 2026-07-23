@@ -20,12 +20,14 @@ import matplotlib.pyplot as plt
 import pandas as pd
 
 OUT_DIR = Path("figures")
+PAPER_FIG_DIR = Path("paper/figures")
 
 
 def plot_two_axis_map() -> None:
     scores = pd.read_csv("results/state_matrix/experiment8_mofa_factor_scores.csv", index_col=0)
+    n = len(scores)
 
-    fig, ax = plt.subplots(figsize=(8, 7))
+    fig, ax = plt.subplots(figsize=(8.5, 7.5))
     style_map = {
         ("Ground control", "Wild Type"): dict(marker="o", color="tab:blue", label="WT ground"),
         ("Ground control", "Nrf2KO"): dict(marker="s", color="tab:blue", label="Nrf2KO ground", markerfacecolor="none"),
@@ -45,12 +47,27 @@ def plot_two_axis_map() -> None:
     ax.set_ylabel("Factor2 (flight-associated, WAT/STAT1-interferon-linked)")
     ax.set_title("Two-Axis Adaptation Map: Factor1 x Factor2 per mouse")
     ax.legend(title="Group", loc="best", fontsize=9)
+    ax.text(
+        0.02, 0.02,
+        f"n={n} mice. Two-sided exact-Monte-Carlo permutation test per factor\n"
+        "(2,000 permutations, P=(b+1)/(B+1) estimator), stratified by genotype\n"
+        "(WT/Nrf2-KO shown separately by marker shape; no significant genotype or\n"
+        "genotype x flight effect on either factor): Factor1 P=0.0065, Factor2 P=0.0085,\n"
+        "both q=0.0212 (BH-corrected across all 5 factors).",
+        transform=ax.transAxes, ha="left", va="bottom", fontsize=7.5,
+        bbox=dict(boxstyle="round", facecolor="white", edgecolor="#9ca3af", alpha=0.9),
+    )
     fig.tight_layout()
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    PAPER_FIG_DIR.mkdir(parents=True, exist_ok=True)
     out_path = OUT_DIR / "two_axis_adaptation_map.png"
     fig.savefig(out_path, dpi=150)
     print(f"Wrote {out_path}")
+    for ext in ("pdf", "png"):
+        paper_path = PAPER_FIG_DIR / f"fig2_two_axis_discovery.{ext}"
+        fig.savefig(paper_path, dpi=300 if ext == "png" else None, bbox_inches="tight")
+        print(f"Wrote {paper_path}")
 
 
 if __name__ == "__main__":

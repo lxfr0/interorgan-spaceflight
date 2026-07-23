@@ -42,6 +42,12 @@ def display(name: str) -> str:
     return DISPLAY_NAME.get(name, name.replace("_", " "))
 
 
+def fmt_p(p) -> str:
+    if pd.isna(p):
+        return "P=NA"
+    return "P<0.001" if p < 0.001 else f"P={p:.4f}"
+
+
 def main():
     primary = pd.read_csv(RESULTS_DIR / "primary_exact_test.csv")
     expanded = pd.read_csv(RESULTS_DIR / "expanded_tissue_projection_results.csv")
@@ -53,7 +59,8 @@ def main():
             "label": r["tissue"], "osd457_source": r["tissue"], "g": r["hedges_g_APPROXIMATE_pooled_not_stratified"],
             "ci_lo": r["hedges_g_ci_lo_normal_approx"], "ci_hi": r["hedges_g_ci_hi_normal_approx"],
             "role": "BAT_PRIMARY" if r["role"] == "PRIMARY" else "LIVER_SECONDARY_INCOMPLETE",
-            "n": r["n_animals"],
+            "n": r["n_animals"], "one_sided_p": r["one_sided_p_spaceflight_gt_control"],
+            "two_sided_p": r["two_sided_p"], "q_bh": np.nan,
         })
 
     for _, r in factor1_expanded.iterrows():
@@ -63,7 +70,7 @@ def main():
             "ci_lo": r["hedges_g_ci_lo_normal_approx"], "ci_hi": r["hedges_g_ci_hi_normal_approx"],
             "q_bh": r["q_bh_complete_family"],
             "role": "EXPANDED_" + r["tissue_analysis_role"].upper(),
-            "n": r["n_animals"],
+            "n": r["n_animals"], "one_sided_p": r["one_sided_p"], "two_sided_p": r["two_sided_p"],
         })
 
     df = pd.DataFrame(rows)
@@ -92,11 +99,16 @@ def main():
     ax.axvline(0, color="#111827", linewidth=0.8, linestyle="-", zorder=1)
     ax.set_yticks(df["y"])
     labels = [display(r["label"]) + (f"  ({display(r['osd457_source'])})" if r["label"] != r["osd457_source"] else "")
+              + f"  n={r['n']:.0f}"
               for _, r in df.iterrows()]
     ax.set_yticklabels(labels, fontsize=8.5)
     ax.set_xlabel("Hedges' g (spaceflight vs. control), approximate normal-approx. 95% CI", fontsize=9.5)
     ax.set_title("Frozen Factor 1 projection: BAT, liver, and 11 expanded-tissue\nanalogues (GSE295428)",
                   fontsize=11, fontweight="bold")
+
+    for _, r in df.iterrows():
+        q_text = f", q={r['q_bh']:.3f}" if pd.notna(r["q_bh"]) else ""
+        ax.text(7.4, r["y"], f"1-sided {fmt_p(r['one_sided_p'])}{q_text}", fontsize=6.3, va="center")
 
     # Divider lines between role groups
     for boundary_role in ["LIVER_SECONDARY_INCOMPLETE", "EXPANDED_COMPLETE_FAMILY", "EXPANDED_SECONDARY_INCOMPLETE"]:
@@ -116,16 +128,19 @@ def main():
         Line2D([0], [0], marker="D", color="w", markerfacecolor="white", markeredgecolor=INCOMPLETE_COLOR, markersize=8,
                label="Analogue (n=7, incomplete)"),
     ]
-    ax.legend(handles=legend_elems, loc="upper right", fontsize=7.5, frameon=True, framealpha=0.95,
-              edgecolor="#e5e7eb", bbox_to_anchor=(1.0, 1.0), bbox_transform=ax.transAxes, title="Marker key", title_fontsize=7.5)
+    ax.legend(handles=legend_elems, loc="upper center", fontsize=7.5, frameon=True, framealpha=0.95,
+              edgecolor="#e5e7eb", ncol=4, bbox_to_anchor=(0.5, -0.08), bbox_transform=ax.transAxes,
+              title="Marker key", title_fontsize=7.5)
 
-    ax.set_xlim(-7, 7.3)
+    ax.set_xlim(-7, 12.5)
     for spine in ["top", "right"]:
         ax.spines[spine].set_visible(False)
-    fig.tight_layout()
+    fig.tight_layout(rect=[0, 0.04, 1, 1])
     FIG_DIR.mkdir(parents=True, exist_ok=True)
-    fig.savefig(FIG_DIR / "fig6_expanded_tissue_forest.png", dpi=300, facecolor="white", bbox_inches="tight")
-    print(f"Wrote {FIG_DIR / 'fig6_expanded_tissue_forest.png'}")
+    for ext in ("pdf", "png"):
+        out_path = FIG_DIR / f"fig6_expanded_tissue_forest.{ext}"
+        fig.savefig(out_path, dpi=300 if ext == "png" else None, facecolor="white", bbox_inches="tight")
+        print(f"Wrote {out_path}")
 
 
 if __name__ == "__main__":
