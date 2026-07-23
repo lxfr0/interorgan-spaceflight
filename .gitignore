@@ -3,10 +3,12 @@ data/
 
 # Manuscript draft, figures, and internal working notes -- kept locally for
 # the author's own reference, not part of this public code repository.
-paper/
-figures/
-PROJECT_PROTOCOL.md
-NOVELTY_MATRIX.md
+# Anchored to repo root (leading slash) so these don't also match
+# same-named paths nested elsewhere, e.g. src/figures/.
+/paper/
+/figures/
+/PROJECT_PROTOCOL.md
+/NOVELTY_MATRIX.md
 
 # Large regeneratable single-cell caches (h5ad atlases, per-cell CSV dumps) --
 # regenerate via src/mouse_scrna_atlas.py / src/mouse_scrna_factor_modules.py

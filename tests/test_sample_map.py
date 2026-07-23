@@ -9,7 +9,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from sample_map import ALL_TISSUES, PRIMARY_TISSUES, build_sample_map, verify
+from common.sample_map import ALL_TISSUES, PRIMARY_TISSUES, build_sample_map, verify
 
 
 def _fake_runsheet() -> pd.DataFrame:

@@ -38,8 +38,20 @@ partially conserved beyond the discovery dataset.
 
 ## Repository layout
 
-- `src/` — analysis scripts, organized by phase/experiment. Each script's
-  docstring documents what it does and which config/data it depends on.
+- `src/` — analysis scripts, grouped by arm rather than left flat:
+  - `common/` — shared utilities (sample map, effect sizes, gene-ID mapping,
+    data download, one-time gene-set freezes).
+  - `pipeline/` — the Phase 1–10 QC/ground-state/dysregulation-score pipeline,
+    plus the BAT technical audit.
+  - `discovery/` — the later, separate state-matrix discovery analysis
+    (`state_experiment1..36`).
+  - `single_cell/` — mouse bone-marrow single-cell atlas and factor-module
+    mapping.
+  - `human_validation/` — human astronaut multi-omics validation scripts.
+  - `replication/` — the independent GSE295428 replication pipeline.
+  - `figures/` — manuscript figure-regeneration scripts.
+  Each script's docstring documents what it does and which config/data it
+  depends on.
 - `workflows/run_pipeline.py` — CLI runner for the QC / ground-state /
   dysregulation-score pipeline (phases 1–11, see below).
 - `config/` — frozen gene-set/node definitions and the independent-replication
@@ -99,16 +111,18 @@ python workflows/run_pipeline.py --phase 10  # independent-validation metadata a
 This runner covers only the earlier ground-state/dysregulation-score
 approach, which found a statistically strong multivariate signal that did
 not survive a technical-robustness check tied to one tissue's QC profile
-(see `src/phase4b_sensitivity.py` and `src/bat_technical_audit.py`) — it is
-retained as a methods-robustness case study, not as the source of the
-findings summarized above.
+(see `src/pipeline/phase4b_sensitivity.py` and
+`src/pipeline/bat_technical_audit.py`) — it is retained as a
+methods-robustness case study, not as the source of the findings summarized
+above.
 
 The later, separate discovery analysis behind the findings above — the
 multi-tissue state-matrix construction, PCA/MOFA+/NMF/sparse-PCA
 decomposition, regulator and mechanism follow-ups, single-cell mapping, and
-human validation — lives in `src/state_experiment*.py`, `src/mouse_scrna_*.py`,
-and `src/human_*.py`. Each script is run standalone; there is no single
-unified entry point for this arm yet (a known reproducibility gap).
+human validation — lives in `src/discovery/state_experiment*.py`,
+`src/single_cell/mouse_scrna_*.py`, and `src/human_validation/human_*.py`.
+Each script is run standalone; there is no single unified entry point for
+this arm yet (a known reproducibility gap).
 
 ## Tests
 

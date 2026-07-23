@@ -18,25 +18,25 @@ def phase0():
 
 
 def phase1():
-    from phase1_qc_audit import run_phase1_qc_audit
+    from pipeline.phase1_qc_audit import run_phase1_qc_audit
 
     run_phase1_qc_audit()
 
 
 def phase2():
-    from phase2_pathway_scores import run_phase2
+    from pipeline.phase2_pathway_scores import run_phase2
 
     run_phase2()
 
 
 def phase3():
-    from phase3_mean_response_atlas import run_phase3
+    from pipeline.phase3_mean_response_atlas import run_phase3
 
     run_phase3()
 
 
 def phase4():
-    from phase4_ground_state_pilot import run_phase4
+    from pipeline.phase4_ground_state_pilot import run_phase4
 
     result = run_phase4()
     print(
@@ -49,41 +49,41 @@ def phase4():
 
 
 def phase5():
-    from phase5_global_network_test import run_phase5
+    from pipeline.phase5_global_network_test import run_phase5
 
     run_phase5()
     print("\nOnly proceed to Phase 6 if this global test's permutation_p<0.05.")
 
 
 def phase6():
-    from phase6_axis_tests import run_phase6
+    from pipeline.phase6_axis_tests import run_phase6
 
     run_phase6()
 
 
 def phase7():
-    from phase7_systemic_factors import run_phase7
+    from pipeline.phase7_systemic_factors import run_phase7
 
     run_phase7()
 
 
 def phase8():
-    from phase8_phenotype_anchoring import anchor_test  # noqa: F401
+    from pipeline.phase8_phenotype_anchoring import anchor_test  # noqa: F401
 
-    raise SystemExit("Phase 8 needs a prespecified phenotype table first -- see src/phase8_phenotype_anchoring.py.")
+    raise SystemExit("Phase 8 needs a prespecified phenotype table first -- see src/pipeline/phase8_phenotype_anchoring.py.")
 
 
 def phase9():
-    from phase9_freeze_signature import run_phase9
+    from pipeline.phase9_freeze_signature import run_phase9
 
     run_phase9()
 
 
 def phase10():
-    from phase10_independent_validation import audit
+    from pipeline.phase10_independent_validation import audit
 
     audit()
-    print("\nOnly the metadata audit is runnable so far -- see src/phase10_independent_validation.py.")
+    print("\nOnly the metadata audit is runnable so far -- see src/pipeline/phase10_independent_validation.py.")
 
 
 PHASES = {0: phase0, 1: phase1, 2: phase2, 3: phase3, 4: phase4, 5: phase5, 6: phase6, 7: phase7, 8: phase8, 9: phase9, 10: phase10}

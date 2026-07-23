@@ -3,26 +3,26 @@
 ## Dataset and file manifest
 
 **OSD-457** (GLDS-457), MHU-3 mission, mouse. Copied from
-`../NASAImmuneProject/data/raw/OSD-457/` via `src/download_osdr.py`
+`../NASAImmuneProject/data/raw/OSD-457/` via `src/common/download_osdr.py`
 (provenance: that project only used the spleen slice; see its own
 `data/raw/OSD-457/` for the original download). Files copied into
 `data/raw/OSD-457/` (gitignored, regenerate with
-`python src/download_osdr.py 457`):
+`python src/common/download_osdr.py 457`):
 
 - `counts_all_tissues.csv` — 57,186 genes x 192 samples, all 9 collected
   tissues, raw counts.
 - `runsheet.csv` — ISA sample sheet: mouse ID (`Source Name`), genotype,
   flight, tissue per sample.
 - `qc_metrics_all.csv` — per-sample QC (library depth, mapping %,
-  duplication, GC%, rRNA%, gene-detection rate; see Phase 1 QC audit for
-  which of PROJECT_PROTOCOL.md's requested QC variables are actually
+  duplication, GC%, rRNA%, gene-detection rate; see the Phase 1 QC audit
+  (`src/pipeline/phase1_qc_audit.py`) for which QC variables are actually
   present here — RIN, extraction batch, and sequencing batch are **not**
   populated in this deposit's metadata).
 - `ISA/`, `ISA.zip` — full ISA-Tab investigation/study/assay metadata.
 
 ## Animal-by-tissue availability matrix
 
-`animal_by_tissue_matrix.csv` (built by `src/sample_map.py`), verified
+`animal_by_tissue_matrix.csv` (built by `src/common/sample_map.py`), verified
 2026-07-19:
 
 - 24 mice: `MHU3_FL01`-`FL12` (Space Flight), `MHU3_GC01`-`GC12` (Ground
@@ -39,10 +39,10 @@
   OSD-457 at all — excluded in spirit per the OSD-690 QC-identifiability
   problem documented in `../NASAImmuneProject`).
 
-## Phase 1 QC audit result (see PROJECT_PROTOCOL.md's 2026-07-19 addendum)
+## Phase 1 QC audit result
 
 `tissue_eligibility.csv` and `../results/qc/phase1_qc_report.csv` (built
-by `src/phase1_qc_audit.py`) show Liver, brown adipose tissue, and
+by `src/pipeline/phase1_qc_audit.py`) show Liver, brown adipose tissue, and
 Mandibular bone each have one or more QC metrics that differ by flight
 status at BH-FDR q<0.05. Root-cause investigation (GSM submission-order
 blocking, checked per tissue) found flight/ground processing batch is
@@ -69,7 +69,3 @@ Spleen   Cerebrum    Liver   Temporal  Brown WAT  White WAT  Kidney  Mandibular
    thymus (n=24, excluded: library-selection mismatch)
    bone marrow (not in OSD-457; excluded per OSD-690 QC lesson)
 ```
-
-See `NOVELTY_MATRIX.md` for what prior publications (this session's own
-sibling repos, plus GSE295428) already covered, and
-`PROJECT_PROTOCOL.md` for the frozen analysis plan this manifest feeds.
