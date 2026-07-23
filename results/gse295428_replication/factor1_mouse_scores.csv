@@ -1,0 +1,16 @@
+tissue,animal_id,treatment,age,factor1_score
+BAT,control_mouse1,control,3,-1.4911750392687926
+BAT,control_mouse2,control,8,-1.0606713067422022
+BAT,control_mouse3,control,3,-2.9098965646893062
+BAT,control_mouse4,control,8,-1.4419601469414316
+BAT,spaceflight_mouse1,spaceflight,3,0.9558568982147032
+BAT,spaceflight_mouse2,spaceflight,8,3.715797671121401
+BAT,spaceflight_mouse3,spaceflight,3,-0.45734009807975434
+BAT,spaceflight_mouse4,spaceflight,8,2.689388586385395
+Liver,control_mouse2,control,8,0.3510479469283281
+Liver,control_mouse3,control,3,-0.6383456381494694
+Liver,control_mouse4,control,8,0.3586979872408147
+Liver,spaceflight_mouse1,spaceflight,3,-1.6018269172334116
+Liver,spaceflight_mouse2,spaceflight,8,0.9669008094159047
+Liver,spaceflight_mouse3,spaceflight,3,-0.42180051610672836
+Liver,spaceflight_mouse4,spaceflight,8,0.9853263279045802

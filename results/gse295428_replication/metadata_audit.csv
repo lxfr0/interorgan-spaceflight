@@ -1,0 +1,16 @@
+check,value,note
+total_samples_in_geo_deposit,229,"GSE295428, all GSM records"
+samples_dropped_unknown_label,48,"2026-04-22 GEO erratum; tissue/age/treatment all reassigned to 'unknown' for these rows, excluded"
+samples_usable_after_exclusion,181,
+distinct_animals_total,8,"expected 8 (4 Flight + 4 HC, 2 per age per arm)"
+"animals_in_stratum[control,3]",2,"animal_ids=['control_mouse1', 'control_mouse3']"
+"animals_in_stratum[control,8]",2,"animal_ids=['control_mouse2', 'control_mouse4']"
+"animals_in_stratum[spaceflight,3]",2,"animal_ids=['spaceflight_mouse1', 'spaceflight_mouse3']"
+"animals_in_stratum[spaceflight,8]",2,"animal_ids=['spaceflight_mouse2', 'spaceflight_mouse4']"
+distinct_tissues_clean,23,"['BAT', 'Blood', 'Bone', 'Diaphragm', 'Eye', 'GAT', 'Heart_Atria', 'Heart_Ventricles', 'Large_Intestine', 'Limb_Muscle', 'Liver', 'Lung', 'MAT', 'Marrow', 'Myeloid_Cerebellum', 'Myeloid_Forebrain', 'Myeloid_Hippocampus', 'Non-myeloid_Cerebellum', 'Non-myeloid_Forebrain', 'Non-myeloid_Hippocampus', 'Pancreas', 'SCAT', 'Skeletal_Stem_Cells']"
+arm_code_to_treatment_mapping,"{'HC': <StringArray>
+['control']
+Length: 1, dtype: str, 'LAR': <StringArray>
+['spaceflight']
+Length: 1, dtype: str}",confirms title arm-code (HC/LAR) maps cleanly onto the treatment characteristic field
+skin_samples_clean_count,0,not excluded by default; flagged for review

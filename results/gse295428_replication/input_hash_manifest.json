@@ -1,0 +1,20 @@
+{
+  "config/gse295428_replication_spec.json": "2bf0ac1e3997281d6b81e60a6a981972e8e1e7f93693ccc688ac7834dc721980",
+  "results/gse295428_replication/sample_manifest.csv": "ddb7efa9125113f39bb8ff1ffb809cc45ee0d100e812b7fabfb365afe93f2251",
+  "results/gse295428_replication/metadata_audit.csv": "89ad5b70223480df290392a7af021902287820ca135aa081411e08e4b80eef61",
+  "results/gse295428_replication/tissue_completeness.csv": "8f083aa10caef53ba87d2d8a9be60bc3f7a2047d88c9d8e706361ee5bb69ec28",
+  "results/gse295428_replication/pseudobulk_qc.csv": "3dc9984faaee9286e110efe91c5e4432ed439d8bde20292bd7d735ced7f501fd",
+  "results/gse295428_replication/pathway_gene_coverage.csv": "a97c2fd650284b3c35a1ad00a717b213672a23ca71cd6db858a4574ef041ee5e",
+  "results/gse295428_replication/factor1_mouse_scores.csv": "e616739df6effb9971fbd0fef0553851f0b181efe59d130eed97ef7a12b541c5",
+  "results/gse295428_replication/primary_exact_test.csv": "e86f9ae0cd4111decd9215eb9794a0891e7e46a569a4f8d7975ba2b04e51d2f5",
+  "results/gse295428_replication/sensitivity_tests.csv": "9edb614257f40fef9a9074b4b0985e6ae5140cb8baba547b908ef824d1f6fb19",
+  "results/gse295428_replication/leave_one_mouse_out_bat.csv": "1a0d0f8b0319a80aa373010c351bd8f03124bfce7797634fe22d468f9af2cf81",
+  "results/gse295428_replication/technical_covariate_correlations.csv": "ea2928a6faf8e9318d34b12ea9ceaf3bd83941349f9dbbedb4f6e12758009247",
+  "results/gse295428_replication/pathway_contribution_bat.csv": "0f31e9cfc28ca4e940d5a5abcd2f4e8ca67cb08372514be4d0192a960975c4b3",
+  "results/state_matrix/experiment8_mofa_loadings.csv": "f15741318ea2aac9022588499a803ff00928d882b456ef71defe6bebc8b3eeeb",
+  "config/secondary_atlas.json": "6431d7b371f17d8ff2eb6ea5aaf3e0a215c501801d7b05bd596c48d95d2c4ecf",
+  "src/phase2_pathway_scores.py": "54d4767bde4a73f65e0661a57293c8ab233a937832bcb4388d44950f6be1af7d",
+  "src/gse295428_replication.py": "746a05a701b2a69a3a3aba860ea630a28416ff60b7eb52bb5c4514c1a8fa7fcd",
+  "src/gse295428_metadata_audit.py": "b9a8fae9d5ba814c0bcbc3d2fa483e7d3bcfa0a1cc3d3729c2eeae877a41336a",
+  "data/raw/GSE295428/GSE295428_family.soft": "3b46554f7017b1e7ea95d3a528fcfb8f8eaca7e6431edfc593d638aa4c17400c"
+}

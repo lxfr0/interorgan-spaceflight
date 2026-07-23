@@ -1,0 +1,9 @@
+analysis,detail,one_sided_p,note
+mt_threshold_sweep,published_5pct_mt_sensitivity,,"excluded animal(s), see pseudobulk_qc.csv"
+mt_threshold_sweep,mt10pct_sensitivity,0.027777777777777776,
+mt_threshold_sweep,mt20pct_sensitivity,0.027777777777777776,
+mt_threshold_sweep,mt30pct_sensitivity,0.027777777777777776,
+mt_threshold_sweep,geo_50pct_mt_primary,0.027777777777777776,
+scrublet_doublet_removal,BAT,0.027777777777777776,
+rank_based_scoring,BAT,0.027777777777777776,
+rank_based_scoring,Liver,0.3888888888888889,

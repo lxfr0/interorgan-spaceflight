@@ -169,8 +169,9 @@ def plot_module_summary(report: pd.DataFrame, mouse_level_report: pd.DataFrame) 
         ax.barh(ml.index, diffs, xerr=[err_lo, err_hi], color=colors, capsize=3, ecolor="black")
         ax.axvline(0, color="black", linewidth=0.8)
         ax.set_xlabel("Mouse-level flight $-$ ground difference (95% bootstrap CI)")
-        ax.set_title(f"{module}: mouse-level effect by cell type ($N=16$ mice)\n"
-                      "(properly powered; permutation $p>0.46$ for all cell types, see text)")
+        ax.set_title(f"{module}: mouse-level effect by cell type ($N=16$ mice,\n"
+                      "the correct replication unit, though not necessarily well-powered;\n"
+                      "minimum permutation $p=0.4518$ across cell types, see text)")
 
     fig.suptitle("Mouse bone marrow scRNA: which cells carry the Factor1/Factor2 bulk signatures?\n"
                   "(OSD-402/403, femur+humerus, 168,245 cells, 10 annotated populations)",
@@ -228,7 +229,9 @@ def mouse_level_pseudobulk_test(atlas_obs: pd.DataFrame, n_perm: int = 2000, see
             for _ in range(n_perm):
                 perm = rng.permutation(values)
                 null.append(perm[:n_flt].mean() - perm[n_flt:].mean())
-            p = float(np.mean(np.abs(null) >= abs(observed)))
+            # Corrected Monte Carlo estimator (b+1)/(B+1); avoids an impossible P=0.
+            b_exceed = int(np.sum(np.abs(null) >= abs(observed)))
+            p = (b_exceed + 1) / (n_perm + 1)
 
             boot = []
             flt_vals, gc_vals = flt.values, gc.values
@@ -265,7 +268,7 @@ def run_factor_module_mapping():
     report = summarize_by_celltype_and_flight(atlas)
     print(report.sort_values(["module", "mean_score_overall"], ascending=[True, False]).to_string(index=False))
 
-    print("\n=== Step 4: mouse-level (properly powered) permutation test ===")
+    print("\n=== Step 4: mouse-level (correct replication unit) permutation test ===")
     perm_report = mouse_level_pseudobulk_test(atlas.obs)
 
     print("\n=== Step 5: figures ===")

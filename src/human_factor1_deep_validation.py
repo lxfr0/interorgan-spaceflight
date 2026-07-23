@@ -92,7 +92,9 @@ def permutation_enrichment_test(genes_present: pd.Series, universe: pd.Series, n
     universe_vals = universe.values
     n = len(genes_present)
     null = np.array([rng.choice(universe_vals, size=n, replace=False).mean() for _ in range(n_perm)])
-    p = float(np.mean(np.abs(null - null.mean()) >= abs(observed - null.mean())))
+    # Corrected Monte Carlo estimator (b+1)/(B+1); avoids an impossible P=0.
+    b = int(np.sum(np.abs(null - null.mean()) >= abs(observed - null.mean())))
+    p = (b + 1) / (n_perm + 1)
     return observed, null.mean(), p
 
 
@@ -207,14 +209,25 @@ def plot_summary(gsea_report: pd.DataFrame, snrna_report: pd.DataFrame, alamar_r
     ax.set_title("Plasma proteomics GSEA (full panel, 1765 proteins)\ngreen = FDR q<0.25")
 
     ax = axes[0, 1]
-    sub2 = snrna_report[snrna_report["comparison"] == "I4-FP2"].copy()
+    # BH-correct across the full 12-test OSD-570 permutation family (both I4-FP1 and
+    # I4-FP2 comparisons), not just the 6 shown here, so coloring reflects whether a
+    # bar survives correction within its true declared test family -- not just its
+    # own raw p<0.05, which previously colored a nominal-only result (e.g. Myeloid/
+    # Factor2, raw p=0.015, family q=0.136) the same green as a genuinely adjusted
+    # result elsewhere in this figure.
+    from statsmodels.stats.multitest import multipletests
+    full = snrna_report.copy()
+    _, full["q_bh"], _, _ = multipletests(full["permutation_p"], method="fdr_bh")
+    sub2 = full[full["comparison"] == "I4-FP2"].copy()
     sub2["label"] = sub2["cell_group"] + " / " + sub2["module"].str.replace("_module", "")
     sub2 = sub2.sort_values("observed_mean_log2FC")
-    colors2 = ["#166534" if p < 0.05 else "#9ca3af" for p in sub2["permutation_p"]]
+    colors2 = ["#166534" if q < 0.05 else "#9ca3af" for q in sub2["q_bh"]]
     ax.barh(sub2["label"], sub2["observed_mean_log2FC"], color=colors2)
     ax.axvline(0, color="black", linewidth=0.8)
     ax.set_xlabel("observed mean log2FC (I4-FP2)")
-    ax.set_title("PBMC snRNA: Factor1/2 module mean logFC by cell group\ngreen = permutation p<0.05 (vs. this DE table's own gene universe)")
+    ax.set_title(f"PBMC snRNA: Factor1/2 module mean logFC by cell group\n"
+                 f"green = BH q<0.05 within the full 12-test OSD-570 family (min q={full['q_bh'].min():.3f})\n"
+                 f"-- none survive; raw nominal p<0.05 is not shown as significant here")
 
     ax = axes[1, 0]
     order = alamar_report.sort_values("mean_log2FC_postvpre")
@@ -231,7 +244,7 @@ def plot_summary(gsea_report: pd.DataFrame, snrna_report: pd.DataFrame, alamar_r
     ax.set_xlabel("logFC (I4-FP1: acute R+1 vs preflight)")
     ax.set_title("Plasma metabolomics: glycolysis + cholesterol\ngreen = adj.p<0.05")
 
-    fig.suptitle("Deep human Factor1 validation (Inspiration4): metabolic/hypoxia signature across omics layers", fontsize=13, fontweight="bold")
+    fig.suptitle("Cross-omic exploratory assessment of Factor 1 (Inspiration4): metabolic/hypoxia signature across omics layers", fontsize=13, fontweight="bold")
     fig.tight_layout(rect=[0, 0, 1, 0.95])
 
     FIG_DIR.mkdir(parents=True, exist_ok=True)

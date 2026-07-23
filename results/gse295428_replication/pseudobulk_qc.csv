@@ -1,0 +1,17 @@
+gsm,tissue,tissue_osd457_name,animal_id,n_cells_raw,geo_50pct_mt_primary__n_qc_pass,geo_50pct_mt_primary__n_doublets_removed,geo_50pct_mt_primary__n_final,geo_50pct_mt_primary__excluded_lt_min_cells,published_5pct_mt_sensitivity__n_qc_pass,published_5pct_mt_sensitivity__n_doublets_removed,published_5pct_mt_sensitivity__n_final,published_5pct_mt_sensitivity__excluded_lt_min_cells,mt10pct_sensitivity__n_qc_pass,mt10pct_sensitivity__n_doublets_removed,mt10pct_sensitivity__n_final,mt10pct_sensitivity__excluded_lt_min_cells,mt20pct_sensitivity__n_qc_pass,mt20pct_sensitivity__n_doublets_removed,mt20pct_sensitivity__n_final,mt20pct_sensitivity__excluded_lt_min_cells,mt30pct_sensitivity__n_qc_pass,mt30pct_sensitivity__n_doublets_removed,mt30pct_sensitivity__n_final,mt30pct_sensitivity__excluded_lt_min_cells,scrublet_sensitivity__n_qc_pass,scrublet_sensitivity__n_doublets_removed,scrublet_sensitivity__n_final,scrublet_sensitivity__excluded_lt_min_cells
+GSM8947768,BAT,brown_adipose_tissue,control_mouse1,1880,1425,0,1425,False,197,0,197,False,704,0,704,False,1156,0,1156,False,1313,0,1313,False,1425,8,1417,False
+GSM8947769,BAT,brown_adipose_tissue,control_mouse2,4052,3061,0,3061,False,61,0,61,False,630,0,630,False,1828,0,1828,False,2502,0,2502,False,3061,1,3060,False
+GSM8947770,BAT,brown_adipose_tissue,control_mouse3,4039,2298,0,2298,False,4,0,4,True,136,0,136,False,808,0,808,False,1467,0,1467,False,2298,3,2295,False
+GSM8947771,BAT,brown_adipose_tissue,control_mouse4,5222,3597,0,3597,False,32,0,32,True,453,0,453,False,1809,0,1809,False,2747,0,2747,False,3597,1,3596,False
+GSM8947772,BAT,brown_adipose_tissue,spaceflight_mouse1,4637,4110,0,4110,False,722,0,722,False,2452,0,2452,False,3672,0,3672,False,4009,0,4009,False,4110,2,4108,False
+GSM8947773,BAT,brown_adipose_tissue,spaceflight_mouse2,7118,6097,0,6097,False,86,0,86,False,1242,0,1242,False,3757,0,3757,False,5137,0,5137,False,6097,2,6095,False
+GSM8947774,BAT,brown_adipose_tissue,spaceflight_mouse3,5229,4713,0,4713,False,610,0,610,False,2444,0,2444,False,3992,0,3992,False,4481,0,4481,False,4713,0,4713,False
+GSM8947775,BAT,brown_adipose_tissue,spaceflight_mouse4,17943,5938,0,5938,False,2,0,2,True,241,0,241,False,1644,0,1644,False,3368,0,3368,False,5938,3,5935,False
+GSM8947856,Liver,Liver,control_mouse1,34050,0,0,0,True,0,0,0,True,0,0,0,True,0,0,0,True,0,0,0,True,0,0,0,True
+GSM8947857,Liver,Liver,control_mouse2,9754,9266,0,9266,False,100,0,100,False,977,0,977,False,5609,0,5609,False,8237,0,8237,False,9266,2,9264,False
+GSM8947858,Liver,Liver,control_mouse3,6816,5433,0,5433,False,84,0,84,False,700,0,700,False,3583,0,3583,False,4888,0,4888,False,5433,0,5433,False
+GSM8947859,Liver,Liver,control_mouse4,11385,9917,0,9917,False,21,0,21,True,363,0,363,False,3352,0,3352,False,7167,0,7167,False,9917,3,9914,False
+GSM8947860,Liver,Liver,spaceflight_mouse1,2558,1656,0,1656,False,696,0,696,False,1137,0,1137,False,1420,0,1420,False,1556,0,1556,False,1656,5,1651,False
+GSM8947861,Liver,Liver,spaceflight_mouse2,3713,1879,0,1879,False,814,0,814,False,1218,0,1218,False,1624,0,1624,False,1783,0,1783,False,1879,12,1867,False
+GSM8947862,Liver,Liver,spaceflight_mouse3,1413,589,0,589,False,231,0,231,False,340,0,340,False,424,0,424,False,523,0,523,False,589,1,588,False
+GSM8947863,Liver,Liver,spaceflight_mouse4,2618,1223,0,1223,False,472,0,472,False,732,0,732,False,998,0,998,False,1136,0,1136,False,1223,5,1218,False

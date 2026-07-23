@@ -1,0 +1,7 @@
+tissue,covariate,pearson_r,n
+BAT,n_cells_raw,0.6413625165864826,8
+BAT,n_cells_final,0.8805512401024952,8
+BAT,batch_pool_numeric,,8
+Liver,n_cells_raw,0.21043136458230108,7
+Liver,n_cells_final,0.15534890588540456,7
+Liver,batch_pool_numeric,,7

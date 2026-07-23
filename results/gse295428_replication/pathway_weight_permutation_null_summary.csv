@@ -1,0 +1,2 @@
+n_perm,observed_true_weighting_stat,null_mean,null_std,null_min,null_max,b_null_ge_observed,empirical_p_MC_b_plus_1_over_n_plus_1,observed_percentile_within_null
+100000,3.4518515288208693,-0.03483099286717423,1.2369499685868266,-4.592562114382403,4.794107016040224,167,0.0016799832001679984,99.833

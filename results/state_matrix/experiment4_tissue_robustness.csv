@@ -1,9 +1,9 @@
 variant,tissues_included,n_tissues,n_features,centroid_distance,permutation_p
-all_6_tissues,"Spleen, Cerebrum, Liver, Temporal_Bone, brown_adipose_tissue, white_adipose_tissue",6,204,9.118609747944099,0.0
-remove_Spleen,"Cerebrum, Liver, Temporal_Bone, brown_adipose_tissue, white_adipose_tissue",5,170,8.354185690929254,0.0
-remove_Cerebrum,"Spleen, Liver, Temporal_Bone, brown_adipose_tissue, white_adipose_tissue",5,170,8.839359619744998,0.0
-remove_Liver,"Spleen, Cerebrum, Temporal_Bone, brown_adipose_tissue, white_adipose_tissue",5,170,8.376697678853173,0.0
-remove_Temporal_Bone,"Spleen, Cerebrum, Liver, brown_adipose_tissue, white_adipose_tissue",5,170,8.74084954075226,0.0
-remove_brown_adipose_tissue,"Spleen, Cerebrum, Liver, Temporal_Bone, white_adipose_tissue",5,170,6.661007500523611,0.0035
-remove_white_adipose_tissue,"Spleen, Cerebrum, Liver, Temporal_Bone, brown_adipose_tissue",5,170,8.430077987200056,0.0
-remove_BAT_and_Liver_(QC_clean_only),"Spleen, Cerebrum, Temporal_Bone, white_adipose_tissue",4,136,5.553780296251907,0.0075
+all_6_tissues,"Spleen, Cerebrum, Liver, Temporal_Bone, brown_adipose_tissue, white_adipose_tissue",6,204,9.1186097479441,0.0004997501249375312
+remove_Spleen,"Cerebrum, Liver, Temporal_Bone, brown_adipose_tissue, white_adipose_tissue",5,170,8.354185690929254,0.0004997501249375312
+remove_Cerebrum,"Spleen, Liver, Temporal_Bone, brown_adipose_tissue, white_adipose_tissue",5,170,8.839359619744998,0.0004997501249375312
+remove_Liver,"Spleen, Cerebrum, Temporal_Bone, brown_adipose_tissue, white_adipose_tissue",5,170,8.376697678853175,0.0004997501249375312
+remove_Temporal_Bone,"Spleen, Cerebrum, Liver, brown_adipose_tissue, white_adipose_tissue",5,170,8.74084954075226,0.0004997501249375312
+remove_brown_adipose_tissue,"Spleen, Cerebrum, Liver, Temporal_Bone, white_adipose_tissue",5,170,6.661007500523611,0.00399800099950025
+remove_white_adipose_tissue,"Spleen, Cerebrum, Liver, Temporal_Bone, brown_adipose_tissue",5,170,8.430077987200056,0.0004997501249375312
+remove_BAT_and_Liver_(QC_clean_only),"Spleen, Cerebrum, Temporal_Bone, white_adipose_tissue",4,136,5.553780296251908,0.0079960019990005

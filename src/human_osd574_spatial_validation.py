@@ -43,7 +43,9 @@ def permutation_enrichment_test(genes_present: pd.Series, universe: pd.Series, n
     universe_vals = universe.values
     n = len(genes_present)
     null = np.array([rng.choice(universe_vals, size=n, replace=False).mean() for _ in range(n_perm)])
-    p = float(np.mean(np.abs(null - null.mean()) >= abs(observed - null.mean())))
+    # Corrected Monte Carlo estimator (b+1)/(B+1); avoids an impossible P=0.
+    b = int(np.sum(np.abs(null - null.mean()) >= abs(observed - null.mean())))
+    p = (b + 1) / (n_perm + 1)
     return observed, null.mean(), p
 
 

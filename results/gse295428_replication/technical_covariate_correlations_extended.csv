@@ -1,0 +1,13 @@
+tissue,covariate,pearson_r,n
+BAT,n_cells_raw,0.6413625165864826,8
+BAT,n_cells_final,0.8805512401024952,8
+BAT,total_umi_final,0.8313421786949836,8
+BAT,mean_genes_per_cell_final,-0.39082561002702837,8
+BAT,mean_pct_mt_final,0.01975034119897332,8
+BAT,batch_pool_numeric,,8
+Liver,n_cells_raw,0.21043136458230108,7
+Liver,n_cells_final,0.15534890588540456,7
+Liver,total_umi_final,0.14514644047759173,7
+Liver,mean_genes_per_cell_final,-0.016691749647420234,7
+Liver,mean_pct_mt_final,0.10556063737448022,7
+Liver,batch_pool_numeric,,7

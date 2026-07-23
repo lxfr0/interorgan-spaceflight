@@ -31,7 +31,9 @@ def flight_ground_test(values: pd.Series, labels: pd.DataFrame, rng: np.random.G
         f = j.loc[j["flight"].str.contains("Flight", case=False), "score"].mean()
         g = j.loc[j["flight"].str.contains("Ground", case=False), "score"].mean()
         null.append(f - g)
-    p = float(np.mean(np.abs(null) >= abs(observed)))
+    # Corrected Monte Carlo estimator (b+1)/(B+1); avoids an impossible P=0.
+    b = int(np.sum(np.abs(null) >= abs(observed)))
+    p = (b + 1) / (N_PERMUTATIONS + 1)
     return observed, p
 
 

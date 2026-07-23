@@ -1,0 +1,69 @@
+program,n_genes_total,n_genes_detected,tissue
+GO::Microglial Cell Activation (GO:0001774),20,19,BAT
+GO::Regulation Of Neuroinflammatory Response (GO:0150077),19,19,BAT
+HALLMARK::Apoptosis,161,157,BAT
+HALLMARK::Cholesterol Homeostasis,74,69,BAT
+HALLMARK::Coagulation,138,132,BAT
+HALLMARK::DNA Repair,150,144,BAT
+HALLMARK::Fatty Acid Metabolism,158,147,BAT
+HALLMARK::Glycolysis,200,192,BAT
+HALLMARK::Inflammatory Response,200,195,BAT
+HALLMARK::Interferon Alpha Response,97,88,BAT
+HALLMARK::Interferon Gamma Response,200,182,BAT
+HALLMARK::Oxidative Phosphorylation,200,178,BAT
+HALLMARK::PI3K/AKT/mTOR  Signaling,105,104,BAT
+HALLMARK::Reactive Oxygen Species Pathway,49,46,BAT
+HALLMARK::TNF-alpha Signaling via NF-kB,200,196,BAT
+HALLMARK::p53 Pathway,200,192,BAT
+REACTOME::Apoptosis R-HSA-109581,178,162,BAT
+"REACTOME::BMAL1:CLOCK,NPAS2 Activates Circadian Gene Expression R-HSA-1368108",27,25,BAT
+REACTOME::Cholesterol Biosynthesis R-HSA-191273,26,25,BAT
+REACTOME::Circadian Clock R-HSA-400253,69,65,BAT
+REACTOME::Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,163,145,BAT
+REACTOME::Collagen Formation R-HSA-1474290,90,88,BAT
+REACTOME::Detoxification Of Reactive Oxygen Species R-HSA-3299685,34,32,BAT
+REACTOME::Extracellular Matrix Organization R-HSA-1474244,291,281,BAT
+REACTOME::Glycolysis R-HSA-70171,69,62,BAT
+REACTOME::Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,36,35,BAT
+REACTOME::Neuronal System R-HSA-112316,386,377,BAT
+"REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",254,245,BAT
+REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,31,28,BAT
+REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,24,22,BAT
+REACTOME::Signaling By Insulin Receptor R-HSA-74752,77,73,BAT
+REACTOME::Signaling By TGF-beta Receptor Complex R-HSA-170834,91,91,BAT
+REACTOME::TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,44,44,BAT
+REACTOME::Vitamin D (Calciferol) Metabolism R-HSA-196791,12,12,BAT
+GO::Microglial Cell Activation (GO:0001774),20,19,Liver
+GO::Regulation Of Neuroinflammatory Response (GO:0150077),19,19,Liver
+HALLMARK::Apoptosis,161,157,Liver
+HALLMARK::Cholesterol Homeostasis,74,69,Liver
+HALLMARK::Coagulation,138,132,Liver
+HALLMARK::DNA Repair,150,144,Liver
+HALLMARK::Fatty Acid Metabolism,158,147,Liver
+HALLMARK::Glycolysis,200,192,Liver
+HALLMARK::Inflammatory Response,200,195,Liver
+HALLMARK::Interferon Alpha Response,97,88,Liver
+HALLMARK::Interferon Gamma Response,200,182,Liver
+HALLMARK::Oxidative Phosphorylation,200,178,Liver
+HALLMARK::PI3K/AKT/mTOR  Signaling,105,104,Liver
+HALLMARK::Reactive Oxygen Species Pathway,49,46,Liver
+HALLMARK::TNF-alpha Signaling via NF-kB,200,196,Liver
+HALLMARK::p53 Pathway,200,192,Liver
+REACTOME::Apoptosis R-HSA-109581,178,162,Liver
+"REACTOME::BMAL1:CLOCK,NPAS2 Activates Circadian Gene Expression R-HSA-1368108",27,25,Liver
+REACTOME::Cholesterol Biosynthesis R-HSA-191273,26,25,Liver
+REACTOME::Circadian Clock R-HSA-400253,69,65,Liver
+REACTOME::Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,163,145,Liver
+REACTOME::Collagen Formation R-HSA-1474290,90,88,Liver
+REACTOME::Detoxification Of Reactive Oxygen Species R-HSA-3299685,34,32,Liver
+REACTOME::Extracellular Matrix Organization R-HSA-1474244,291,281,Liver
+REACTOME::Glycolysis R-HSA-70171,69,62,Liver
+REACTOME::Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,36,35,Liver
+REACTOME::Neuronal System R-HSA-112316,386,377,Liver
+"REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",254,245,Liver
+REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,31,28,Liver
+REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,24,22,Liver
+REACTOME::Signaling By Insulin Receptor R-HSA-74752,77,73,Liver
+REACTOME::Signaling By TGF-beta Receptor Complex R-HSA-170834,91,91,Liver
+REACTOME::TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,44,44,Liver
+REACTOME::Vitamin D (Calciferol) Metabolism R-HSA-196791,12,12,Liver

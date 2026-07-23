@@ -1,0 +1,30 @@
+tissue_title,n_total_samples,n_usable_samples,n_distinct_animals_usable,complete_8_of_8
+Aorta,8,0,0,False
+Kidney,8,0,0,False
+Mammary,8,0,0,False
+Skin,8,0,0,False
+Thymus,8,0,0,False
+Spleen,8,0,0,False
+Marrow,7,7,7,False
+Lung,7,7,7,False
+Myeloid Cerebellum,7,7,7,False
+Heart Atria,8,8,8,True
+Eye,8,8,8,True
+GAT,8,8,8,True
+Diaphragm,8,8,8,True
+BAT,8,8,8,True
+Blood,8,8,8,True
+Bone,8,8,8,True
+MAT,8,8,8,True
+Liver,8,8,8,True
+LAR,8,8,8,True
+Limb Muscle,8,8,8,True
+Heart Ventricles,8,8,8,True
+"Non, meyloid Hippocampus",8,8,8,True
+Myeloid Forebrain,8,8,8,True
+Myeloid Hippocampus,8,8,8,True
+Pancreas,8,8,8,True
+"Non, myeloid Forebrain",8,8,8,True
+"Non, myeloid Cerebellum",8,8,8,True
+Skeletal Stem Cells,8,8,8,True
+SCAT,8,8,8,True

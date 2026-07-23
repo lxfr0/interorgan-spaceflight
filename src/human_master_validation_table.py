@@ -13,17 +13,20 @@ again.
 
 Multiplicity correction, applied honestly: the two permutation-based
 enrichment batteries this project ran itself (OSD-570 snRNA, 12 tests;
-OSD-574 spatial skin, 12 tests) are each treated as one family and
-Benjamini-Hochberg corrected within that family. Neither family's
-minimum q-value survives q<0.05 (OSD-570 min q=0.136; OSD-574 min
-q=0.078) -- so every row drawn from those two batteries is reported as
-"nominal, not significant after correction," never as "significant,"
-regardless of its raw permutation p-value. Rows drawn from a source
-dataset's own already-adjusted differential-expression/GSEA statistics
-(OSD-570 Seurat FindMarkers adjusted p-values, OSD-571 limma/GSEA
-adjusted p-values or FDR q-values, OSD-575 per-analyte Wilcoxon tests
-each pre-registered as a single hypothesis, not part of a large
-uncorrected batch) are reported using that source-level correction,
+OSD-574 spatial skin, 10 tests after excluding two duplicate-layer rows,
+see Results) are each treated as one family and Benjamini-Hochberg
+corrected within that family. Neither family's minimum q-value survives
+q<0.05 (OSD-570 min q=0.136; OSD-574 min q=0.078) -- so every row drawn
+from those two batteries is reported as "nominal, not significant after
+correction," never as "significant," regardless of its raw permutation
+p-value. Rows drawn from a source dataset's own already-adjusted
+differential-expression/GSEA statistics (OSD-570 Seurat FindMarkers
+adjusted p-values, OSD-571 limma/GSEA adjusted p-values or FDR q-values,
+OSD-575 per-analyte Wilcoxon tests each a selected candidate-marker test
+scored without being screened from the panel's full analyte content, not
+part of a large uncorrected batch -- deliberately not called
+"pre-specified": no dated, timestamped record exists from before the
+data were inspected) are reported using that source-level correction,
 since re-deriving a family for them here would either be redundant
 (limma/GSEA already correct within their own tested panel) or
 inappropriate (each Alamar-panel marker below was named as a candidate
@@ -60,7 +63,7 @@ def osd570_snrna_rows() -> list[dict]:
     # table; the statistical unit (cell vs. astronaut) could not be independently verified
     # from the publicly deposited processed table -- flagged explicitly, not assumed.
     stat_df = pd.read_csv(OUT_DIR / "human1_stat_isgf3_by_celltype.csv")
-    for cell_type in ["CD8+ T Cell", "PBMC Pseudobulk"]:
+    for cell_type in ["CD8+ T Cell", "Other T Cell", "PBMC Pseudobulk"]:
         sub = stat_df[(stat_df["gene"] == "STAT1") & (stat_df["cell_type"] == cell_type) & (stat_df["comparison"] == "I4-FP1")]
         if sub.empty:
             continue
@@ -70,8 +73,8 @@ def osd570_snrna_rows() -> list[dict]:
             "module_or_marker": "STAT1 (Factor2 marker)", "test": "Seurat FindMarkers, R+1 vs preflight",
             "statistic": f"log2FC={r['avg_log2FC']:.2f}", "direction": "up" if r["avg_log2FC"] > 0 else "down",
             "p_value": f"adj.p={r['p_val_adj']:.2e}", "n": "unit of replication not independently verifiable from source table",
-            "verdict": ("Supports Factor2 (but see caveat: adj.p this extreme is far more consistent with a "
-                        "cell-level, pseudoreplicated test than an N=4-astronaut test; not presented as astronaut-level evidence)")
+            "verdict": ("Unverified replication unit: adj.p this extreme is far more consistent with a "
+                        "cell-level, pseudoreplicated test than an N=4-astronaut test; not counted as astronaut-level support for Factor2")
         })
 
     # Full-module permutation battery: recompute BH-q within this script's own 12-test family.
@@ -149,11 +152,16 @@ def osd575_alamar_rows() -> list[dict]:
 
         if all_same_direction:
             supports = (direction == "up") == expect_up
-            verdict = f"{'Supports' if supports else 'Directionally unexpected'} (4/4 subjects same direction, p={p:.3f} is the minimum possible at N=4)"
+            # p=0.125 is the smallest two-sided Wilcoxon p obtainable at N=4 regardless of
+            # effect size, so this is never a significant result -- "Supports"/"unexpected"
+            # alone would misleadingly echo the language used for genuinely adjusted,
+            # source-level-significant rows (e.g. cholesterol) elsewhere in this table.
+            direction_word = "Directionally consistent" if supports else "Directionally unexpected"
+            verdict = f"{direction_word}, not significant (4/4 subjects same direction, p={p:.3f} is the minimum possible at N=4)"
         else:
             verdict = "No consistent direction / null"
         rows.append({
-            "dataset": "OSD-575", "tissue_compartment": "Serum", "assay": "Alamar/NULISA panel, longitudinal Wilcoxon (pre-registered per-marker test)",
+            "dataset": "OSD-575", "tissue_compartment": "Serum", "assay": "Alamar/NULISA panel, longitudinal Wilcoxon (selected candidate-marker test)",
             "module_or_marker": f"{analyte} ({label})", "test": "Wilcoxon signed-rank, postflight vs preflight",
             "statistic": f"mean log2FC={r['mean_log2FC_postvpre']:.3f}", "direction": direction,
             "p_value": f"p={p:.3f}", "n": "N=4 astronauts", "verdict": verdict,
@@ -176,7 +184,9 @@ def osd569_rows() -> list[dict]:
 
 def osd574_rows() -> list[dict]:
     df = pd.read_csv(OUT_DIR / "human6_osd574_spatial_enrichment.csv")
-    df = df[df["layer"] != "All"].copy()  # 'All' is a numerically-identical duplicate of 'VA' in the source deposit; not double-counted
+    # 'All' is a numerically-identical duplicate of 'VA' in the source deposit, for BOTH
+    # modules (2 rows dropped of 12, not 1) -- leaves a 10-test family, not 11.
+    df = df[df["layer"] != "All"].copy()
     _, q, _, _ = multipletests(df["permutation_p"], method="fdr_bh")
     df = df.assign(q_bh=q)
     rows = []
@@ -187,7 +197,7 @@ def osd574_rows() -> list[dict]:
             "test": "Permutation vs layer's own gene universe, R+1 vs L-44",
             "statistic": f"observed mean logFC={r['observed_mean_log2FC']:.3f} (null mean={r['null_mean_log2FC']:.3f})",
             "direction": "down" if r["observed_mean_log2FC"] < r["null_mean_log2FC"] else "up",
-            "p_value": f"raw p={r['permutation_p']:.4f}, BH-q (within this 11-test family, excluding the 'All'=VA duplicate)={r['q_bh']:.3f}",
+            "p_value": f"raw p={r['permutation_p']:.4f}, BH-q (within this 10-test family, excluding both 'All'=VA duplicates)={r['q_bh']:.3f}",
             "n": f"{r['n_genes_present']} module genes present",
             "verdict": PERMUTATION_FAMILY_NOTE,
         })
@@ -211,15 +221,28 @@ def build_master_table() -> pd.DataFrame:
     # rather than silently dropped from the count, which is exactly the kind
     # of silent mismatch that produced the earlier 5+7+3=15-vs-18 error.
     def bucket(v: str) -> str:
-        if "nominal only" in v.lower():
+        vl = v.lower()
+        # Order matters: check the least-ambiguous, most-caveated patterns first so a
+        # row that happens to contain "supports" or "unexpected" as a substring inside a
+        # larger caveat (e.g. "not counted as astronaut-level support") isn't misfiled
+        # into a bucket whose name would overstate it -- exactly the bug that previously
+        # let three unverified-replication-unit STAT1 rows and a non-significant N=4
+        # marker (VEGFD, p=0.125) all get counted as "Supports".
+        if "nominal only" in vl:
             return "Nominal only (fails within-script BH correction)"
-        if "unexpected" in v.lower():
+        if "unverified replication unit" in vl:
+            return "Unverified replication unit (not counted as support)"
+        if "directionally consistent, not significant" in vl:
+            return "Directionally consistent, not significant (N=4 ceiling)"
+        if "directionally unexpected, not significant" in vl:
+            return "Directionally unexpected, not significant (N=4 ceiling)"
+        if "unexpected" in vl:
             return "Significant, unexpected direction"
-        if "supports" in v.lower():
+        if "supports" in vl:
             return "Supports (source-level-corrected, direction-consistent)"
-        if "real signal" in v.lower():
+        if "real signal" in vl:
             return "Significant, ambiguous relative to hypothesis"
-        if "null" in v.lower() or "no consistent direction" in v.lower():
+        if "null" in vl or "no consistent direction" in vl:
             return "Null / not significant"
         return "Other/ambiguous"
 

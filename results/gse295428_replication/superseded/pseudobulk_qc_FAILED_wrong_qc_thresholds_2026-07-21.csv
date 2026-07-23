@@ -1,0 +1,17 @@
+gsm,tissue,tissue_osd457_name,animal_id,n_cells_raw,n_cells_qc_pass,n_doublets_removed,n_cells_final,excluded_lt_50_cells
+GSM8947768,BAT,brown_adipose_tissue,control_mouse1,1880,1277,9,1268,False
+GSM8947769,BAT,brown_adipose_tissue,control_mouse2,4052,1578,1,1577,False
+GSM8947770,BAT,brown_adipose_tissue,control_mouse3,4039,748,1,747,False
+GSM8947771,BAT,brown_adipose_tissue,control_mouse4,5222,1318,2,1316,False
+GSM8947772,BAT,brown_adipose_tissue,spaceflight_mouse1,4637,3682,6,3676,False
+GSM8947773,BAT,brown_adipose_tissue,spaceflight_mouse2,7118,2804,2,2802,False
+GSM8947774,BAT,brown_adipose_tissue,spaceflight_mouse3,5229,3850,1,3849,False
+GSM8947775,BAT,brown_adipose_tissue,spaceflight_mouse4,17943,868,4,864,False
+GSM8947856,Liver,Liver,control_mouse1,34050,0,0,0,True
+GSM8947857,Liver,Liver,control_mouse2,9754,3220,5,3215,False
+GSM8947858,Liver,Liver,control_mouse3,6816,2309,4,2305,False
+GSM8947859,Liver,Liver,control_mouse4,11385,1584,11,1573,False
+GSM8947860,Liver,Liver,spaceflight_mouse1,2558,1528,24,1504,False
+GSM8947861,Liver,Liver,spaceflight_mouse2,3713,2266,12,2254,False
+GSM8947862,Liver,Liver,spaceflight_mouse3,1413,546,5,541,False
+GSM8947863,Liver,Liver,spaceflight_mouse4,2618,1364,12,1352,False

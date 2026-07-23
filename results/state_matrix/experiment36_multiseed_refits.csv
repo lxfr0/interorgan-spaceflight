@@ -1,0 +1,9 @@
+target_factor,best_match_by_loading,loading_corr,best_match_by_score,score_corr,agree,flight_ground_diff_matched,seed
+Factor1,Factor1,1.0,Factor1,1.0,True,-1.0212685871403402,1
+Factor2,Factor2,1.0,Factor2,1.0,True,-0.9122154691542526,1
+Factor1,Factor1,1.0,Factor1,1.0,True,-1.0212685871403402,7
+Factor2,Factor2,1.0,Factor2,1.0,True,-0.9122154691542526,7
+Factor1,Factor1,1.0,Factor1,1.0,True,-1.0212685871403402,123
+Factor2,Factor2,1.0,Factor2,1.0,True,-0.9122154691542526,123
+Factor1,Factor1,1.0,Factor1,1.0,True,-1.0212685871403402,2024
+Factor2,Factor2,1.0,Factor2,1.0,True,-0.9122154691542526,2024

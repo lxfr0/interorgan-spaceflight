@@ -5,18 +5,22 @@ Experiment 9/12's flight-only permutation test; this generalizes to all
 three effects and applies it to Factor2 and Factor3 too, per explicit
 instruction to determine Factor3's status before moving on).
 
-Three separate permutation schemes, each permuting only the labels
-relevant to the effect under test (never the whole label set at once,
-which would conflate effects):
+Three separate permutation schemes, each targeting only the effect under
+test rather than conflating all three:
 - Flight main effect: permute flight within genotype (unchanged from
   every other flight test in this project).
 - Genotype main effect: permute genotype within flight (the symmetric
   counterpart).
-- Genotype x flight interaction: permute the full (genotype, flight)
-  cell assignment across all 24 mice (preserving the 6/6/6/6 cell
-  sizes), refit, and compare the OLS interaction coefficient's
-  magnitude to this null -- tests whether the observed interaction is
-  more extreme than random reassignment of animals to the four cells.
+- Genotype x flight interaction: Freedman-Lane residual permutation --
+  fit the main-effects-only reduced model, permute its residuals while
+  holding the reduced model's fitted values and the original
+  genotype/flight design fixed, refit the full interaction model on the
+  reconstructed response, and compare the interaction coefficient's
+  magnitude to this null. A naive full-relabeling permutation of the
+  joint (genotype, flight) assignment was used in an earlier version of
+  this analysis; it was replaced because it destroys both main effects
+  in the null distribution, testing a compound null rather than
+  isolating the interaction.
 """
 from pathlib import Path
 
@@ -51,7 +55,9 @@ def test_flight_main_effect(values: pd.Series, labels: pd.DataFrame, rng: np.ran
             j.loc[j["flight"].str.contains("Flight", case=False), "v"].mean()
             - j.loc[j["flight"].str.contains("Ground", case=False), "v"].mean()
         )
-    return observed, float(np.mean(np.abs(null) >= abs(observed)))
+    # Corrected Monte Carlo estimator (b+1)/(B+1); avoids an impossible P=0.
+    b = int(np.sum(np.abs(null) >= abs(observed)))
+    return observed, (b + 1) / (N_PERMUTATIONS + 1)
 
 
 def test_genotype_main_effect(values: pd.Series, labels: pd.DataFrame, rng: np.random.Generator) -> tuple[float, float]:
@@ -66,24 +72,44 @@ def test_genotype_main_effect(values: pd.Series, labels: pd.DataFrame, rng: np.r
             perm.loc[idx, "genotype"] = labels.loc[idx, "genotype"].sample(frac=1, random_state=rng.integers(1 << 31)).values
         j = values.rename("v").to_frame().join(perm)
         null.append(j.loc[j["genotype"] == "Wild Type", "v"].mean() - j.loc[j["genotype"] == "Nrf2KO", "v"].mean())
-    return observed, float(np.mean(np.abs(null) >= abs(observed)))
+    # Corrected Monte Carlo estimator (b+1)/(B+1); avoids an impossible P=0.
+    b = int(np.sum(np.abs(null) >= abs(observed)))
+    return observed, (b + 1) / (N_PERMUTATIONS + 1)
 
 
 def test_interaction(values: pd.Series, labels: pd.DataFrame, rng: np.random.Generator) -> tuple[float, float]:
-    data = values.rename("v").to_frame().join(labels)
-    model = smf.ols("v ~ C(genotype) * C(flight)", data=data).fit()
-    interaction_terms = [c for c in model.params.index if ":" in c]
-    observed = model.params[interaction_terms[0]]
+    """Freedman-Lane permutation test for the genotype x flight interaction.
 
+    A naive full-relabeling permutation (shuffling the joint genotype/flight
+    assignment across all 24 mice) destroys both main effects in the null
+    distribution, not just the interaction -- it tests a compound null
+    ("no genotype effect, no flight effect, and no interaction") rather than
+    the intended null ("no interaction, given whatever main effects exist").
+    Freedman-Lane instead: (1) fits the reduced, main-effects-only model; (2)
+    permutes its residuals while keeping the reduced model's fitted values and
+    the original genotype/flight design fixed; (3) refits the full
+    interaction model on the reconstructed response and reads off the
+    interaction coefficient. This isolates the interaction term under a null
+    that leaves the main effects intact.
+    """
+    data = values.rename("v").to_frame().join(labels)
+    reduced = smf.ols("v ~ C(genotype) + C(flight)", data=data).fit()
+    full = smf.ols("v ~ C(genotype) * C(flight)", data=data).fit()
+    interaction_terms = [c for c in full.params.index if ":" in c]
+    observed = full.params[interaction_terms[0]]
+
+    fitted_reduced = reduced.fittedvalues.values
+    resid_reduced = reduced.resid.values
     null = []
-    mice = data.index.tolist()
     for _ in range(N_PERMUTATIONS):
-        shuffled_idx = rng.permutation(mice)
+        perm_resid = rng.permutation(resid_reduced)
         perm_data = data.copy()
-        perm_data[["genotype", "flight"]] = labels.loc[shuffled_idx].values
+        perm_data["v"] = fitted_reduced + perm_resid
         m = smf.ols("v ~ C(genotype) * C(flight)", data=perm_data).fit()
         null.append(m.params[[c for c in m.params.index if ":" in c][0]])
-    return observed, float(np.mean(np.abs(null) >= abs(observed)))
+    # Corrected Monte Carlo estimator (b+1)/(B+1); avoids an impossible P=0.
+    b = int(np.sum(np.abs(null) >= abs(observed)))
+    return observed, (b + 1) / (N_PERMUTATIONS + 1)
 
 
 def run_factor_effects_battery(seed: int = 0) -> pd.DataFrame:

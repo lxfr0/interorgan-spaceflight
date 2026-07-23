@@ -9,6 +9,48 @@ precedence over anything below if they disagree.
 [`NOVELTY_MATRIX.md`](NOVELTY_MATRIX.md) explains why this project does
 not repeat prior findings, including this session's own earlier drafts.
 
+**Scope note on `workflows/run_pipeline.py`:** that runner only covers
+Phases 1-11 of the ground-state/dysregulation-score pipeline described in
+the Status section below, which did **not** become the manuscript (Gate
+4B not passed; retained as a methods-robustness case study, not a
+biology claim). The manuscript now in `paper/` reports the later,
+separate MOFA+-based Discovery Project analysis (`src/state_experiment1_matrix.py`
+through `state_experiment36_loto_multiseed.py`, plus `mouse_scrna_*.py`
+and `human_*.py` for the single-cell and human-validation arms), which
+has no single unified runner yet -- each script is run standalone. This
+is a known reproducibility gap, not an oversight in this note.
+
+## Current status (read this first)
+
+- **The manuscript** (`paper/`) reports the MOFA+-based Discovery
+  Project (`src/state_experiment1_matrix.py` onward, plus
+  `mouse_scrna_*.py` and `human_*.py`), not the Phase 1-11
+  ground-state/dysregulation-score pipeline below. That earlier pipeline
+  is historical: Gate 4B did not pass, and it is retained only as a
+  methods-robustness case study (see "Status (2026-07-19)" below for the
+  full account), not as a biology claim feeding the manuscript.
+- **Independent replication in GSE295428/OSD-904-916 is not blocked by
+  data availability.** An earlier pass wrongly concluded it was (miRNA-
+  dominated ISA sheets, no bone tissue) based on querying only 13
+  hardcoded OSD IDs via OSDR's ISA API (`src/phase10_independent_validation.py`).
+  A direct check of the GEO deposit (GSE295428) found scRNA-seq-only
+  data, 229 samples, 28 organs/tissues including bone/marrow, and ready
+  processed matrices. See `phase10_independent_validation.py`'s
+  docstring and `PROJECT_PROTOCOL.md`'s 2026-07-21 addendum for the full
+  correction. The validation pipeline itself (freeze OSD-457's Factor 1
+  signature, project without refitting, animal-level pseudobulk) is
+  still not built -- that part of the earlier status was accurate.
+- **For every other correction made to the manuscript's statistics,
+  figures, and language, `PROJECT_PROTOCOL.md`'s dated addenda are the
+  authoritative, chronological log** -- read newest-first; an addendum
+  can supersede an earlier one (as happened with the PBMC-pseudobulk
+  replication-unit claim, corrected 2026-07-21 after being wrongly
+  "fixed" on 2026-07-20).
+
+Everything below this point, starting with "2026-07-19 reframing," is
+the chronological project log and is **not** guaranteed to reflect
+current status on its own -- check the addenda above first.
+
 **2026-07-19 reframing:** the question moved again, from "does
 inter-organ network *topology* change" to "does a reproducible
 whole-organism molecular *state* exist, and which organ drives it" (the
@@ -176,17 +218,30 @@ run rather than fabricate.
 4-7 outputs exist and reports what's missing, rather than pretending
 things are frozen before they're real.
 
-**Phase 10 (independent validation)** — the metadata audit is real and
-was run: 13 OSD-904-916 tissues, 749 usable ISA sample rows, 3 arms
-(Space Flight/Ground Control/Vivarium Control), TERM (on-ISS, ~116
-rows)/LAR (on-Earth, ~633 rows) split, 2 ages. **Important finding**: this
-sample count is far larger than the ~16 mice the GEO series summary
-describes for the single-cell RNA-seq arm — these ISA sheets are
-dominated by the study's **miRNA-seq** assay, not scRNA-seq, and
-miRNA-seq doesn't give gene-level expression this project's scoring
-pipeline needs. The actual validation test functions are not built yet;
-they need a pseudobulk pipeline over whichever samples turn out to be
-the scRNA-seq subset, confirmed first.
+**Phase 10 (independent validation)** — **correction, 2026-07-21**: an
+earlier version of this status (from the original OSDR ISA-sheet audit,
+13 tissues, 749 sample rows, 3 arms) concluded those ISA sheets were
+"dominated by miRNA-seq, not scRNA-seq" and treated validation as
+blocked on that basis. A direct check of the GEO deposit itself
+(GSE295428) contradicts that: GSE295428 is scRNA-seq only ("Expression
+profiling by high throughput sequencing"), 229 samples, 28 organs/
+tissues, 2 age groups (3- and 8-month), spaceflight (40 d ISS) vs.
+Earth-housed control, 4 mice/condition, with raw MTX/TSV matrix files
+in `GSE295428_RAW.tar` (3.7 GB) and an SRA Run Selector link for reads.
+It is not blocked by a data-availability problem. It does carry a real,
+documented complication: an April 2026 sample-annotation erratum
+reassigned tissue/age/treatment labels to "unknown" for an affected
+subset (raw/processed data unchanged) -- any validation analysis must
+exclude those samples explicitly, not silently keep them. Why the
+original ISA-sheet audit read this dataset as miRNA-dominated (a
+broader OSDR-side bundle including a separate miRNA-seq assay from the
+same mission, vs. GSE295428's own scRNA-seq-only deposit; or simply an
+error in that audit) has not been traced yet. The validation test
+functions themselves (freeze the OSD-457 Factor 1 signature, project
+without refitting into GSE295428, animal x tissue pseudobulk, primary
+flight-vs-Earth-control contrast, exclude "unknown"-labeled samples,
+report the exclusion) are still not built -- that is genuinely open
+work, just not blocked the way the prior note claimed.
 
 **Reproducibility (Phase 11)** — `Dockerfile`, `environment.yml`,
 `renv.lock` are placeholder stubs only, explicitly marked as such in

@@ -177,11 +177,33 @@ def plot_human_validation_summary(stat_report: pd.DataFrame, prot_report: pd.Dat
 
     ax = axes[0]
     fp1 = stat_report[(stat_report["comparison"] == "I4-FP1") & (stat_report["gene"] == "STAT1")].sort_values("avg_log2FC")
-    colors = ["#166534" if p < 0.05 else "#9ca3af" for p in fp1["p_val_adj"]]
-    ax.barh(fp1["cell_type"], fp1["avg_log2FC"], color=colors)
+    # The "PBMC Pseudobulk" cell-type label suggests one value per astronaut, but its own
+    # adjusted p-value (4.65e-152 for this comparison) is just as inconsistent with a true
+    # N=4-astronaut test as the CD8+/Other T Cell rows (2.27e-13, 8.97e-4) -- the smallest
+    # two-sided p obtainable at N=4 anywhere else in this project is 0.125. Because the source
+    # table's own adjusted p-values cannot be trusted to indicate real astronaut-level
+    # significance for any row here, we do not color-code by them at all (a green/gray split
+    # would still visually assert a significance judgement we cannot verify); every bar is a
+    # single neutral color, hatched uniformly, with the source adjusted p-value given as a text
+    # label instead so the number is visible without being encoded as a significance claim.
+    bars = ax.barh(fp1["cell_type"], fp1["avg_log2FC"], color="#9ca3af")
+    for bar in bars:
+        bar.set_hatch("///")
+        bar.set_edgecolor("white")
+        bar.set_linewidth(0.5)
+    for bar, p in zip(bars, fp1["p_val_adj"]):
+        x = bar.get_width()
+        label_x = x + (0.01 if x >= 0 else -0.01)
+        ha = "left" if x >= 0 else "right"
+        ax.text(label_x, bar.get_y() + bar.get_height() / 2, f"source adj.p={p:.1e}",
+                 va="center", ha=ha, fontsize=8, color="#444444")
     ax.axvline(0, color="black", linewidth=0.8)
     ax.set_xlabel("STAT1 avg_log2FC (R+1 vs preflight)")
-    ax.set_title("Factor2/ISGF3: STAT1 by PBMC cell type\n(green = adj.p<0.05; only cell types passing\nSeurat's |log2FC|>=0.25 cutoff appear)")
+    ax.set_title("Factor 2 (interferon component): STAT1 by PBMC cell type\n(only cell types passing Seurat's |log2FC|>=0.25 cutoff appear)\n"
+                 "no bar is color-coded by significance: the source table's adjusted p-values are\n"
+                 "far more extreme than any true N=4-astronaut test could produce, including for the\n"
+                 "row labeled \"PBMC Pseudobulk\" -- no row's replication unit is verifiable (source\n"
+                 "adj.p shown as text only, not as a significance judgement)")
 
     ax = axes[1]
     prot = prot_report[prot_report["comparison"] == "I4-FP2"]
@@ -204,7 +226,7 @@ def plot_human_validation_summary(stat_report: pd.DataFrame, prot_report: pd.Dat
     ax.set_xlabel("mean log2FC (postflight vs preflight, N=4 astronauts)")
     ax.set_title("Serum interferon family + VEGF (Alamar NULISA)\nVEGFD (orange): 4/4 subjects same direction,\nWilcoxon p=0.125 (min. possible at N=4)")
 
-    fig.suptitle("Human astronaut validation (Inspiration4): Factor1/Factor2 mouse signatures tested in OSD-570/571/575", fontsize=13, fontweight="bold")
+    fig.suptitle("Exploratory human astronaut comparison (Inspiration4): Factor1/Factor2 mouse signatures tested in OSD-570/571/575", fontsize=13, fontweight="bold")
     fig.tight_layout(rect=[0, 0, 1, 0.94])
 
     FIG_DIR.mkdir(parents=True, exist_ok=True)
@@ -214,7 +236,7 @@ def plot_human_validation_summary(stat_report: pd.DataFrame, prot_report: pd.Dat
 
 
 def run_human_validation():
-    print("=== Part 1: STAT1/STAT2/IRF9 (Factor2/ISGF3) by PBMC cell type ===")
+    print("=== Part 1: STAT1/STAT2/IRF9 (Factor 2 interferon component) by PBMC cell type ===")
     stat_report = stat_isgf3_by_celltype()
 
     print("\n=== Part 2: HIF1A/glycolysis proxies (Factor1), proteomics + metabolomics ===")

@@ -1,0 +1,35 @@
+,Factor1_loading,tissue
+brown_adipose_tissue::SEC::GO::Microglial Cell Activation (GO:0001774),-0.2277394725149076,brown_adipose_tissue
+brown_adipose_tissue::SEC::GO::Regulation Of Neuroinflammatory Response (GO:0150077),-0.1785475013357216,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::Apoptosis,-0.003217862418106,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::Cholesterol Homeostasis,0.4070981709823537,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::Coagulation,-0.1168302777953734,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::DNA Repair,-0.0124376077951558,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::Fatty Acid Metabolism,0.0864250599195798,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::Glycolysis,-0.0566132108531924,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::Inflammatory Response,-0.2147635482152121,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::Interferon Alpha Response,0.7562700708344423,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::Interferon Gamma Response,0.5223329318357509,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::Oxidative Phosphorylation,0.4259516068906871,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::PI3K/AKT/mTOR  Signaling,-0.0412433964906296,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::Reactive Oxygen Species Pathway,0.2639382624334844,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::TNF-alpha Signaling via NF-kB,-0.5066517416021629,brown_adipose_tissue
+brown_adipose_tissue::SEC::HALLMARK::p53 Pathway,-0.5918554753312802,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Apoptosis R-HSA-109581,0.4886127052342218,brown_adipose_tissue
+"brown_adipose_tissue::SEC::REACTOME::BMAL1:CLOCK,NPAS2 Activates Circadian Gene Expression R-HSA-1368108",0.1712214846311395,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.7217848674517687,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Circadian Clock R-HSA-400253,-0.0672109850074298,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,0.5429610097274964,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Collagen Formation R-HSA-1474290,-0.3466728749902603,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Detoxification Of Reactive Oxygen Species R-HSA-3299685,-0.1425976439452654,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Extracellular Matrix Organization R-HSA-1474244,-0.3493192621408537,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Glycolysis R-HSA-70171,0.1722057310566318,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,-0.3472793221454482,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Neuronal System R-HSA-112316,-0.1087617119650382,brown_adipose_tissue
+"brown_adipose_tissue::SEC::REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",-0.1834828512074483,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,-0.0502178511048509,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,-0.0044077108049794,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Signaling By Insulin Receptor R-HSA-74752,-0.2206629262081308,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Signaling By TGF-beta Receptor Complex R-HSA-170834,-0.5537454056993064,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,-0.5958240049160035,brown_adipose_tissue
+brown_adipose_tissue::SEC::REACTOME::Vitamin D (Calciferol) Metabolism R-HSA-196791,-0.0984522835849381,brown_adipose_tissue

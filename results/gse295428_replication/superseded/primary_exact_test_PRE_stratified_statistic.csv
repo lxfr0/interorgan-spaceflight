@@ -1,0 +1,3 @@
+n_animals,n_total_exact_arrangements,observed_mean_diff_spaceflight_minus_control,one_sided_p_spaceflight_gt_control,two_sided_p,smallest_achievable_one_sided_p,hedges_g,hedges_g_ci_lo,hedges_g_ci_hi,n_spaceflight,n_control,tissue,role
+8,36,3.4518515288208693,0.027777777777777776,0.05555555555555555,0.027777777777777776,2.102612565442337,0.5170912132716563,3.688133917613018,4,4,BAT,PRIMARY
+7,18,-0.04165017267813821,0.3333333333333333,1.0,0.05555555555555555,-0.03404763899318191,-1.2947840965493054,1.2266888185629417,4,3,Liver,SECONDARY_INCOMPLETE

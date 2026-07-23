@@ -64,7 +64,10 @@ def permutation_test(scores: pd.DataFrame, labels: pd.DataFrame, n_pcs: int, rng
             shuffled = labels.loc[idx, "flight"].sample(frac=1, random_state=rng.integers(1 << 31)).values
             perm_labels.loc[idx, "flight"] = shuffled
         null.append(centroid_distance(scores, perm_labels, n_pcs))
-    p = float(np.mean(np.array(null) >= observed))
+    # Corrected Monte Carlo estimator (b+1)/(B+1), not the naive b/B: the naive form
+    # can report an impossible P=0 when no null draw exceeds the observed statistic.
+    b = int(np.sum(np.array(null) >= observed))
+    p = (b + 1) / (N_PERMUTATIONS + 1)
     return observed, p
 
 

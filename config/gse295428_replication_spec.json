@@ -1,0 +1,257 @@
+{
+  "_meta": {
+    "purpose": "Locked specification for independent replication of OSD-457 Factor 1 in GSE295428, frozen before any expression-level analysis of GSE295428. This file is the single source of truth for the replication pipeline (src/gse295428_replication.py); no design choice below should be changed after this file is written except by an explicit, dated, appended amendment (see 'amendments' below), never by silent edit.",
+    "frozen_date": "2026-07-21",
+    "frozen_by_stage": "Stage 1, after Stage 2's metadata audit (src/gse295428_metadata_audit.py) had already run once and revealed the Spleen exclusion documented in 'amendments' below -- this file was written to reflect that finding directly, not written first and amended afterward.",
+    "not_yet_done": "Stages 3-6 (pseudobulk construction, pathway scoring, primary test, sensitivity analyses) have not been executed as of this writing. This spec constrains that future work; it does not report results.",
+    "post_freeze_correction_2026-07-21": "The initial freeze omitted an explicit tissue_name_mapping between OSD-457's tissue-name convention (e.g. 'brown_adipose_tissue') and GSE295428's own manifest tissue names (e.g. 'BAT'), which the download step needs to run at all. Added 'tissue_name_mapping' below. This is a missing-plumbing bug fix, not a change to any scientific decision (tissue choice, feature set, orientation, statistical test) frozen above."
+  },
+
+  "dataset": {
+    "geo_accession": "GSE295428",
+    "series_title": "Spaceflight induces systemic effects on extracellular matrix and immune system in different age-stages",
+    "geo_erratum": "2026-04-22: tissue/age/treatment characteristics reassigned to 'unknown' for a subset of samples post-submission; raw/processed data files themselves unchanged.",
+    "metadata_source_file": "data/raw/GSE295428/GSE295428_family.soft",
+    "metadata_source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE295nnn/GSE295428/soft/GSE295428_family.soft.gz",
+    "expression_source_note": "Raw/processed 10x-style matrices (barcodes.tsv.gz, features.tsv.gz, matrix.mtx.gz per sample) not yet downloaded. Per-sample GEO supplementary-file URLs to be resolved and only the BAT+Liver samples (16 total) fetched for the primary analysis (see 'download_scope' below); NASA OSDR's own per-tissue OSD accessions (904-916, 928, ...) are FASTQ-only for this study and are not used as the expression source.",
+    "download_scope": {
+      "primary_stage": "16 samples: 8 BAT + 8 Liver (all 8 animals x 2 tissues), matrix/barcodes/features triplet each",
+      "secondary_stage_deferred": "remaining usable tissues (23 total usable, see tissue_completeness_reference) deferred to exploratory/secondary analyses, not downloaded in the primary pass"
+    }
+  },
+
+  "design_confirmed_by_metadata_audit": {
+    "audit_script": "src/gse295428_metadata_audit.py",
+    "audit_outputs": [
+      "results/gse295428_replication/sample_manifest.csv",
+      "results/gse295428_replication/metadata_audit.csv",
+      "results/gse295428_replication/tissue_completeness.csv"
+    ],
+    "total_mice": 8,
+    "design": "2 arms (Flight/spaceflight, Habitat Ground Control/control) x 2 ages (3mo, 8mo) x 2 mice = 8 animals",
+    "arm_title_codes": {"HC": "control (Habitat Ground Control)", "LAR": "spaceflight (Flight, returned to Earth)"},
+    "arm_code_caveat": "LAR is coincidentally ALSO this dataset's title abbreviation for the Large_Intestine tissue; arm code must be read from the second-to-last comma-delimited title field (position-anchored), never by searching for the literal token 'LAR' anywhere in the title. The structured 'treatment' characteristics field is authoritative and is what this pipeline actually filters on -- title parsing is a display/cross-check field only.",
+    "unique_animal_key": "(treatment, mouse_num) -- the 'Mouse N' title suffix is scoped per treatment arm, not globally unique across Flight vs HC",
+    "unknown_label_exclusion": {
+      "rule": "Any sample with tissue, age, OR treatment == 'unknown' (case-insensitive) is dropped entirely. Never recovered from the free-text sample title, even where the title superficially still shows a real-looking tissue/arm/mouse value.",
+      "n_dropped_of_229_total": 48
+    }
+  },
+
+  "tissue_name_mapping": {
+    "_note": "OSD-457 (discovery, results/state_matrix/experiment8_mofa_loadings.csv 'tissue' column) and GSE295428 (this replication, manifest 'tissue' column) use different tissue-name conventions for the same primary tissues. All code must translate through this explicit mapping rather than assuming names match.",
+    "brown_adipose_tissue": "BAT",
+    "Liver": "Liver",
+    "Spleen": "Spleen"
+  },
+
+  "amendments": [
+    {
+      "date": "2026-07-21",
+      "reason": "Metadata audit (Stage 2) found all 8 Spleen samples (both arms, all 8 animals) among the 'unknown'-relabeled rows -- Spleen's structured tissue/age/treatment fields are 100% unusable in this deposit. BAT and Liver are both 100% clean (8/8 usable each); no batch/processing-pool pattern explains the Spleen loss specifically.",
+      "intended_primary": {
+        "tissues": ["Spleen", "brown_adipose_tissue", "Liver"],
+        "n_features": 102,
+        "pct_factor1_squared_loading_weight": 92.95,
+        "reproduction_of_full_factor1_pearson_r": 0.987,
+        "status": "NOT USABLE -- Spleen excluded by the unknown-label rule above"
+      },
+      "amended_primary": {
+        "tissues": ["brown_adipose_tissue", "Liver"],
+        "n_features": 68,
+        "pct_factor1_squared_loading_weight": 49.06,
+        "reproduction_of_full_factor1_pearson_r": 0.978,
+        "status": "ACTIVE -- this is the frozen primary battery for this replication",
+        "verification_note": "Both percentages and both r-values independently recomputed and confirmed against results/state_matrix/experiment8_mofa_loadings.csv, results/state_matrix/organismal_state_matrix_qc_corrected.csv, and results/state_matrix/experiment8_mofa_factor_scores.csv prior to freezing this file."
+      },
+      "manuscript_wording_requirement": "Any positive result from this analysis must be described as 'independent replication of a reduced two-tissue (BAT+Liver) Factor 1 projection,' never as replication of the full three-tissue or six-tissue interorgan score. A positive two-tissue result is evidence for Factor 1's generalizability, not a demonstration that the full discovery-tissue signature replicates.",
+      "future_option_not_blocking": "If GEO/the dataset authors issue an authoritative correction restoring Spleen's true labels, the original three-tissue (Spleen+BAT+Liver) score may be tested as an ADDITIONAL analysis at that time. This does not block or delay the BAT+Liver primary analysis now.",
+      "status_after_amendment_2": "SUPERSEDED by amendment 2 below -- the BAT+Liver combined primary described here was never actually run to completion; Stage 3's pseudobulk construction found GSM8947856 (Liver, control, age 3, mouse1) unusable before Stage 4/5 began, which is what triggered amendment 2."
+    },
+    {
+      "date": "2026-07-22",
+      "reason": "Stage 3 pseudobulk construction found GSM8947856 (Liver, control/HC, Mouse 1, age 3) functionally empty: 32,285 genes x 34,050 barcodes but only 37,623 nonzero matrix entries total (~1.1 detected transcripts per barcode; the single highest-count barcode in the entire file has 24 total UMI counts). Every other BAT/Liver sample has ~372-1,769 nonzero genes per barcode. Verified this is a genuine source-data problem, not a download error or QC-threshold artifact: (1) redownloaded the file fresh -- identical SHA-256 hash (51be04a3a9e7b200498042278fd313f24652f42764cb92c2a2da67a15db8cc6a) and a well-formed Matrix Market header confirming '32285 34050 37623' directly from the file; (2) checked for an alternate source -- an SRA/BioSample record exists (SRX28491967 / SAMN48093148) but only as raw FASTQ, meaning recovery would require a full cellranger re-alignment pipeline, judged out of scope for this replication (noted as a possible future option, not attempted); (3) confirmed no QC-threshold adjustment could rescue it -- even a single barcode's 24 total counts cannot pass any defensible per-cell filter.",
+      "additional_finding_qc_protocol_conflict": "While investigating, found this project's Stage 3 pseudobulk QC (200-6000 genes, <15% MT, no doublet-method decision made explicitly) matched neither of the two authoritative sources for this dataset's own intended QC: GEO's own !Sample_data_processing field states 'Cells with less than 200 or more than 2500 features, as well as cells with more than 50% mitochondrial RNA were removed. Samples with less than 50 cells were removed... doublets were removed using DoubletFinder (version 2.0.3)' (also: SoupX ambient-RNA correction, samples >10% estimated contamination excluded) -- but the published paper's own Methods (PMC12876965) states cells were removed if '>5% mitochondrial RNA content', a 10-fold stricter threshold than GEO's own metadata for the same dataset. This conflict is addressed in 'qc_protocol' below rather than by picking one silently.",
+      "amended_primary_bat_only": {
+        "tissues": ["brown_adipose_tissue"],
+        "n_features": 34,
+        "pct_factor1_squared_loading_weight": 29.98,
+        "reproduction_of_full_factor1_pearson_r": 0.948,
+        "status": "ACTIVE -- this is now the frozen primary battery, replacing the BAT+Liver combined primary from amendment 1",
+        "n_animals": 8,
+        "n_exact_arrangements": 36,
+        "verification_note": "Both percentage and r-value independently recomputed and confirmed against the same three source files as amendment 1's verification, prior to writing this amendment."
+      },
+      "liver_becomes_secondary_incomplete": {
+        "tissues": ["Liver"],
+        "n_animals": 7,
+        "status": "SECONDARY/incomplete -- 7 of 8 animals only (age-3 control stratum has 1 animal, not 2)",
+        "n_exact_arrangements": 18,
+        "n_exact_arrangements_derivation": "age-8 stratum unaffected (2 spaceflight + 2 control, C(4,2)=6 arrangements); age-3 stratum now 2 spaceflight + 1 control = 3 animals, C(3,1)=3 ways to choose which one is 'control' (equivalently C(3,2)=3 ways to choose the 2 labeled 'spaceflight'); total = 6 x 3 = 18",
+        "smallest_achievable_one_sided_p": "1/18 = 0.0556 -- CANNOT reach the p<=0.05 threshold used in the 'replicated' interpretation rule, by construction of the sample size alone, regardless of effect size",
+        "reporting_requirement": "Report Liver's result descriptively (direction, effect size, exact p) but do not apply the 'replicated' label to it even if directionally consistent -- the sample size makes that label statistically unreachable, which must be stated explicitly rather than left for a reader to notice."
+      },
+      "combined_bat_liver_exploratory_only": {
+        "status": "EXPLORATORY ONLY, missing-data-aware -- may be computed (e.g. a mixed-effects or availability-weighted model that does not require every animal to have both tissues) but must never be presented as 'the' frozen primary projection, and must never be described as replicating a fixed 68-feature two-tissue score.",
+        "prohibited_construction": "Do not compute a per-animal composite where 7 animals get a BAT+Liver score and 1 animal (the GSM8947856 animal) gets a BAT-only score. Scores built from different feature sets are not comparable across animals and must not be pooled into one column of per-mouse scores under any circumstance."
+      },
+      "old_pseudobulk_outputs_status": "results/gse295428_replication/pseudobulk_qc.csv and pseudobulk_gene_counts.csv, as generated before this amendment, used the wrong QC thresholds (see qc_protocol below) and are marked FAILED DIAGNOSTIC OUTPUT -- useful only for having surfaced the GSM8947856 problem, not as inputs to Stage 4/5. Regenerate under the corrected QC plan before proceeding.",
+      "manuscript_wording_requirement": "Required wording after a positive result: 'independent cross-mission concordance of the BAT component of Factor 1.' Do NOT describe any result from this replication as 'replication of the two-tissue or interorgan Factor 1 projection' -- that framing belongs only to a future analysis using an authoritative replacement for GSM8947856, if one becomes available (see amendment 1's future_option_not_blocking, extended by this amendment to also require a valid Liver replacement). This wording supersedes amendment 1's now-moot 'reduced two-tissue (BAT+Liver)' phrasing."
+    },
+    {
+      "date": "2026-07-22",
+      "amendment_number": 3,
+      "type": "RETROSPECTIVE -- documents already-completed, NOT pre-registered confirmatory work",
+      "reason": "After amendment 2's primary result (BAT one-sided exact p=0.0278), reviewer scrutiny raised two concrete concerns not covered by the original sensitivity_analyses_pre_specified list: (1) the BAT Factor1 score correlates with per-sample cell yield (r=0.88) and total UMI (r=0.83), both near-perfectly collinear with treatment group at n=8; (2) Factor2, Factor3, and Factor5 projected with the identical frozen formula also reach ceiling two-sided significance (p=0.0556, ties the exact-test minimum for 36 arrangements) in BAT, raising a specificity question. The following checks were run and are recorded here for completeness, though none was in the original pre-registered list except Factor2-5 projection (already named in sensitivity_analyses_pre_specified item 8, only implemented later):",
+      "confirmatory_robustness_battery": {
+        "technical_covariate_adjustment": "Residualizing BAT's Factor1 score against n_cells_final (OLS) and retesting: one-sided p rises from 0.0278 to 0.389. Not treated as debunking -- n_cells_final and treatment have zero range overlap at n=8 (perfectly collinear), so this cannot distinguish 'cell yield is a technical confound' from 'cell yield is itself downstream of the true spaceflight effect on BAT cellularity' (a mediator, not a pure confound). File: bat_score_residualized_vs_cell_yield_retest.csv, technical_covariate_correlations_extended.csv.",
+        "equal_cell_downsampling": "300 seeds, every BAT sample subsampled (without replacement) to 1425 cells (the minimum available): median p=0.0278, 85.3% of seeds <=0.05, 100% preserve direction. File: downsampling_equal_cell_bat.csv. Rules out a pure statistical-depth/power artifact.",
+        "factor_specificity_controls_v1": "Factor2/3/5 projected with the same frozen formula also reach the ceiling two-sided p=0.0556 in BAT (only Factor4 does not) using a NAIVE fixed 'spaceflight>control' one-sided convention -- superseded by amendment 3's specificity_gate below, which established each factor's own OSD-457-native direction before re-testing. File: factor_specificity_controls.csv (superseded for direction/one-sided-p; two-sided p's and observed_stat still valid).",
+        "leave_one_pathway_out": "One-sided p=0.027778 unchanged when any single one of the 34 BAT programs is dropped (including REACTOME Apoptosis, the largest individual BH-surviving contributor). File: leave_one_pathway_out_bat.csv.",
+        "corrected_bh_pathway_count": "pathway_contribution_bat.csv and REPLICATION_REPORT.md originally (incorrectly) stated only REACTOME Apoptosis survives BH correction across the 34-program family; corrected -- 8 programs survive (q<0.05): Apoptosis (0.00088), DNA Repair (0.0147), Oxidative Phosphorylation/Mitochondrial FA Beta-Oxidation/Fatty Acid Metabolism (0.0222 each), ROS Pathway/Circadian Clock (0.0304 each), BMAL1:CLOCK circadian gene expression (0.0266)."
+      },
+      "specificity_gate": {
+        "trigger": "Requested after the confirmatory robustness battery above, specifically to resolve the Factor2/3/5 ceiling-significance concern with a tighter, more targeted set of checks before proceeding to any expanded-tissue analysis.",
+        "item1_score_matrix": "The actual 8x5 BAT projected-score matrix (not loading correlations, which understate collinearity here) -- Factor1-Factor2 scores correlate at r=0.874 despite their loading vectors only correlating at 0.384. Files: bat_5factor_score_matrix.csv, bat_5factor_score_correlations.csv.",
+        "item2_discovery_aligned_directions": "Each factor's OSD-457-native direction (from a BAT-tissue-restricted re-projection of OSD-457's own data, computed before consulting GSE295428) plus the organism-level (all 6 discovery tissues, all animals) flight-association permutation p from the ORIGINAL main-manuscript analysis (experiment9_factor_flight_tests.csv): Factor1 p=0.0065, Factor2 p=0.0085 (both flight-associated in discovery), Factor3 p=0.0655, Factor4 p=0.769, Factor5 p=0.629 (NOT flight-associated in discovery). Result: Factor1 and Factor2 concordant with a pre-existing discovery flight effect (one-sided discovery-aligned p=0.0278 each in BAT); Factor5 concordant in direction (p=0.0278) but since it had no discovery-level flight effect to begin with, this is directional concordance of a narrow BAT-only re-projection, NOT replication of anything the discovery manuscript established; Factor3 genuinely discordant (p=1.0 in its own discovery-predicted direction); Factor4 weak/non-significant (p=0.25). File: factor_specificity_discovery_aligned.csv.",
+        "item3_pathway_weight_permutation_null": "100,000 random reassignments of Factor1's 34 BAT weights to the 34 pathway labels (weight multiset/norm preserved), true labels held fixed; Monte Carlo estimator (b+1)/(n_perm+1) since 34! is not exhaustively enumerable (unlike the primary 36-arrangement exact test) -- empirical p=0.00168, observed statistic at the 99.83rd percentile of the null. Factor1's specific pathway<->weight correspondence clearly outperforms an arbitrary same-weight composite. File: pathway_weight_permutation_null_summary.csv.",
+        "item4_label_blind_pc1": "Unsupervised PC1 of the 34 BAT pathway z-scores (no labels, no discovery loadings) explains 46.3% of variance, separates flight/control at two-sided p=0.0556, and correlates with Factor1's score at |r|=0.965 (PC1's SVD sign is arbitrary; oriented here via an explicit, label-free rule -- sign(PC1) flipped so corr(PC1,Factor1)>=0, chosen before consulting treatment labels -- documented in gse295428_specificity_gate.py's label_blind_pc1_analysis(); the resulting one-sided p=0.0278 is descriptive only, not a pre-registered test). Interpreted as evidence Factor1 captures the dominant BAT flight-associated axis (consistent with cross-mission concordance), not as evidence Factor1 is uniquely separable from every other composite of these 34 programs. File: bat_pc1_analysis.csv.",
+        "item5_equal_cell_and_umi_rarefaction": "300 seeds, every BAT sample downsampled to 1425 cells then rarefied via true without-replacement multivariate-hypergeometric sampling (an earlier draft incorrectly used with-replacement multinomial sampling, corrected) to a common 2,500,000-UMI target: median p=0.0278, 83.0% of 300 seeds <=0.05, 100% preserve spaceflight>control direction (downsampling_equal_cell_and_umi_bat.csv). Directly tests the residual total_umi_final r=0.83 correlation not addressed by cell-count-only downsampling; result is robust to both depth confounds jointly.",
+        "conclusion": "PROVISIONALLY PASSED, WITH LIMITS, per explicit user sign-off (2026-07-22): supports a dominant BAT flight-associated pathway state that aligns strongly with the independently frozen OSD-457 Factor1 (survives both depth confounds; Factor1's real weights beat randomized reassignment decisively), but does NOT establish that Factor1 is uniquely distinguishable from every other projected factor (Factor2's concordance is expected given its own discovery-level flight association; Factor5's concordance is a narrower directional-concordance claim, not replication, since Factor5 was not flight-associated in discovery; PC1 shows Factor1 tracks the dataset's own dominant unsupervised axis). Manuscript wording must reflect this: 'independent cross-mission concordance of the BAT component of Factor 1' remains accurate; claims of Factor1-specific uniqueness relative to other latent programs are NOT supported and must not be added."
+      }
+    },
+    {
+      "date": "2026-07-22",
+      "amendment_number": 4,
+      "type": "PROSPECTIVE -- locked before downloading or examining any expanded-tissue expression data",
+      "reason": "Executes sensitivity_analyses_pre_specified item 4 ('expanded 6-tissue projection using metadata-only tissue mapping (cerebrum, white adipose depots, temporal bone analogues) -- exploratory, not primary, given less direct tissue correspondence'), which was named in the original frozen spec but never implemented. This amendment locks the tissue mapping, exclusions, statistic, and multiplicity family BEFORE any of these additional tissues' expression data is downloaded or examined, per explicit user instruction, to prevent post-hoc analogue selection.",
+      "tissue_mapping": {
+        "Cerebrum": {
+          "complete_analogues_8_of_8": ["Myeloid_Forebrain", "Myeloid_Hippocampus", "Non-myeloid_Forebrain", "Non-myeloid_Hippocampus", "Non-myeloid_Cerebellum"],
+          "incomplete_analogue_7_of_8": ["Myeloid_Cerebellum"],
+          "note": "Five myeloid/non-myeloid forebrain, hippocampus, and cerebellum fractions are reported as five SEPARATE analogues (not averaged into one 'Cerebrum' score) -- they are anatomically and functionally distinct compartments, and averaging them would itself be an undisclosed combining choice."
+        },
+        "white_adipose_tissue": {
+          "complete_analogues_8_of_8": ["GAT", "MAT", "SCAT"],
+          "note": "Gonadal, mesenteric, and subcutaneous adipose depots reported as three separate analogues, not averaged -- these are known to differ substantially in adipocyte biology and are not interchangeable."
+        },
+        "Temporal_Bone": {
+          "complete_analogues_8_of_8": ["Bone", "Skeletal_Stem_Cells"],
+          "note": "'Bone' is the more literal anatomical analogue; 'Skeletal_Stem_Cells' is a narrower, distinct progenitor-population analogue -- both complete (8/8), both reported, not combined."
+        }
+      },
+      "exclusion_rule": "Same unknown-label exclusion as the primary design. Myeloid_Cerebellum (7/8) is retained as a SECONDARY/incomplete analogue -- same treatment as Liver in amendment 2 -- rather than dropped; its 7-animal design gives 18 exact arrangements (smallest one-sided p=0.0556, cannot reach the 0.05 threshold by construction) and is reported descriptively, excluded from the BH multiplicity family below.",
+      "combined_statistic": "No forced composite across anatomically distinct analogues within an OSD-457-tissue category (e.g., GAT+MAT+SCAT are never averaged into one 'WAT' score, and the five cerebrum fractions are never averaged into one 'Cerebrum' score) -- each of the 10 complete analogues is tested independently with the identical frozen Factor1 projection formula and exact age-stratified permutation design used for BAT (one-sided hypothesis, spaceflight>control, matching Factor1's own discovery-established direction; 36 exact arrangements per complete 8-animal analogue).",
+      "multiplicity_family": "The 10 complete-analogue tests (5 Cerebrum + 3 white_adipose_tissue + 2 Temporal_Bone) are BH-corrected together as ONE family, decided before any of their expression data is examined. Myeloid_Cerebellum (incomplete) is reported alongside but excluded from this family, consistent with Liver's treatment in amendment 2.",
+      "interpretation_rule": "This entire expanded analysis remains EXPLORATORY per the original spec (less direct tissue correspondence than BAT/Liver) -- no single analogue result (significant or not) changes the primary BAT confirmatory conclusion (amendment 2) or the specificity-gate conclusion (amendment 3). Results must be reported for all 10 complete analogues plus the 1 incomplete one, not selectively for only the significant ones. Given the specificity-gate finding that Factor1, Factor2, and Factor5 all show discovery-aligned concordance in BAT, this expanded pass should also report, for at least Factor1 (primary) and descriptively for Factor2 (as the next-most-concordant), to keep the specificity question open rather than re-closing it prematurely by only ever looking at Factor1 going forward.",
+      "download_scope": "11 additional tissues x 8 samples x 3 files (barcodes/features/matrix) = 264 files: Myeloid_Forebrain, Myeloid_Hippocampus, Non-myeloid_Forebrain, Non-myeloid_Hippocampus, Non-myeloid_Cerebellum, Myeloid_Cerebellum, GAT, MAT, SCAT, Bone, Skeletal_Stem_Cells."
+    },
+    {
+      "date": "2026-07-22",
+      "amendment_number": 5,
+      "type": "RETROSPECTIVE -- post-freeze data-quality correction, discovered while building pseudobulk under amendment 4's already-locked design, before any Factor1/2 score or test was computed for this tissue",
+      "reason": "Building pseudobulk for the amendment-4 expanded tissue set (primary QC variant: 200-2500 genes, <=50% mitochondrial, >=50 final cells) found Skeletal_Stem_Cells / spaceflight_mouse3 has only 21 QC-passing cells (71 raw) -- below the 50-cell minimum. tissue_completeness.csv's '8/8 complete' status for this tissue, like all tissue_completeness_reference entries, reflects only METADATA completeness (non-'unknown' tissue/age/treatment labels), not actual per-cell expression QC -- exactly the same category of problem as GSM8947856 (Liver, amendment 2): metadata-complete but functionally failing QC.",
+      "resolution": "Applies the IDENTICAL precedent already established for GSM8947856/Liver (amendment 2) and Myeloid_Cerebellum (amendment 4) -- demote Skeletal_Stem_Cells from 'complete' to 'secondary/incomplete' (7/8 animals, 18 exact arrangements, smallest one-sided p=0.0556), excluded from the primary BH multiplicity family, reported descriptively alongside it. This is a QC-driven exclusion applied before any Factor1/2 score was computed for this tissue, not a result-driven choice -- the excluded animal's own Skeletal_Stem_Cells score was never computed at all (no valid pseudobulk column exists for it), so no result influenced this decision.",
+      "corrected_multiplicity_family": "The amendment-4 Factor1 BH family shrinks from the originally-anticipated 10 complete analogues to 9: Myeloid_Forebrain, Myeloid_Hippocampus, Non-myeloid_Forebrain, Non-myeloid_Hippocampus, Non-myeloid_Cerebellum (5, Cerebrum), GAT, MAT, SCAT (3, white_adipose_tissue), Bone (1, Temporal_Bone). Both incomplete tissues -- Myeloid_Cerebellum (Cerebrum, 7/8) and Skeletal_Stem_Cells (Temporal_Bone, 7/8) -- are fully reported (direction, effect size, exact p) but excluded from BH correction, consistent with Liver's treatment throughout this replication.",
+      "factor2_family": "A SEPARATE, equally-sized 9-complete-analogue BH family is also computed for Factor2 (descriptive/exploratory throughout, per the main OSD-457 manuscript's treatment of Factor2) -- never combined with Factor1's family, and no new post-hoc combined-brain test is constructed after observing that 5 of 5 Cerebrum analogues trend spaceflight-higher for Factor2, per explicit user instruction to avoid exactly this kind of garden-of-forking-paths correction.",
+      "files": "expanded_tissue_pseudobulk_qc.csv (shows the 21-cell exclusion directly), expanded_tissue_projection_results.csv (factor_role x tissue_analysis_role columns, plus Hedges' g effect-size columns), expanded_tissue_per_animal_scores.csv. (Note: an earlier draft of this entry referenced a separate expanded_tissue_projection_effect_sizes.csv that was never created -- the effect-size columns were added directly into expanded_tissue_projection_results.csv instead; corrected here.)"
+    }
+  ],
+
+  "qc_protocol": {
+    "conflict": "GEO's own !Sample_data_processing metadata field and the published paper's Methods (PMC12876965) specify different mitochondrial-RNA cutoffs for the same dataset: GEO says cells with >50% mitochondrial RNA were removed; the paper says cells with >5% mitochondrial RNA content were removed. Both agree on 200-2500 detected features, >=50 usable cells per sample, SoupX ambient-RNA correction (>10% contamination samples excluded), and DoubletFinder for doublet removal.",
+    "resolution_2026-07-22_empirically_forced": "Both variants were actually run against the downloaded BAT+Liver matrices before this resolution was written (not decided a priori). Applying the published paper's literal <=5% mitochondrial threshold to these raw, SoupX-uncorrected matrices is not usable as the primary path: only 11 of 16 samples retain >=50 cells, and it breaks the frozen BAT-only primary battery itself, down to 5 of 8 animals (control_mouse3, control_mouse4, spaceflight_mouse4 all fail). GEO's own stated <50% threshold, applied to the same matrices, retains all 8 BAT animals (only GSM8947856, already independently confirmed dead, is excluded), preserving the frozen 34-feature/8-animal/36-exact-arrangement BAT design. Working explanation, not yet independently confirmed: the published pipeline computes %mitochondrial AFTER SoupX ambient-RNA correction, which disproportionately removes mitochondrial-transcript-enriched ambient contamination; this pipeline has no SoupX step (see soupx_caveat below), so its %mitochondrial values on raw counts are likely systematically inflated relative to the published pipeline's, especially for BAT, a biologically mitochondria-dense thermogenic tissue. Verified this is not a gene-detection bug: all 13 canonical mouse mtDNA genes (mt-Nd1 through mt-Cytb) are correctly identified.",
+    "resolution": "GEO's own <50% mitochondrial threshold is PRIMARY for this pipeline (200-2500 features, <=50% mitochondrial fraction, >=50 cells after QC, no doublet removal -- see doublet_method_caveat) because it is the only variant compatible with the frozen 8-animal BAT-only primary confirmatory design; the published paper's stricter <=5% threshold is a named SENSITIVITY variant, run and reported, never silently discarded, with the SoupX-absence caveat above stated wherever it is reported.",
+    "doublet_method_caveat": "DoubletFinder is an R/Seurat package with no direct Python equivalent available in this pipeline's environment. scanpy's scrublet is NOT treated as equivalent and is NOT used in the primary QC path -- the primary path applies only the feature-count, mitochondrial-fraction, and minimum-cell-count filters above, with no doublet-removal step, and this limitation is stated explicitly wherever primary results are reported. A scrublet-based doublet-removed variant is run and reported ONLY as a labeled sensitivity analysis, never merged into the primary pipeline silently.",
+    "soupx_caveat": "SoupX-style ambient-RNA correction (and its 10% sample-level contamination exclusion) is not reproduced in this pipeline (no equivalent readily available); this is a known limitation of the primary path relative to the published protocol, stated explicitly rather than silently omitted, and is the leading explanation for why the published <=5% mitochondrial threshold is unusable here (see resolution_2026-07-22_empirically_forced above).",
+    "gsm8947856_verification": {
+      "redownload_confirmed": true,
+      "redownload_sha256": "51be04a3a9e7b200498042278fd313f24652f42764cb92c2a2da67a15db8cc6a",
+      "matrix_market_header_confirmed": "32285 34050 37623 (32285 genes x 34050 barcodes, 37623 nonzero entries total)",
+      "alternate_source_checked": "SRA SRX28491967 / BioSample SAMN48093148 exist as raw FASTQ only; re-alignment via cellranger judged out of scope for this replication; noted as a future option, not attempted",
+      "conclusion": "Genuine failed/malformed source file, not a download error or a QC-threshold artifact. Sample excluded; see amendment 2 above."
+    }
+  },
+
+  "primary_projection": {
+    "_status": "Updated by amendment 2 (2026-07-22): primary is now BAT-only, not BAT+Liver. See 'amendments' above for why.",
+    "frozen_loadings_source": "results/state_matrix/experiment8_mofa_loadings.csv, column 'Factor1', rows where tissue == 'brown_adipose_tissue'",
+    "frozen_loadings_snapshot_file": "results/gse295428_replication/frozen_bat_only_loadings.csv",
+    "n_features": 34,
+    "feature_naming": "'{Tissue}::SEC::{SOURCE}::{Program name}' matching the 34-program secondary atlas already used throughout this project (config/secondary_atlas.json)",
+    "orientation": "S_i = -Factor1_loading-weighted sum, i.e. sign-flipped so higher S_i = more flight-like (matches this project's existing 'Adaptation State Score' convention for Factor 1)",
+    "formula": "S_i = - sum_j( w_j * z_ij ) / sqrt( sum_j( w_j^2 ) ), j indexing the 34 frozen BAT features, w_j the frozen Factor1 loading, z_ij the label-blind within-tissue-standardized pathway score for mouse i in GSE295428",
+    "no_refitting": "MOFA+ is NOT refit on GSE295428 at any point. w_j is taken as-is from the OSD-457 discovery fit.",
+    "liver_secondary_projection": {
+      "frozen_loadings_source": "results/state_matrix/experiment8_mofa_loadings.csv, column 'Factor1', rows where tissue == 'Liver'",
+      "n_features": 34,
+      "n_animals": 7,
+      "status": "SECONDARY, incomplete -- see liver_becomes_secondary_incomplete in amendments"
+    }
+  },
+
+  "gene_set_and_scoring_versions": {
+    "frozen_gene_module_file": "config/factor_gene_modules_frozen.json",
+    "frozen_gene_module_sha256": "962874f0eef27cd9ed35bed861598929c626284a4f01070ab7a8c48b6ebc58f5",
+    "role_in_this_replication": "SECONDARY/descriptive only -- the 426-gene Factor1_module (scored via scanpy.tl.score_genes, as in mouse_scrna_factor_modules.py's score_modules_on_cells()) loses the signed, tissue-specific loading structure that the primary projection above depends on, and is not a substitute for it. Used only as a secondary, unweighted cross-check.",
+    "pathway_scoring_method": "reuse discovery pipeline exactly: median-of-ratios normalization, log2(x+1), existing ssGSEA/rank-scoring method (gseapy.ssgsea, sample_norm_method='rank'), frozen pathway definitions (config/secondary_atlas.json), label-blind within-tissue standardization (z-score computed without reference to the flight/control label)",
+    "qc_residualization_note": "OSD-457's own QC-PC residualization model is NOT forced onto GSE295428. Technical balance (batch/pool composition vs. arm/age) is reported descriptively; a QC-adjusted score is computed only as a sensitivity analysis, never as the primary score."
+  },
+
+  "tissue_completeness_reference": {
+    "source_file": "results/gse295428_replication/tissue_completeness.csv",
+    "fully_unusable_tissues_0_of_8": ["Aorta", "Kidney", "Mammary", "Skin", "Thymus", "Spleen"],
+    "partial_tissues_7_of_8": ["Marrow", "Lung", "Myeloid_Cerebellum"],
+    "complete_tissues_8_of_8_includes_primary": ["BAT", "Liver", "Blood", "Bone", "Diaphragm", "Eye", "GAT", "MAT", "Large_Intestine", "Limb_Muscle", "Heart_Atria", "Heart_Ventricles", "Pancreas", "Myeloid_Forebrain", "Myeloid_Hippocampus", "Non-myeloid_Cerebellum", "Non-myeloid_Forebrain", "Non-myeloid_Hippocampus", "SCAT", "Skeletal_Stem_Cells"]
+  },
+
+  "primary_statistical_test": {
+    "contrast": "spaceflight (LAR-titled, treatment=spaceflight) vs. control (HC-titled, treatment=control)",
+    "design": "age-stratified exact permutation, 2 age strata (3mo, 8mo) x 4 animals each (2 spaceflight + 2 control)",
+    "n_exact_arrangements": 36,
+    "n_exact_arrangements_derivation": "C(4,2)^2 = 6 x 6 = 36 (choose which 2 of 4 animals are labeled 'spaceflight' within each age stratum independently, preserving the 2-vs-2 split)",
+    "estimator": "full enumeration, NOT the Monte Carlo (b+1)/(n_perm+1) corrected estimator used elsewhere in this project for large permutation spaces -- with only 36 total arrangements the entire reference set is enumerated exactly, so p = (count of arrangements at least as extreme as observed) / 36, no +1 correction (that correction is specifically for approximating an intractably large permutation space by Monte Carlo sampling, which does not apply here)",
+    "hypothesis": "one-sided, directional, pre-declared: spaceflight S_i > control S_i (matching the sign orientation above, consistent with OSD-457's own flight-associated Factor 1 direction)",
+    "smallest_achievable_one_sided_p": "1/36 = 0.0278",
+    "two_sided_reporting": "reported as a sensitivity analysis, not the primary result; smallest achievable two-sided p = 2/36 = 0.0556 (a two-sided p<0.05 criterion is mathematically unreachable at this sample size, which is why the one-sided test is primary and must be justified by the fact that direction and score were frozen in advance of seeing GSE295428 expression data, not chosen post hoc)",
+    "reported_alongside": ["mean difference (spaceflight - control)", "Hedges' g", "individual per-mouse scores", "bootstrap or exact-enumeration uncertainty interval"]
+  },
+
+  "sensitivity_analyses_pre_specified": [
+    "rank-based pathway scoring (singscore-style) in place of ssGSEA, same 68 frozen features",
+    "leave-one-tissue-out projection (BAT-only, Liver-only)",
+    "leave-one-mouse-out effect-size re-estimation",
+    "expanded 6-tissue projection using metadata-only tissue mapping (cerebrum, white adipose depots, temporal bone analogues) -- exploratory, not primary, given less direct tissue correspondence",
+    "separate young (3mo) vs. old (8mo) effect estimates, reported descriptively -- NOT presented as a powered age x flight interaction test",
+    "technical-QC-adjusted score (batch/pool covariate) as a robustness check on the unadjusted primary score",
+    "per-tissue (BAT vs Liver) contribution scores, BH-corrected as one two-test family",
+    "Factors 2-5 projected the same way as specificity controls -- Factor 2 remains exploratory throughout, consistent with its conditional status in the main OSD-457 manuscript"
+  ],
+
+  "output_files_required": [
+    "sample_manifest.csv", "metadata_audit.csv", "tissue_completeness.csv",
+    "pseudobulk_qc.csv", "pathway_gene_coverage.csv", "factor1_mouse_scores.csv",
+    "primary_exact_test.csv", "sensitivity_tests.csv", "input_hash_manifest.json",
+    "a per-mouse Factor 1 figure (group, age, tissue contribution)",
+    "a short machine-generated replication report applying the interpretation rules below"
+  ],
+
+  "interpretation_rules": {
+    "replicated": "higher primary Factor1 score in spaceflight, one-sided exact p<=0.05, same direction under rank-based scoring, not dependent on removing either single mouse or either single tissue",
+    "directionally_supportive": "expected direction and stable across sensitivity analyses, but p>0.05 -- call this 'directional concordance', explicitly not 'validated' or 'replicated'",
+    "unstable": "effect disappears after removing one mouse or one tissue -- report as exploratory only",
+    "discordant": "null or opposite-direction result -- do not promote as replication; revisit and soften Factor 1 generalizability claims in the manuscript"
+  },
+
+  "frozen_input_hashes_sha256": {
+    "results/state_matrix/experiment8_mofa_loadings.csv": "f15741318ea2aac9022588499a803ff00928d882b456ef71defe6bebc8b3eeeb",
+    "config/factor_gene_modules_frozen.json": "962874f0eef27cd9ed35bed861598929c626284a4f01070ab7a8c48b6ebc58f5",
+    "config/secondary_atlas.json": "6431d7b371f17d8ff2eb6ea5aaf3e0a215c501801d7b05bd596c48d95d2c4ecf",
+    "src/phase2_pathway_scores.py": "54d4767bde4a73f65e0661a57293c8ab233a937832bcb4388d44950f6be1af7d",
+    "results/gse295428_replication/frozen_bat_only_loadings.csv": "f4eb50c27809ab863f9347756ec18a7c64abc1da94593e8f45aaec22fb1e42ad",
+    "results/gse295428_replication/frozen_liver_only_loadings.csv": "7ea3dd5f9915a4d48a2b813ef4972036d232adbc6e6c001e392ae19a0aeb74b9",
+    "results/gse295428_replication/sample_manifest.csv": "ddb7efa9125113f39bb8ff1ffb809cc45ee0d100e812b7fabfb365afe93f2251",
+    "data/raw/GSE295428/GSE295428_family.soft": "3b46554f7017b1e7ea95d3a528fcfb8f8eaca7e6431edfc593d638aa4c17400c",
+    "_note": "frozen_bat_liver_loadings.csv (amendment 1's 68-feature combined snapshot) is superseded and moved to results/gse295428_replication/superseded/ -- not re-hashed here since it is no longer a live input to any stage."
+  }
+}

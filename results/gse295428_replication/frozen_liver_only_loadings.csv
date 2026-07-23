@@ -1,0 +1,35 @@
+,Factor1_loading,tissue
+Liver::SEC::GO::Microglial Cell Activation (GO:0001774),0.4234007090616473,Liver
+Liver::SEC::GO::Regulation Of Neuroinflammatory Response (GO:0150077),-0.0965678333194001,Liver
+Liver::SEC::HALLMARK::Apoptosis,-0.137945869151033,Liver
+Liver::SEC::HALLMARK::Cholesterol Homeostasis,0.5698694926617704,Liver
+Liver::SEC::HALLMARK::Coagulation,-0.1192190634314756,Liver
+Liver::SEC::HALLMARK::DNA Repair,-0.2365840632609118,Liver
+Liver::SEC::HALLMARK::Fatty Acid Metabolism,-0.519895952576506,Liver
+Liver::SEC::HALLMARK::Glycolysis,-0.1683411209976543,Liver
+Liver::SEC::HALLMARK::Inflammatory Response,0.0624134528879955,Liver
+Liver::SEC::HALLMARK::Interferon Alpha Response,0.6538108406216825,Liver
+Liver::SEC::HALLMARK::Interferon Gamma Response,0.3007653212038326,Liver
+Liver::SEC::HALLMARK::Oxidative Phosphorylation,-0.4805658112026375,Liver
+Liver::SEC::HALLMARK::PI3K/AKT/mTOR  Signaling,0.0424090631399918,Liver
+Liver::SEC::HALLMARK::Reactive Oxygen Species Pathway,0.1259137576214019,Liver
+Liver::SEC::HALLMARK::TNF-alpha Signaling via NF-kB,-0.2602474149080087,Liver
+Liver::SEC::HALLMARK::p53 Pathway,-0.4403124303894377,Liver
+Liver::SEC::REACTOME::Apoptosis R-HSA-109581,0.2037807158690711,Liver
+"Liver::SEC::REACTOME::BMAL1:CLOCK,NPAS2 Activates Circadian Gene Expression R-HSA-1368108",0.0807222392422772,Liver
+Liver::SEC::REACTOME::Cholesterol Biosynthesis R-HSA-191273,0.5118198982253258,Liver
+Liver::SEC::REACTOME::Circadian Clock R-HSA-400253,0.0723657241491108,Liver
+Liver::SEC::REACTOME::Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517,-0.4258001746935275,Liver
+Liver::SEC::REACTOME::Collagen Formation R-HSA-1474290,0.0253758340468482,Liver
+Liver::SEC::REACTOME::Detoxification Of Reactive Oxygen Species R-HSA-3299685,0.0697234732076567,Liver
+Liver::SEC::REACTOME::Extracellular Matrix Organization R-HSA-1474244,0.0310927430893678,Liver
+Liver::SEC::REACTOME::Glycolysis R-HSA-70171,0.095670771781761,Liver
+Liver::SEC::REACTOME::Mitochondrial Fatty Acid Beta-Oxidation R-HSA-77289,-0.1878796729830892,Liver
+Liver::SEC::REACTOME::Neuronal System R-HSA-112316,-0.0480181737582134,Liver
+"Liver::SEC::REACTOME::Platelet Activation, Signaling And Aggregation R-HSA-76002",0.0024627194355259,Liver
+Liver::SEC::REACTOME::RUNX2 Regulates Bone Development R-HSA-8941326,-0.3049798111651107,Liver
+Liver::SEC::REACTOME::RUNX2 Regulates Osteoblast Differentiation R-HSA-8940973,-0.2640735402069111,Liver
+Liver::SEC::REACTOME::Signaling By Insulin Receptor R-HSA-74752,-0.0343709915818201,Liver
+Liver::SEC::REACTOME::Signaling By TGF-beta Receptor Complex R-HSA-170834,0.0902726550455735,Liver
+Liver::SEC::REACTOME::TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789,-0.2231171317553769,Liver
+Liver::SEC::REACTOME::Vitamin D (Calciferol) Metabolism R-HSA-196791,-0.168491714044337,Liver
