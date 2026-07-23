@@ -37,6 +37,7 @@ import pandas as pd
 from scipy import stats
 
 FIG_DIR = Path("figures")
+PAPER_FIG_DIR = Path("paper/figures")
 
 OSD570_DIR = Path("data/raw/OSD-570")
 OSD571_DIR = Path("data/raw/OSD-571")
@@ -139,6 +140,7 @@ def alamar_interferon_vegf_longitudinal() -> pd.DataFrame:
 
     analytes = {**INTERFERON_COLUMNS, **VEGF_COLUMNS}
     rows = []
+    per_subject_rows = []
     for label, col in analytes.items():
         if col not in df.columns:
             print(f"  (column not found for {label}: {col})")
@@ -162,18 +164,28 @@ def alamar_interferon_vegf_longitudinal() -> pd.DataFrame:
             "per_subject_log2FC": "; ".join(f"{s}={v:.2f}" for s, v in log2fc_per_subject.items()),
             "wilcoxon_p_Nis4_exploratory": wp,
         })
+        for subject in common:
+            per_subject_rows.append({
+                "analyte": label, "subject": subject,
+                "pre": pre_c.loc[subject], "post": post_c.loc[subject],
+                "log2FC_postvpre": log2fc_per_subject.loc[subject],
+            })
     report = pd.DataFrame(rows)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     report.to_csv(OUT_DIR / "human3_alamar_interferon_vegf_longitudinal.csv", index=False)
 
+    per_subject_report = pd.DataFrame(per_subject_rows)
+    per_subject_report.to_csv(OUT_DIR / "human3_alamar_per_subject.csv", index=False)
+
     print("\nAlamar panel: interferon family + VEGF, postflight vs preflight (N=4 astronauts, exploratory):")
     print(report.to_string(index=False))
-    return report
+    return report, per_subject_report
 
 
 def plot_human_validation_summary(stat_report: pd.DataFrame, prot_report: pd.DataFrame,
-                                   metab_report: pd.DataFrame, alamar_report: pd.DataFrame) -> None:
-    fig, axes = plt.subplots(1, 3, figsize=(19, 6))
+                                   metab_report: pd.DataFrame, alamar_report: pd.DataFrame,
+                                   alamar_per_subject: pd.DataFrame) -> None:
+    fig, axes = plt.subplots(1, 3, figsize=(19, 6.5))
 
     ax = axes[0]
     fp1 = stat_report[(stat_report["comparison"] == "I4-FP1") & (stat_report["gene"] == "STAT1")].sort_values("avg_log2FC")
@@ -191,13 +203,15 @@ def plot_human_validation_summary(stat_report: pd.DataFrame, prot_report: pd.Dat
         bar.set_hatch("///")
         bar.set_edgecolor("white")
         bar.set_linewidth(0.5)
+    xabsmax0 = fp1["avg_log2FC"].abs().max()
     for bar, p in zip(bars, fp1["p_val_adj"]):
         x = bar.get_width()
-        label_x = x + (0.01 if x >= 0 else -0.01)
+        label_x = x + (xabsmax0 * 0.04 if x >= 0 else -xabsmax0 * 0.04)
         ha = "left" if x >= 0 else "right"
         ax.text(label_x, bar.get_y() + bar.get_height() / 2, f"source adj.p={p:.1e}",
                  va="center", ha=ha, fontsize=8, color="#444444")
     ax.axvline(0, color="black", linewidth=0.8)
+    ax.set_xlim(-xabsmax0 * 0.3, xabsmax0 * 1.7)
     ax.set_xlabel("STAT1 avg_log2FC (R+1 vs preflight)")
     ax.set_title("Factor 2 (interferon component): STAT1 by PBMC cell type\n(only cell types passing Seurat's |log2FC|>=0.25 cutoff appear)\n"
                  "no bar is color-coded by significance: the source table's adjusted p-values are\n"
@@ -213,26 +227,53 @@ def plot_human_validation_summary(stat_report: pd.DataFrame, prot_report: pd.Dat
         metab.rename(columns={"metabolite": "marker"})[["marker", "logFC", "adj.P.Val"]],
     ])
     colors2 = ["#166534" if p < 0.05 else "#9ca3af" for p in combined["adj.P.Val"]]
-    ax.barh(combined["marker"], combined["logFC"], color=colors2)
+    # p-value goes in the y-tick label itself (its own auto-sized margin), not as
+    # in-axes text: this panel's narrow width (3-across) plus a long category name
+    # ("Cholesterol [M-H2O+H]+") left no room for in-plot annotations on negative
+    # bars without them bleeding into the tick-label margin.
+    tick_labels = [f"{m}  (adj.p={p:.3f})" for m, p in zip(combined["marker"], combined["adj.P.Val"])]
+    bars2 = ax.barh(tick_labels, combined["logFC"], color=colors2)
+    xabsmax = combined["logFC"].abs().max()
     ax.axvline(0, color="black", linewidth=0.8)
+    ax.set_xlim(-xabsmax * 1.3, xabsmax * 1.3)
     ax.set_xlabel("logFC (all postflight vs preflight, I4-FP2)")
-    ax.set_title("Factor1/HIF1A proxies: glycolysis protein +\nmetabolite markers (HIF1A/VEGFA/EPO not\ndetected in this plasma proteomics panel)")
+    ax.set_title("Factor1/HIF1A proxies: glycolysis protein +\nmetabolite markers (HIF1A/VEGFA/EPO not\ndetected in this plasma proteomics panel; n=4\nastronauts, source DE-table adjusted P shown)")
 
     ax = axes[2]
     order = alamar_report.sort_values("mean_log2FC_postvpre")
-    colors3 = ["#b45309" if a == "VEGFD" else "#1d4ed8" for a in order["analyte"]]
-    ax.barh(order["analyte"], order["mean_log2FC_postvpre"], color=colors3)
+    analyte_order = list(order["analyte"])
+    y_positions = {a: y for y, a in enumerate(analyte_order)}
+    rng = np.random.default_rng(0)
+    for analyte in analyte_order:
+        y0 = y_positions[analyte]
+        vals = alamar_per_subject.loc[alamar_per_subject["analyte"] == analyte, "log2FC_postvpre"]
+        color = "#b45309" if analyte == "VEGFD" else "#1d4ed8"
+        jitter = rng.uniform(-0.12, 0.12, size=len(vals))
+        ax.scatter(vals, np.full(len(vals), y0) + jitter, s=32, color=color, edgecolor="black",
+                   linewidth=0.4, alpha=0.85, zorder=3)
+        ax.plot([vals.mean(), vals.mean()], [y0 - 0.22, y0 + 0.22], color=color, linewidth=2.2, zorder=4)
+    ax.set_yticks(range(len(analyte_order)), analyte_order)
     ax.axvline(0, color="black", linewidth=0.8)
-    ax.set_xlabel("mean log2FC (postflight vs preflight, N=4 astronauts)")
-    ax.set_title("Serum interferon family + VEGF (Alamar NULISA)\nVEGFD (orange): 4/4 subjects same direction,\nWilcoxon p=0.125 (min. possible at N=4)")
+    ax.set_xlabel("log2FC per astronaut (postflight vs preflight, points=individual\nastronauts n=4, bar=mean)")
+    xmax = alamar_per_subject["log2FC_postvpre"].abs().max()
+    for analyte in analyte_order:
+        p = order.loc[order["analyte"] == analyte, "wilcoxon_p_Nis4_exploratory"].iloc[0]
+        ax.text(xmax * 1.15, y_positions[analyte], f"Wilcoxon P={p:.3f}", va="center", fontsize=7)
+    ax.set_xlim(-xmax * 1.15, xmax * 1.85)
+    ax.set_title("Serum interferon family + VEGF (Alamar NULISA), n=4\nastronauts. VEGFD (orange): 4/4 subjects same direction,\nWilcoxon P=0.125 (minimum possible at N=4)")
 
     fig.suptitle("Exploratory human astronaut comparison (Inspiration4): Factor1/Factor2 mouse signatures tested in OSD-570/571/575", fontsize=13, fontweight="bold")
     fig.tight_layout(rect=[0, 0, 1, 0.94])
 
     FIG_DIR.mkdir(parents=True, exist_ok=True)
+    PAPER_FIG_DIR.mkdir(parents=True, exist_ok=True)
     out_path = FIG_DIR / "human_validation_inspiration4_summary.png"
     fig.savefig(out_path, dpi=150, bbox_inches="tight")
     print(f"\nWrote {out_path}")
+    for ext in ("pdf", "png"):
+        paper_path = PAPER_FIG_DIR / f"fig6_human_validation.{ext}"
+        fig.savefig(paper_path, dpi=300 if ext == "png" else None, bbox_inches="tight")
+        print(f"Wrote {paper_path}")
 
 
 def run_human_validation():
@@ -243,12 +284,12 @@ def run_human_validation():
     prot_report, metab_report = factor1_proteomics_metabolomics()
 
     print("\n=== Part 3: interferon family + VEGF, longitudinal (Alamar panel) ===")
-    alamar_report = alamar_interferon_vegf_longitudinal()
+    alamar_report, alamar_per_subject = alamar_interferon_vegf_longitudinal()
 
     print("\n=== Part 4: summary figure ===")
-    plot_human_validation_summary(stat_report, prot_report, metab_report, alamar_report)
+    plot_human_validation_summary(stat_report, prot_report, metab_report, alamar_report, alamar_per_subject)
 
-    return stat_report, prot_report, metab_report, alamar_report
+    return stat_report, prot_report, metab_report, alamar_report, alamar_per_subject
 
 
 if __name__ == "__main__":

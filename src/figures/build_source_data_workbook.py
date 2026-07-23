@@ -1,10 +1,11 @@
-"""Assembles paper/source_data.xlsx: one sheet per main-text figure with
-the plotted numerical values and statistical annotations underlying it
-(n, exact P/q, CI, effect size), per Nature Communications' source-data
-requirement. Figures 1 and 4 are schematics with no plotted data series
-(Fig. 4's numeric annotations are already exact values quoted in its own
-text elements, not summarized data -- see Methods/Results for their
-source computations) and are not given sheets here.
+"""Assembles paper/source_data.xlsx: one sheet per main-text and
+supplementary figure with the plotted numerical values and statistical
+annotations underlying it (n, exact P/q, CI, effect size), per Nature
+Communications' source-data requirement. Figures 1 and 4 are schematics
+with no plotted data series (Fig. 4's numeric annotations are already
+exact values quoted in its own text elements, not summarized data --
+see Methods/Results for their source computations) and are not given
+sheets here.
 
 Run directly:
     python src/figures/build_source_data_workbook.py
@@ -21,6 +22,7 @@ from figures.plot_fig3_corrected import main as build_fig3_data
 STATE_DIR = Path("results/state_matrix")
 GSE_DIR = Path("results/gse295428_replication")
 SCRNA_DIR = Path("results/mouse_scrna")
+HUMAN_DIR = Path("results/human_validation")
 OUT_PATH = Path("paper/source_data.xlsx")
 
 
@@ -51,6 +53,26 @@ def sheet_fig6expanded() -> pd.DataFrame:
     return pd.concat([primary, expanded], ignore_index=True)
 
 
+def sheet_supp_fig_s1() -> dict[str, pd.DataFrame]:
+    return {
+        "SuppS1_STAT1_by_celltype": pd.read_csv(HUMAN_DIR / "human1_stat_isgf3_by_celltype.csv"),
+        "SuppS1_Factor1_proteomics": pd.read_csv(HUMAN_DIR / "human2_factor1_proteomics.csv"),
+        "SuppS1_Factor1_metabolomics": pd.read_csv(HUMAN_DIR / "human2_factor1_metabolomics.csv"),
+        "SuppS1_Alamar_summary": pd.read_csv(HUMAN_DIR / "human3_alamar_interferon_vegf_longitudinal.csv"),
+        "SuppS1_Alamar_per_subject": pd.read_csv(HUMAN_DIR / "human3_alamar_per_subject.csv"),
+    }
+
+
+def sheet_supp_fig_s2() -> dict[str, pd.DataFrame]:
+    return {
+        "SuppS2_proteomics_GSEA": pd.read_csv(HUMAN_DIR / "human4_proteomics_gsea.csv"),
+        "SuppS2_snRNA_permutation": pd.read_csv(HUMAN_DIR / "human4_snrna_permutation_enrichment.csv"),
+        "SuppS2_Alamar_extended_summary": pd.read_csv(HUMAN_DIR / "human4_alamar_extended_factor1_markers.csv"),
+        "SuppS2_Alamar_extended_per_subj": pd.read_csv(HUMAN_DIR / "human4_alamar_extended_per_subject.csv"),
+        "SuppS2_metabolomics": pd.read_csv(HUMAN_DIR / "human4_metabolomics_glycolysis_cholesterol.csv"),
+    }
+
+
 def main():
     fig3_data = build_fig3_data()
 
@@ -72,6 +94,12 @@ def main():
             df.to_excel(writer, sheet_name=name, index=False)
 
         sheet_fig6expanded().to_excel(writer, sheet_name="Fig6_expanded_forest", index=False)
+
+        for name, df in sheet_supp_fig_s1().items():
+            df.to_excel(writer, sheet_name=name, index=False)
+
+        for name, df in sheet_supp_fig_s2().items():
+            df.to_excel(writer, sheet_name=name, index=False)
 
     print(f"Wrote {OUT_PATH}")
 

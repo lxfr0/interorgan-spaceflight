@@ -48,6 +48,7 @@ from single_cell.mouse_scrna_factor_modules import build_factor_gene_sets
 
 OUT_DIR = Path("results/human_validation")
 FIG_DIR = Path("figures")
+PAPER_FIG_DIR = Path("paper/figures")
 
 MYELOID_CELL_TYPES = ["CD14+ Monocyte", "CD16+ Monocyte", "Dendritic Cell"]
 TCELL_CELL_TYPES = ["CD4+ T Cell", "CD8+ T Cell", "Other T Cell"]
@@ -154,6 +155,7 @@ def alamar_extended_markers() -> pd.DataFrame:
     df["phase"] = df["timepoint"].map(lambda t: "preflight" if t in PREFLIGHT_TIMEPOINTS else ("postflight" if t in POSTFLIGHT_TIMEPOINTS else "other"))
 
     rows = []
+    per_subject_rows = []
     for label, col in EXTRA_ALAMAR_MARKERS.items():
         if col not in df.columns:
             print(f"  (column not found for {label}: {col})")
@@ -174,12 +176,22 @@ def alamar_extended_markers() -> pd.DataFrame:
             "per_subject_log2FC": "; ".join(f"{s}={v:.2f}" for s, v in log2fc_per_subject.items()),
             "wilcoxon_p_Nis4_exploratory": wp,
         })
+        for subject in common:
+            per_subject_rows.append({
+                "analyte": label, "subject": subject,
+                "pre": pre_c.loc[subject], "post": post_c.loc[subject],
+                "log2FC_postvpre": log2fc_per_subject.loc[subject],
+            })
     report = pd.DataFrame(rows)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     report.to_csv(OUT_DIR / "human4_alamar_extended_factor1_markers.csv", index=False)
+
+    per_subject_report = pd.DataFrame(per_subject_rows)
+    per_subject_report.to_csv(OUT_DIR / "human4_alamar_extended_per_subject.csv", index=False)
+
     print("\nExtended Alamar Factor1-relevant markers (EPO/GDF15/FGF21/FTH1), postflight vs preflight (N=4, exploratory):")
     print(report.to_string(index=False))
-    return report
+    return report, per_subject_report
 
 
 def metabolomics_factor1_markers() -> pd.DataFrame:
@@ -202,16 +214,19 @@ def metabolomics_factor1_markers() -> pd.DataFrame:
     return report
 
 
-def plot_summary(gsea_report: pd.DataFrame, snrna_report: pd.DataFrame, alamar_report: pd.DataFrame, metab_report: pd.DataFrame) -> None:
-    fig, axes = plt.subplots(2, 2, figsize=(16, 11))
+def plot_summary(gsea_report: pd.DataFrame, snrna_report: pd.DataFrame, alamar_report: pd.DataFrame,
+                  alamar_per_subject: pd.DataFrame, metab_report: pd.DataFrame) -> None:
+    fig, axes = plt.subplots(2, 2, figsize=(16, 12))
 
     ax = axes[0, 0]
     sub = gsea_report[gsea_report["comparison"] == "I4-FP2"].copy()
     sub["NES"] = pd.to_numeric(sub["NES"])
-    colors = ["#166534" if float(q) < 0.25 else "#9ca3af" for q in sub["FDR q-val"]]
-    ax.barh(sub["Term"], sub["NES"], color=colors)
+    sub["FDR q-val"] = pd.to_numeric(sub["FDR q-val"])
+    colors = ["#166534" if q < 0.25 else "#9ca3af" for q in sub["FDR q-val"]]
+    tick_labels0 = [f"{t}  (q={q:.3f})" for t, q in zip(sub["Term"], sub["FDR q-val"])]
+    ax.barh(tick_labels0, sub["NES"], color=colors)
     ax.axvline(0, color="black", linewidth=0.8)
-    ax.set_xlabel("NES (I4-FP2: all postflight vs preflight)")
+    ax.set_xlabel("NES (I4-FP2: all postflight vs preflight, n=4 astronauts)")
     ax.set_title("Plasma proteomics GSEA (full panel, 1765 proteins)\ngreen = FDR q<0.25")
 
     ax = axes[0, 1]
@@ -228,35 +243,57 @@ def plot_summary(gsea_report: pd.DataFrame, snrna_report: pd.DataFrame, alamar_r
     sub2["label"] = sub2["cell_group"] + " / " + sub2["module"].str.replace("_module", "")
     sub2 = sub2.sort_values("observed_mean_log2FC")
     colors2 = ["#166534" if q < 0.05 else "#9ca3af" for q in sub2["q_bh"]]
-    ax.barh(sub2["label"], sub2["observed_mean_log2FC"], color=colors2)
+    tick_labels2 = [f"{lbl}  (q={q:.3f})" for lbl, q in zip(sub2["label"], sub2["q_bh"])]
+    ax.barh(tick_labels2, sub2["observed_mean_log2FC"], color=colors2)
     ax.axvline(0, color="black", linewidth=0.8)
-    ax.set_xlabel("observed mean log2FC (I4-FP2)")
+    ax.set_xlabel("observed mean log2FC (I4-FP2, n=4 astronauts)")
     ax.set_title(f"PBMC snRNA: Factor1/2 module mean logFC by cell group\n"
                  f"green = BH q<0.05 within the full 12-test OSD-570 family (min q={full['q_bh'].min():.3f})\n"
                  f"-- none survive; raw nominal p<0.05 is not shown as significant here")
 
     ax = axes[1, 0]
     order = alamar_report.sort_values("mean_log2FC_postvpre")
-    ax.barh(order["analyte"], order["mean_log2FC_postvpre"], color="#b45309")
+    analyte_order = list(order["analyte"])
+    y_positions = {a: y for y, a in enumerate(analyte_order)}
+    rng = np.random.default_rng(0)
+    for analyte in analyte_order:
+        y0 = y_positions[analyte]
+        vals = alamar_per_subject.loc[alamar_per_subject["analyte"] == analyte, "log2FC_postvpre"]
+        jitter = rng.uniform(-0.12, 0.12, size=len(vals))
+        ax.scatter(vals, np.full(len(vals), y0) + jitter, s=32, color="#b45309", edgecolor="black",
+                   linewidth=0.4, alpha=0.85, zorder=3)
+        ax.plot([vals.mean(), vals.mean()], [y0 - 0.22, y0 + 0.22], color="#b45309", linewidth=2.2, zorder=4)
+    ax.set_yticks(range(len(analyte_order)), analyte_order)
     ax.axvline(0, color="black", linewidth=0.8)
-    ax.set_xlabel("mean log2FC (postflight vs preflight, N=4)")
+    xmax10 = alamar_per_subject["log2FC_postvpre"].abs().max()
+    for analyte in analyte_order:
+        p = order.loc[order["analyte"] == analyte, "wilcoxon_p_Nis4_exploratory"].iloc[0]
+        ax.text(xmax10 * 1.15, y_positions[analyte], f"Wilcoxon P={p:.3f}", va="center", fontsize=7)
+    ax.set_xlim(-xmax10 * 1.15, xmax10 * 1.85)
+    ax.set_xlabel("log2FC per astronaut (postflight vs preflight,\npoints=individual astronauts n=4, bar=mean)")
     ax.set_title("Extended Alamar panel: EPO/GDF15/FGF21/FTH1\n(HIF1A-network serum proteins)")
 
     ax = axes[1, 1]
     sub3 = metab_report[metab_report["comparison"] == "I4-FP1"].sort_values("logFC")
     colors3 = ["#166534" if p < 0.05 else "#9ca3af" for p in sub3["adj.P.Val"]]
-    ax.barh(sub3["metabolite"], sub3["logFC"], color=colors3)
+    tick_labels3 = [f"{m}  (adj.p={p:.3f})" for m, p in zip(sub3["metabolite"], sub3["adj.P.Val"])]
+    ax.barh(tick_labels3, sub3["logFC"], color=colors3)
     ax.axvline(0, color="black", linewidth=0.8)
-    ax.set_xlabel("logFC (I4-FP1: acute R+1 vs preflight)")
+    ax.set_xlabel("logFC (I4-FP1: acute R+1 vs preflight, n=4 astronauts)")
     ax.set_title("Plasma metabolomics: glycolysis + cholesterol\ngreen = adj.p<0.05")
 
     fig.suptitle("Cross-omic exploratory assessment of Factor 1 (Inspiration4): metabolic/hypoxia signature across omics layers", fontsize=13, fontweight="bold")
     fig.tight_layout(rect=[0, 0, 1, 0.95])
 
     FIG_DIR.mkdir(parents=True, exist_ok=True)
+    PAPER_FIG_DIR.mkdir(parents=True, exist_ok=True)
     out_path = FIG_DIR / "human_factor1_deep_validation_summary.png"
     fig.savefig(out_path, dpi=150, bbox_inches="tight")
     print(f"\nWrote {out_path}")
+    for ext in ("pdf", "png"):
+        paper_path = PAPER_FIG_DIR / f"fig7_human_factor1_deep.{ext}"
+        fig.savefig(paper_path, dpi=300 if ext == "png" else None, bbox_inches="tight")
+        print(f"Wrote {paper_path}")
 
 
 def run_deep_factor1_validation():
@@ -267,15 +304,15 @@ def run_deep_factor1_validation():
     snrna_report = snrna_permutation_enrichment()
 
     print("\n=== Part 3: extended Alamar panel (EPO/GDF15/FGF21/FTH1) ===")
-    alamar_report = alamar_extended_markers()
+    alamar_report, alamar_per_subject = alamar_extended_markers()
 
     print("\n=== Part 4: metabolomics glycolysis + cholesterol markers ===")
     metab_report = metabolomics_factor1_markers()
 
     print("\n=== Part 5: summary figure ===")
-    plot_summary(gsea_report, snrna_report, alamar_report, metab_report)
+    plot_summary(gsea_report, snrna_report, alamar_report, alamar_per_subject, metab_report)
 
-    return gsea_report, snrna_report, alamar_report, metab_report
+    return gsea_report, snrna_report, alamar_report, alamar_per_subject, metab_report
 
 
 if __name__ == "__main__":
