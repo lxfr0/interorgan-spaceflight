@@ -1,6 +1,6 @@
-"""Phase 4 -- THE primary Cell Systems pilot gate. See PROJECT_PROTOCOL.md
-"Phase 4". Stop the whole project here if this doesn't pass; do not
-proceed to Phase 5+ on a failed gate.
+"""Phase 4 -- THE primary pilot gate for this pipeline. Stop the whole
+project here if this doesn't pass; do not proceed to Phase 5+ on a failed
+gate.
 
 1. Take the confirmatory 23-node matrix (config/confirmatory_nodes.json
    via results/pathway_scores/confirmatory_matrix.csv, "mean" method),
