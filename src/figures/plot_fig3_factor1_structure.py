@@ -67,7 +67,8 @@ def get_program_series(row_key: str, tissue: str, qc_matrix: pd.DataFrame, regul
     if kind == "program":
         col = f"{tissue}::SEC::{name}"
         return qc_matrix[col]
-    sub = regulators[(regulators["regulator"] == name) & (regulators["tissue"] == tissue)]
+    regulator_tissue = tissue.replace("_", " ")
+    sub = regulators[(regulators["regulator"] == name) & (regulators["tissue"] == regulator_tissue)]
     return sub.set_index("mouse")["score_z"]
 
 
@@ -107,6 +108,7 @@ def panel_b_top_loadings(ax, loadings: pd.DataFrame, categories: dict):
     sub["program"] = [idx.split("::", 1)[1].removeprefix("SEC::") for idx in loadings.index]
     sub["category"] = sub["program"].map(categories)
     sub["abs_loading"] = sub["Factor1"].abs()
+    n_total = sub["Factor1"].notna().sum()
     top = sub.sort_values("abs_loading", ascending=False).head(15).sort_values("Factor1")
     top["label"] = [f"{TISSUE_DISPLAY.get(t, t)}: {p}" for t, p in zip(top["tissue"], top["program"])]
 
@@ -118,7 +120,7 @@ def panel_b_top_loadings(ax, loadings: pd.DataFrame, categories: dict):
     ax.barh(top["label"], top["Factor1"], color=colors)
     ax.axvline(0, color="black", linewidth=0.8)
     ax.set_xlabel("Factor1 loading")
-    ax.set_title("B. Largest individual tissue-program\ncontributions to Factor1 (top 15 of 206 by |loading|)")
+    ax.set_title(f"B. Largest individual tissue-program\ncontributions to Factor1 (top 15 of {n_total} by |loading|)")
     handles = [plt.Rectangle((0, 0), 1, 1, color=color_map[c]) for c in cats_present]
     ax.legend(handles, cats_present, fontsize=6.5, loc="lower right", title="Category", title_fontsize=6.5)
     ax.tick_params(axis="y", labelsize=7)
@@ -152,8 +154,8 @@ def panel_c_per_mouse(ax, factor_scores: pd.DataFrame, flight_tests: pd.DataFram
     ax.set_xlim(-0.5, 1.5)
     ax.axhline(0, color="grey", linewidth=0.5, linestyle=":")
     ax.set_ylabel("Factor1 score")
-    ax.set_title(f"C. Factor1 separates flight from ground\nin every individual mouse (n=24)\n"
-                 f"two-sided exact permutation {fmt_p(p_factor1)}, BH {fmt_q(q_factor1)}")
+    ax.set_title("C. Factor1 scores differ by flight status\n(n=24 mice; all individuals shown)\n"
+                 f"two-sided genotype-stratified permutation P={p_factor1:.4f}, BH q={q_factor1:.4f}")
     handles = [
         plt.Line2D([0], [0], marker="o", color="w", markerfacecolor="grey", markeredgecolor="black", label="Wild type"),
         plt.Line2D([0], [0], marker="s", color="w", markerfacecolor="none", markeredgecolor="black", label="Nrf2-KO"),
@@ -165,15 +167,15 @@ def panel_d_robustness(ax, robustness: pd.DataFrame, loto: pd.DataFrame):
     rows = []
     rows.append({"label": "Full six-tissue (primary fit)", "r": 1.0, "p": 0.0065, "kind": "primary"})
     raw6 = robustness[(robustness["variant_comparison"] == "A_raw6_vs_B") & (robustness["target_factor_in_B"] == "Factor1")].iloc[0]
-    rows.append({"label": "Unresidualized (raw, no QC adjustment)", "r": raw6["loading_corr_to_B"],
+    rows.append({"label": "Unresidualized (raw, no QC adjustment)", "r": abs(raw6["loading_corr_to_B"]),
                  "p": raw6["genotype_stratified_flight_permutation_p"], "kind": "variant"})
     clean4 = robustness[(robustness["variant_comparison"] == "C_clean4_vs_B") & (robustness["target_factor_in_B"] == "Factor1")].iloc[0]
-    rows.append({"label": "4 QC-clean tissues only", "r": clean4["loading_corr_to_B"],
+    rows.append({"label": "4 QC-clean tissues only", "r": abs(clean4["loading_corr_to_B"]),
                  "p": clean4["genotype_stratified_flight_permutation_p"], "kind": "variant"})
     loto_f1 = loto[loto["target_factor"] == "Factor1"].sort_values("excluded_tissue")
     for _, r in loto_f1.iterrows():
         rows.append({"label": f"Exclude {TISSUE_DISPLAY.get(r['excluded_tissue'], r['excluded_tissue'])}",
-                     "r": r["loading_corr"], "p": np.nan, "kind": "loto"})
+                     "r": abs(r["loading_corr"]), "p": np.nan, "kind": "loto"})
 
     df = pd.DataFrame(rows).iloc[::-1].reset_index(drop=True)
     colors = {"primary": "#166534", "variant": "#b45309", "loto": "#2563eb"}
@@ -186,9 +188,9 @@ def panel_d_robustness(ax, robustness: pd.DataFrame, loto: pd.DataFrame):
     for y, (_, row) in enumerate(df.iterrows()):
         txt = fmt_p(row["p"]) if pd.notna(row["p"]) else "not independently tested"
         ax.text(ANNOT_X, y, txt, va="center", ha="left", fontsize=7)
-    ax.set_xlim(-1.15, 2.3)
-    ax.set_xlabel("Matched-factor loading correlation to primary Factor1")
-    ax.set_title("D. Factor1 is recovered under tissue-exclusion\nand preprocessing variants\n"
+    ax.set_xlim(0, 2.3)
+    ax.set_xlabel("Absolute matched-factor loading correlation to primary Factor1")
+    ax.set_title("D. Factor1 is recovered under tissue-exclusion\nand preprocessing variants (absolute correlations)\n"
                  "(green=primary fit, orange=preprocessing variant, blue=leave-one-tissue-out;\n"
                  "flight-association P shown where independently tested)")
 
@@ -223,13 +225,13 @@ def main():
         ).head(15),
         "panel_c_scores": factor_scores[["Factor1", "genotype", "flight"]],
         "panel_d_robustness": pd.DataFrame([
-            {"variant": "Full six-tissue (primary)", "loading_corr": 1.0, "flight_p": 0.0065},
-            {"variant": "Unresidualized (raw)", "loading_corr": robustness.set_index(["variant_comparison", "target_factor_in_B"]).loc[("A_raw6_vs_B", "Factor1"), "loading_corr_to_B"],
+            {"variant": "Full six-tissue (primary)", "loading_corr_abs": 1.0, "flight_p": 0.0065},
+            {"variant": "Unresidualized (raw)", "loading_corr_abs": abs(robustness.set_index(["variant_comparison", "target_factor_in_B"]).loc[("A_raw6_vs_B", "Factor1"), "loading_corr_to_B"]),
              "flight_p": robustness.set_index(["variant_comparison", "target_factor_in_B"]).loc[("A_raw6_vs_B", "Factor1"), "genotype_stratified_flight_permutation_p"]},
-            {"variant": "4 QC-clean tissues", "loading_corr": robustness.set_index(["variant_comparison", "target_factor_in_B"]).loc[("C_clean4_vs_B", "Factor1"), "loading_corr_to_B"],
+            {"variant": "4 QC-clean tissues", "loading_corr_abs": abs(robustness.set_index(["variant_comparison", "target_factor_in_B"]).loc[("C_clean4_vs_B", "Factor1"), "loading_corr_to_B"]),
              "flight_p": robustness.set_index(["variant_comparison", "target_factor_in_B"]).loc[("C_clean4_vs_B", "Factor1"), "genotype_stratified_flight_permutation_p"]},
         ] + [
-            {"variant": f"Exclude {r['excluded_tissue']}", "loading_corr": r["loading_corr"], "flight_p": np.nan}
+            {"variant": f"Exclude {r['excluded_tissue']}", "loading_corr_abs": abs(r["loading_corr"]), "flight_p": np.nan}
             for _, r in loto[loto["target_factor"] == "Factor1"].iterrows()
         ]),
     }
