@@ -1,5 +1,5 @@
 """Discovery Project reframing -- the decisive fork-in-the-road
-experiment, per explicit instruction: does the organismal-state
+experiment: does the organismal-state
 flight/ground separation found in Experiment 2 survive removing the
 tissues with detected QC anomalies (BAT, Liver), or does it collapse
 like Phase 4's dysregulation score did?
@@ -14,6 +14,8 @@ White adipose -- i.e. the same as removing BAT+Liver, since those are
 the only two flagged tissues among the 6 primary ones, listed separately
 here for clarity in the output table).
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

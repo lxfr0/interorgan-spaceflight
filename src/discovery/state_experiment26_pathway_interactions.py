@@ -13,6 +13,8 @@ the HIF1A investigation) -- only Hallmark Hypoxia needed fresh scoring
 (Experiment 25). No new discovery screen here, just testing
 already-computed values against genotype x flight.
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import numpy as np

@@ -18,6 +18,8 @@ draft, which only required one method):
   - genotype/flight effect CI excludes zero
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

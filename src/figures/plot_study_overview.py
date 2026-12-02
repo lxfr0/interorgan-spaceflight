@@ -11,8 +11,10 @@ five human datasets analyzed. Layout intentionally mirrors the original
 to-humans), just with corrected content.
 
 Run directly:
-    python src/plot_study_overview.py
+    python src/figures/plot_study_overview.py
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import matplotlib.pyplot as plt

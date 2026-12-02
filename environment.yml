@@ -1,5 +1,5 @@
-# Phase 11 reproducibility stub. Mirrors requirements.txt; not yet
-# validated as a working conda environment (see README "Status").
+# Author: Alexander Rahman
+# Conda entry point for the pinned Python environment in requirements.txt.
 name: interorgan-spaceflight
 channels:
   - conda-forge

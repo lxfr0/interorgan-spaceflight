@@ -25,6 +25,8 @@ one endpoint.
 Run directly:
     python src/discovery/state_experiment37_bat_wat_bridge.py
 """
+
+__author__ = "Alexander Rahman"
 import hashlib
 import json
 import sys

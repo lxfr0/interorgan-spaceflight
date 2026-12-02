@@ -18,6 +18,8 @@ Run directly:
     python src/discovery/state_experiment35_mofa_robustness_variants.py
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

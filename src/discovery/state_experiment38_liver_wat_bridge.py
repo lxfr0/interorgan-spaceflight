@@ -14,6 +14,8 @@ reimplemented, so the two runs are guaranteed to use the same method.
 Run directly (after state_experiment37_bat_wat_bridge.py):
     python src/discovery/state_experiment38_liver_wat_bridge.py
 """
+
+__author__ = "Alexander Rahman"
 import json
 import sys
 import time

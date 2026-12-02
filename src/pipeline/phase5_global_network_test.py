@@ -19,6 +19,8 @@ absolute-correlation edge-weight distribution), and per-node centrality
 Null: permute flight labels within genotype, whole-mouse blocks (same
 scheme as Phase 4).
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import networkx as nx

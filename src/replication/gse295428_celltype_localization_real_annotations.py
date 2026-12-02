@@ -34,6 +34,8 @@ celltype_pseudobulk_{tissue}_{category}.csv and celltype_cell_counts_{tissue}.cs
 files under results/gse295428_replication/real_annotation_celltype/):
     python src/replication/gse295428_celltype_localization_real_annotations.py
 """
+
+__author__ = "Alexander Rahman"
 import json
 import sys
 from pathlib import Path

@@ -9,6 +9,8 @@ Reused from ../NASAOrganCordinationProject per PROJECT_PROTOCOL.md's
 "reuse metadata parsers, count-table loaders" guidance -- generic,
 domain-agnostic, not tied to any prior biological conclusion.
 """
+
+__author__ = "Alexander Rahman"
 import shutil
 import sys
 import zipfile

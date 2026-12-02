@@ -25,6 +25,8 @@ PROJECT_PROTOCOL.md's bounded BAT investigation addendum) that is not
 resolved. It stays IN this matrix -- exclusion/inclusion is handled
 per-analysis in Experiment 3, not by removing it from the base matrix.
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import pandas as pd

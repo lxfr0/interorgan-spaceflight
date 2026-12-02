@@ -21,6 +21,8 @@ rawcells_Liver_hepatocyte_{matrix.mtx,genes.txt,cells.csv} and
 rawcells_GAT_ALL_{matrix.mtx,genes.txt,cells.csv}):
     python src/replication/gse295428_hepatocyte_gat_sensitivity.py
 """
+
+__author__ = "Alexander Rahman"
 import json
 import sys
 from pathlib import Path

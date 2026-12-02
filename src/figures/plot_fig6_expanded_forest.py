@@ -12,8 +12,10 @@ Shows every tested tissue, not only BAT, so the positive BAT result cannot
 be read as selectively reported after a prospectively specified expanded
 search that came back null everywhere else.
 
-Run directly: python src/plot_fig6_expanded_forest.py
+Run directly: python src/figures/plot_fig6_expanded_forest.py
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import matplotlib.pyplot as plt

@@ -21,6 +21,8 @@ GO_Biological_Process_2023 since Hallmark/Reactome coverage is thin
 there). Gene sets come back as human gene symbols; mouse-symbol
 conversion happens later, in Phase 2 scoring.
 """
+
+__author__ = "Alexander Rahman"
 import json
 import re
 from pathlib import Path

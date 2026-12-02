@@ -8,6 +8,8 @@ of that node's contribution, and mean-vs-rank score-method agreement.
 Diagnostic only -- not a new discovery screen.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

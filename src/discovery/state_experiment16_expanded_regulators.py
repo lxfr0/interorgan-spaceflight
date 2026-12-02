@@ -1,5 +1,5 @@
-"""Discovery Project reframing -- expanded candidate regulator panel, per
-explicit instruction to check whether HIF1A is truly the strongest
+"""Discovery Project reframing -- expanded candidate regulator panel to
+check whether HIF1A is truly the strongest
 regulator once compared against a much larger candidate set. Same
 method as Experiment 14 (TRRUST mouse target genes + ssGSEA, a declared
 proxy for full DoRothEA/PROGENy/VIPER), extended to 13 regulators
@@ -13,6 +13,8 @@ Immune: STAT1, IRF7, NF-kB (NFKB1+RELA, kept pooled -- it's a single
 heterodimeric complex, unlike the individual PPAR isoforms).
 Kept from Experiment 14 for continuity: FOXO (FOXO1+FOXO3).
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

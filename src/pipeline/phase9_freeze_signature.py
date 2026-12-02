@@ -12,6 +12,8 @@ PROJECT_PROTOCOL.md's own "no retraining/no re-selecting after looking at
 results" rule in the other direction (freezing something not yet
 validated).
 """
+
+__author__ = "Alexander Rahman"
 import json
 from datetime import date
 from pathlib import Path

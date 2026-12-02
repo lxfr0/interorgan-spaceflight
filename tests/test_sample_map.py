@@ -1,6 +1,8 @@
 """Minimal real unit tests -- Phase 11 reproducibility stub is otherwise
 placeholder (see README "Status"), but these actually run and check real
 invariants this project depends on."""
+
+__author__ = "Alexander Rahman"
 import sys
 from pathlib import Path
 

@@ -7,6 +7,8 @@ uses the standard Hedges & Olkin (1985) delta-method variance estimate,
 Var(g) = J^2 * Var(d), Var(d) = (n1+n2)/(n1*n2) + d^2/(2*(n1+n2)),
 with a normal-approximation 95% interval (g +/- 1.96*SE(g)).
 """
+
+__author__ = "Alexander Rahman"
 import numpy as np
 from scipy import stats
 

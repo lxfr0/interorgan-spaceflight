@@ -14,6 +14,8 @@ plot_fig3_factor1_structure.py) has no mTORC1 content.
 Run directly:
     python src/figures/build_source_data_workbook.py
 """
+
+__author__ = "Alexander Rahman"
 import sys
 from pathlib import Path
 

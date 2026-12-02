@@ -31,6 +31,8 @@ file. See config/bat_wat_bridge_spec.json's manuscript_handling field.
 Run directly:
     python src/discovery/state_experiment40_liver_component_localization.py
 """
+
+__author__ = "Alexander Rahman"
 import json
 import sys
 from pathlib import Path

@@ -6,6 +6,8 @@ declared as a lighter check appropriate for a secondary factor, not the
 headline).
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

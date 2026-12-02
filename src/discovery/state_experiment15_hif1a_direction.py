@@ -5,6 +5,8 @@ within-genotype permutation scheme used everywhere else in this
 project.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

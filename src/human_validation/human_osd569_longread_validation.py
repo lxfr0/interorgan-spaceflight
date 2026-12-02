@@ -14,6 +14,8 @@ featureCounts, avoiding the need for a separate library-size
 normalization step; ssGSEA itself is rank-based per sample regardless.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

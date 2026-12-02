@@ -6,6 +6,8 @@ normalize/map/ssGSEA pipeline as every other program score in this
 project.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

@@ -12,6 +12,8 @@ not a fresh enrichment run, since the features are already pathway-level
 individual leading pathways are visible, not just the category rollup.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

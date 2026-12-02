@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# Author: Alexander Rahman
 # Extract per-(cell-type, animal) pseudobulk from a Grandke et al. annotated
 # Seurat object, using their published CellOntology_Name annotation directly
 # (no marker-panel heuristic). Aggregation happens here in R, where the

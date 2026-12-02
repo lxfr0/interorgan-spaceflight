@@ -12,6 +12,8 @@ separation by flight, NOT visibly divergent WT/KO clusters within the
 flight group. The plot is built to show whatever is actually there, not
 to illustrate a divergence the statistics didn't support.
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import matplotlib

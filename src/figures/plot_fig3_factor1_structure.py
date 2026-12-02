@@ -11,6 +11,8 @@ preprocessing variants.
 Run directly:
     python src/figures/plot_fig3_factor1_structure.py
 """
+
+__author__ = "Alexander Rahman"
 import json
 import re
 import sys

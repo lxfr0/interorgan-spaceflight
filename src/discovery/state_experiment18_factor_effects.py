@@ -22,6 +22,8 @@ test rather than conflating all three:
   in the null distribution, testing a compound null rather than
   isolating the interaction.
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import numpy as np

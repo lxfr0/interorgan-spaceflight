@@ -25,6 +25,8 @@ loop, alpha/l1_ratio selected by RidgeCV-style inner CV only on the
 training fold each time.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

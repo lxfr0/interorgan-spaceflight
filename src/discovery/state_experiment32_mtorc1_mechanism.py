@@ -1,4 +1,4 @@
-"""User-directed deep dive into the mTORC1 bridge finding (Experiment
+"""Exploratory analysis of the mTORC1 bridge finding (Experiment
 31): four analyses to test whether mTORC1 is a genuine, non-redundant
 regulatory node linking Factor1 (HIF1A/hypoxia) to the SREBF2/
 cholesterol axis, or just a restatement of HIF1A itself.
@@ -28,6 +28,8 @@ data -- no perturbation of mTORC1/AKT/AMPK exists in this dataset. The
 supportable claim is "mTORC1 emerges as a candidate regulatory bridge,"
 not "mTORC1 controls spaceflight adaptation."
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

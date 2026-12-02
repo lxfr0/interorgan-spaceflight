@@ -1,5 +1,5 @@
 """Robustness check on the mTORC1-cholesterol "candidate bridge" finding
-(Experiments 31/32), per explicit request: the Hallmark mTORC1
+(Experiments 31/32): the Hallmark mTORC1
 Signaling gene set shares 20 of its genes with the cholesterol program
 gene sets (Hallmark Cholesterol Homeostasis + Reactome Cholesterol
 Biosynthesis), which can generate correlation between the two scores by
@@ -26,6 +26,8 @@ script:
 Run directly:
     python src/discovery/state_experiment33_mtorc1_gene_overlap_robustness.py
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

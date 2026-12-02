@@ -31,6 +31,8 @@ signal generally, survive a tighter set of checks:
 Run: python src/replication/gse295428_specificity_gate.py
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

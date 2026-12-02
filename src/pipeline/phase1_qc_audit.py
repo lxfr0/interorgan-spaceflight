@@ -16,6 +16,8 @@ thymus's exclusion reason is documented against real data, not asserted.
 Bone marrow isn't part of OSD-457 so it can't be audited here at all.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

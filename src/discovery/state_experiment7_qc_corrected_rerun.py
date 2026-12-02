@@ -9,6 +9,8 @@ regression doesn't touch it, meaning the earlier concern doesn't apply
 this way either).
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

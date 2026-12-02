@@ -20,6 +20,8 @@ hematopoietic/immune/stromal populations carry each module's signal
 within the tissue actually sampled.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

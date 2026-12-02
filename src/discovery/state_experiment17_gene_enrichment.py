@@ -16,6 +16,8 @@ statistical framework (GSEA), not the same ssGSEA scores already used
 to define the factor in the first place.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

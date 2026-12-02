@@ -1,3 +1,5 @@
+# Author: Alexander Rahman
+# Pinned Python packages used for the submitted analysis and smoke tests.
 pandas==2.3.3
 numpy==2.4.6
 scipy==1.17.1

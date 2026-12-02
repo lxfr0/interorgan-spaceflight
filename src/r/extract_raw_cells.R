@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# Author: Alexander Rahman
 # Export a RAW (un-summed) genes x cells sparse count matrix, for a specific
 # CellOntology_Name filter (or ALL cells), plus a cell-to-animal_id map --
 # needed for genuine equal-CELL-COUNT downsampling (drawing a fresh random

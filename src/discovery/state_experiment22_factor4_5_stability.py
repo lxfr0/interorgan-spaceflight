@@ -4,6 +4,8 @@ flight, since that's what these two factors actually carry -- see
 Experiment 18).
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

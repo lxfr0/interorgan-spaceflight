@@ -1,4 +1,4 @@
-"""Deep Factor1 human validation, per user-directed priority ranking:
+"""Deep Factor1 human validation using the prespecified priority order:
 (1) Inspiration4 transcriptomics/proteomics GSEA-style enrichment of the
 mouse Factor1 module, (2) plasma metabolomics markers, (3) VEGFA/HIF1A-
 network serum proteins (extends the earlier Alamar longitudinal test),
@@ -28,6 +28,8 @@ data actually support, not one blanket method:
     genes against that null -- honest about the restricted background,
     not dressed up as full-genome GSEA.
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

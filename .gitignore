@@ -10,8 +10,6 @@ data/
 /output/
 /tmp/
 /correspondence_draft*.txt
-/PROJECT_PROTOCOL.md
-/NOVELTY_MATRIX.md
 
 # Large regeneratable single-cell caches (h5ad atlases, per-cell CSV dumps) --
 # regenerate via src/mouse_scrna_atlas.py / src/mouse_scrna_factor_modules.py

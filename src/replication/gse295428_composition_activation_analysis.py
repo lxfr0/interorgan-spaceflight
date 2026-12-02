@@ -27,6 +27,8 @@ Run directly (after Liver.rds/SCAT.rds/GAT.rds have all been through
 src/r/extract_celltype_pseudobulk.R):
     python src/replication/gse295428_composition_activation_analysis.py
 """
+
+__author__ = "Alexander Rahman"
 import json
 import re
 import sys

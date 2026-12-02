@@ -1,6 +1,6 @@
 """Bounded BAT investigation, step 1: comprehensive technical QC sweep.
 
-Per the user's Path A instruction after the Gate 4B mixed result:
+Following the prespecified Path A decision after the Gate 4B mixed result:
 determine whether BAT's flight-associated QC shift is explained by any
 recoverable technical variable. OSD-457 has no run/lane/flowcell/
 library-prep-date/extraction-batch field anywhere (confirmed against the
@@ -17,6 +17,8 @@ for comparison runs the same sweep on Spleen (a clean, non-flagged
 tissue) so a variable that flags in BOTH is more likely a study-wide
 pattern than something BAT-specific.
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

@@ -36,6 +36,8 @@ Three tests, in order of strength of claim:
      sets any better than HIF1A's did (which was zero)?
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

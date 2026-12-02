@@ -1,0 +1,40 @@
+# Author: Alexander Rahman
+# Description: Excludes local data, outputs, and development artifacts from Docker builds.
+.git
+.github
+.pytest_cache
+**/__pycache__
+**/*.py[cod]
+*.log
+*.tmp
+.venv
+venv
+data
+figures
+output
+paper
+supplementary
+tmp
+.pybiomart.sqlite
+correspondence_draft_grandke_email.txt
+
+# Keep only the compact result tables required by the release-layout smoke test.
+results/**
+!results/state_matrix/
+results/state_matrix/**
+!results/state_matrix/experiment8_mofa_factor_scores.csv
+!results/state_matrix/experiment8_mofa_loadings.csv
+!results/state_matrix/experiment9_factor_flight_tests.csv
+!results/state_matrix/experiment35_robustness_summary.csv
+!results/state_matrix/experiment36_leave_one_tissue_out.csv
+!results/mouse_scrna/
+results/mouse_scrna/**
+!results/mouse_scrna/factor_module_mouse_level_scores.csv
+!results/gse295428_replication/
+results/gse295428_replication/**
+!results/gse295428_replication/factor1_mouse_scores.csv
+!results/gse295428_replication/primary_exact_test.csv
+!results/gse295428_replication/expanded_tissue_projection_results.csv
+!results/human_validation/
+results/human_validation/**
+!results/human_validation/master_cross_dataset_factor_validation_table.csv

@@ -10,6 +10,8 @@ describe precisely the same analysis already reported.
 Run directly (after gse295428_liver_wat_crossmission_test.py):
     python src/replication/gse295428_liver_wat_export_and_plots.py
 """
+
+__author__ = "Alexander Rahman"
 import sys
 from pathlib import Path
 

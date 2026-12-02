@@ -44,6 +44,8 @@ not be read as characterizing GSE295428 as a whole, and the recommended
 next step is fetching GSE295428 directly rather than extending this
 per-OSD-ID audit.
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import pandas as pd

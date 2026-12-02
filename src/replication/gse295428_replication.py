@@ -4,10 +4,14 @@ does not redefine any design choice already frozen there.
 
 Run stages individually:
     python src/replication/gse295428_replication.py download
-    python src/replication/gse295428_replication.py pseudobulk   (not yet implemented)
-    python src/replication/gse295428_replication.py score         (not yet implemented)
-    python src/replication/gse295428_replication.py test          (not yet implemented)
+    python src/replication/gse295428_replication.py pseudobulk
+    python src/replication/gse295428_replication.py score
+    python src/replication/gse295428_replication.py test
+    python src/replication/gse295428_replication.py sensitivity
+    python src/replication/gse295428_replication.py robustness
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

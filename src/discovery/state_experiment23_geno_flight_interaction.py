@@ -6,6 +6,8 @@ robust significance test at n=24, kept as the primary call; the
 parametric CIs here are for effect-size reporting, not as a
 replacement significance test).
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import pandas as pd

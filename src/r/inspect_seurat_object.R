@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# Author: Alexander Rahman
 # Inspect an unfamiliar Seurat .rds object's structure before writing any
 # extraction logic against it -- we don't know Grandke et al.'s metadata
 # schema (column names for cell type, sample/animal ID, etc.) ahead of time.

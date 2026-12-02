@@ -13,6 +13,8 @@ extrapolating. Report the raw correlation, the coefficient attenuation,
 and the flight/QC overlap explicitly so this isn't oversold either way.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

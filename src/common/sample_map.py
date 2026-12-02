@@ -3,6 +3,8 @@ PROJECT_PROTOCOL.md's tissue tiering (Phase 0/1). The fundamental unit is
 one mouse x one tissue; repeated tissues always stay linked to the same
 mouse (Source Name in the ISA runsheet).
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import pandas as pd

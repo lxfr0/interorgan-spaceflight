@@ -17,6 +17,8 @@ defensible proxy rather than left out:
 - "brown-adipose thermogenesis": KEGG_2021_Human's "Thermogenesis" set
   is used (not present in Hallmark/Reactome).
 """
+
+__author__ = "Alexander Rahman"
 import json
 import re
 from pathlib import Path

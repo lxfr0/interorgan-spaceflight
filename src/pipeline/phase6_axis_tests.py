@@ -14,6 +14,8 @@ pooled node average with one of the 6 tissues excluded, not dropping a
 whole axis node.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

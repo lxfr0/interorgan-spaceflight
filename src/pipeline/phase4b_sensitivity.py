@@ -38,6 +38,8 @@ sensitivity battery, not the primary claim -- bump it up if a variant
 result is borderline).
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

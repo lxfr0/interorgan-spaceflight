@@ -22,6 +22,8 @@ then averages across tissue per mouse per method to produce the single
 pooled node value used by Phase 4-6.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

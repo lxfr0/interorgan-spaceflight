@@ -20,6 +20,8 @@ Phase 2 output can be substituted to sanity-check that a result isn't an
 artifact of one scoring method (PROJECT_PROTOCOL.md's score-method
 concordance requirement).
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import numpy as np

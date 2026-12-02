@@ -18,6 +18,8 @@ Do NOT add this analysis, or any number from it, to any manuscript file.
 Run directly:
     python src/replication/gse295428_mat_specificity_control.py
 """
+
+__author__ = "Alexander Rahman"
 import json
 import sys
 from pathlib import Path

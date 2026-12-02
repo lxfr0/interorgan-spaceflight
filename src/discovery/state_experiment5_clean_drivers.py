@@ -9,6 +9,8 @@ BAT and Liver play no role anywhere in this analysis, not as predictors
 and not as part of the target.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

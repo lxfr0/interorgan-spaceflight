@@ -12,8 +12,10 @@ written to reproduce its look (horizontal bar chart, counts labeled) while
 fixing the bucketing.
 
 Run directly:
-    python src/plot_human_validation_tally.py
+    python src/figures/plot_human_validation_tally.py
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import matplotlib.pyplot as plt

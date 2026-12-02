@@ -15,6 +15,8 @@ sign if the correlation is negative, before testing whether the
 flight-ground separation survives in the 23 remaining mice.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

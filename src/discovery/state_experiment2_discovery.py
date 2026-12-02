@@ -22,6 +22,8 @@ Euclidean distance between flight and ground group centroids in the top
 -k PC space.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

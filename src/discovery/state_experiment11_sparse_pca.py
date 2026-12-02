@@ -11,6 +11,8 @@ chosen before looking at which features end up selected -- not tuned to
 produce a particular biological answer).
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

@@ -17,6 +17,8 @@ relative to the number of covariates. See results/state_matrix/
 bat_wat_bridge/corrections_2026-07-23.md and the GSE295428 crossmission
 review for the full account of where this applied.
 """
+
+__author__ = "Alexander Rahman"
 import numpy as np
 import pandas as pd
 import statsmodels.api as sm

@@ -42,6 +42,8 @@ covariance conditional prediction, in place of ridge regression) as the
 protocol's required "alternative coordination method agrees" check.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

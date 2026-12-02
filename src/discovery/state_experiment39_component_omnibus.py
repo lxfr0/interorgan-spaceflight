@@ -23,6 +23,8 @@ file. See config/bat_wat_bridge_spec.json's manuscript_handling field.
 Run directly:
     python src/discovery/state_experiment39_component_omnibus.py
 """
+
+__author__ = "Alexander Rahman"
 import hashlib
 import json
 import sys

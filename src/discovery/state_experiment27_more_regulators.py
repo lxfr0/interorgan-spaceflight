@@ -1,5 +1,5 @@
 """Discovery Project reframing -- Phase 2 (regulatory analysis)
-completion: score the regulators from the user's requested Factor1/2
+completion: score the remaining prespecified Factor1/2
 panel not already covered by the existing 13-regulator set (Experiment
 16): LXR, IRF1, STAT2, IRF9, CEBPB.
 
@@ -11,6 +11,8 @@ and IRF9 have no mouse TRRUST entry; scored via their human target list
 or dermatoched to mouse gene symbols by uppercasing, the same ortholog-
 matching convention already used for HSF1 earlier in this project.
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

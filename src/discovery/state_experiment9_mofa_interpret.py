@@ -13,6 +13,8 @@ category per factor gives the same interpretive answer (which biological
 domain each factor represents) without that circularity.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

@@ -1,14 +1,14 @@
-# Phase 11 reproducibility stub -- NOT yet a working build. See README
-# "Status" for what's real vs. placeholder in this repo. A real image
-# needs: pinned versions matching requirements.txt, an R layer for any
-# R-based cross-checks, and a non-root user. Do not treat this as
-# validated until it's actually been built and run end to end.
+# Author: Alexander Rahman
+# Reviewer smoke-test image for the pinned Python environment and release layout.
 FROM python:3.12-slim
 
 WORKDIR /app
+RUN apt-get update \
+    && apt-get install --yes --no-install-recommends g++ \
+    && rm -rf /var/lib/apt/lists/*
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
 
-CMD ["python", "workflows/run_pipeline.py", "--phase", "all"]
+CMD ["python", "workflows/run_submission_analysis.py", "--check"]

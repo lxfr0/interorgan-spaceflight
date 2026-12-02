@@ -18,6 +18,8 @@ performance: (1) the Phase 4 dysregulation score / Phase 7 factor vs.
 (2) the single best-performing tissue-program score vs. (3) genotype and
 flight alone. Framed as association/prediction, never causality.
 """
+
+__author__ = "Alexander Rahman"
 import pandas as pd
 import statsmodels.formula.api as smf
 from sklearn.linear_model import LinearRegression

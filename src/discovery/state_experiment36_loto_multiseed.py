@@ -20,6 +20,8 @@ Run directly:
     python src/discovery/state_experiment36_loto_multiseed.py
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

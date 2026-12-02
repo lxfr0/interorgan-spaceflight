@@ -1,4 +1,4 @@
-"""Third of the three requested follow-ups: OSD-574 (Inspiration4 deltoid
+"""OSD-574 follow-up analysis of Inspiration4 deltoid
 skin, NanoString GeoMx spatial transcriptomics) layer-resolved test of the
 Factor1/Factor2 modules. The distributed DE table (limma/DESeq2-style,
 Gene/baseMean/log2FoldChange/lfcSE/stat/pvalue/padj) is filtered to
@@ -12,6 +12,8 @@ epidermis), OD (outer dermis), VA (vasculature), OE+IE. Comparison is
 (R+1) vs (L-44), the closest acute post-flight vs preflight contrast
 available for this dataset.
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

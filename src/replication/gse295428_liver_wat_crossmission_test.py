@@ -16,6 +16,8 @@ manuscript_handling field.
 Run directly:
     python src/replication/gse295428_liver_wat_crossmission_test.py
 """
+
+__author__ = "Alexander Rahman"
 import json
 import sys
 from pathlib import Path

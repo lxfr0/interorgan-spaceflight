@@ -4,6 +4,8 @@ scored ones (Experiment 27: LXR, IRF1, STAT2, IRF9, CEBPB) into one
 18-regulator panel matching the user's full requested list, correlated
 against both Factor1 and Factor2.
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import pandas as pd

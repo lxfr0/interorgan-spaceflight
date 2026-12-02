@@ -20,6 +20,8 @@ technical metrics is more conservative and interpretable for a first
 pass). Method choice logged, not silently assumed.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

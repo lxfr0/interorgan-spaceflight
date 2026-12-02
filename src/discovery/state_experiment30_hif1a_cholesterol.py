@@ -1,5 +1,5 @@
 """Discovery Project reframing -- HIF1A x cholesterol/lipid remodeling
-link (user-requested "biggest missing mechanistic link" analysis).
+link between the two dominant biological components of Factor 1.
 
 Three parts:
   1. Correlate HIF1A's regulator-activity score against the two frozen
@@ -24,6 +24,8 @@ Three parts:
      overlap counts computed in parts 1-2 -- not a schematic asserting a
      mechanism the data don't support.
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

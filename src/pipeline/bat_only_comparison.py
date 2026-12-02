@@ -17,6 +17,8 @@ reported numbers, which stand as originally computed; a fixed version
 belongs in a dated follow-up, not a retroactive edit.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

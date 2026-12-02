@@ -1,5 +1,5 @@
 """Discovery Project reframing -- full characterization of Factor4 and
-Factor5, per explicit instruction to drop the statistically null
+Factor5 while excluding the statistically null
 Factor3 and characterize these instead (both show a significant
 genotype main effect: Factor4 p=0.032, Factor5 p=0.021, no flight or
 interaction effect -- Experiment 18). Same tissue/category composition
@@ -7,6 +7,8 @@ method as Factor1/2/3 (Experiment 9/12), but reporting genotype means
 (Nrf2KO vs Wild Type) rather than flight means, since that's the effect
 these factors actually carry.
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

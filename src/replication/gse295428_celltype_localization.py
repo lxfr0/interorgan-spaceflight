@@ -16,6 +16,8 @@ file.
 Run directly:
     python src/replication/gse295428_celltype_localization.py
 """
+
+__author__ = "Alexander Rahman"
 import json
 import sys
 from pathlib import Path

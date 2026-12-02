@@ -20,6 +20,8 @@ PPARD averaged), FOXO (FOXO1 + FOXO3 averaged), NF-kB (NFKB1 + RELA
 averaged).
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

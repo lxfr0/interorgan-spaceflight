@@ -16,6 +16,8 @@ components were) since NMF components have no inherent importance
 ordering the way principal components do.
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

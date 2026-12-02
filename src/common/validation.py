@@ -6,6 +6,8 @@ never tissue-samples, so every helper here takes a list of mouse IDs and
 resamples/permutes at that level, then reconstructs whichever
 per-tissue rows belong to each mouse.
 """
+
+__author__ = "Alexander Rahman"
 import numpy as np
 import pandas as pd
 

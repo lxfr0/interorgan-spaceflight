@@ -14,6 +14,8 @@ Run directly:
     python src/discovery/state_experiment34_factor2_lomo_validation.py
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

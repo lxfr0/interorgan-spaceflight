@@ -19,6 +19,8 @@ bone marrow populations), not a black-box classifier (celltypist is not
 installed in this environment) -- the same "declared substitute"
 convention used throughout this project's regulator-activity scoring.
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 import re
 

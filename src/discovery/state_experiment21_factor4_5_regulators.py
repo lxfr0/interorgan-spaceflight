@@ -6,6 +6,8 @@ Nrf2 knockout -- if the pipeline and factor interpretation are sound,
 NRF2 target-gene activity should track these two genotype-associated
 factors more than it tracked the flight-associated Factor1/2.
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import pandas as pd

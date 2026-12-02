@@ -35,6 +35,8 @@ panel; the panel's full 407-analyte, undirected screen is a distinct,
 separately reported result, not a family these targeted follow-up
 markers belong to).
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import pandas as pd

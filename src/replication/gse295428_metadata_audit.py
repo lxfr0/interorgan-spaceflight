@@ -41,6 +41,8 @@ the `treatment`/`age` characteristics fields:
 Run directly:
     python src/replication/gse295428_metadata_audit.py
 """
+
+__author__ = "Alexander Rahman"
 import re
 from pathlib import Path
 

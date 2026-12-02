@@ -26,6 +26,8 @@ in humans:
      IFNA2, IFNB1, IFNG, IFNL1, IFNW1, VEGFA/C/D. N=4 astronauts: this
      is exploratory, not a powered test, and reported as such.
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import matplotlib

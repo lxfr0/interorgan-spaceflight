@@ -16,6 +16,8 @@ is numerically explicit rather than asserted in prose.
 Run directly:
     python src/figures/plot_fig3_corrected.py
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import matplotlib.pyplot as plt

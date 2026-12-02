@@ -1,7 +1,7 @@
 """Discovery Project reframing -- Phase 5: MOFA+ latent factor discovery.
 
 Runs real MOFA+ (mofapy2, installed this session) rather than plain PCA,
-per explicit instruction -- MOFA+ is multi-view aware (each tissue is
+using a multi-view-aware MOFA+ model (each tissue is
 its own "view" with its own noise model and feature scale), which
 respects this dataset's block structure better than PCA on a naively
 concatenated matrix. Small number of factors (5) requested given n=24
@@ -19,6 +19,8 @@ Six tissues = six MOFA "views" (Spleen, Cerebrum, Liver, Temporal Bone,
 BAT, White adipose), one group (all 24 mice), 34 features (programs)
 per view.
 """
+
+__author__ = "Alexander Rahman"
 
 import sys
 from pathlib import Path

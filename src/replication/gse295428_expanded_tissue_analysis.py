@@ -19,6 +19,8 @@ as Liver).
 Run: python src/replication/gse295428_expanded_tissue_analysis.py {download|analyze}
 """
 
+__author__ = "Alexander Rahman"
+
 import sys
 from pathlib import Path
 

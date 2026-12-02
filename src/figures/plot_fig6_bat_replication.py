@@ -16,6 +16,8 @@ annotated per panel.
 Run directly:
     python src/figures/plot_fig6_bat_replication.py
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import matplotlib.pyplot as plt

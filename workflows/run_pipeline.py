@@ -6,6 +6,8 @@ Usage:
     python workflows/run_pipeline.py --phase 1 2 3
     python workflows/run_pipeline.py --phase all
 """
+
+__author__ = "Alexander Rahman"
 import argparse
 import sys
 from pathlib import Path

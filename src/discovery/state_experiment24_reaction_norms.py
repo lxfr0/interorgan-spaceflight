@@ -2,6 +2,8 @@
 (Ground vs Flight on x-axis, WT vs Nrf2KO as separate lines, mean +/-
 SEM) for Factor1, Factor2, Factor4, Factor5.
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import matplotlib

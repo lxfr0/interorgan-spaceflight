@@ -12,8 +12,10 @@ version restyles the mTORC1 node as a rejected hypothesis and states
 that result plainly.
 
 Run directly:
-    python src/plot_fig4_corrected.py
+    python src/figures/plot_fig4_corrected.py
 """
+
+__author__ = "Alexander Rahman"
 from pathlib import Path
 
 import matplotlib.pyplot as plt
