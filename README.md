@@ -18,8 +18,9 @@ programs:
   glycolysis, SREBF2-driven cholesterol biosynthesis; HIF1A is its strongest
   correlate). Survives tissue-exclusion and leave-one-mouse-out refitting.
   An independent mouse mission (GSE295428) supports this program's
-  brown-adipose-tissue component specifically, but not liver or eleven other
-  mapped tissues — external support is currently limited to one tissue.
+  brown-adipose-tissue component specifically, but not liver or the nine
+  complete-family mapped tissue tests — external support is currently limited
+  to one tissue.
 - **Factor 2** — a white-adipose-centered inflammatory/interferon program.
   More conditional: loses significance without QC residualization and
   weakens when white adipose tissue is excluded.
@@ -44,7 +45,7 @@ partially conserved beyond the discovery dataset.
   - `pipeline/` — the Phase 1–10 QC/ground-state/dysregulation-score pipeline,
     plus the BAT technical audit.
   - `discovery/` — the later, separate state-matrix discovery analysis
-    (`state_experiment1..36`).
+    (`state_experiment1..40`).
   - `single_cell/` — mouse bone-marrow single-cell atlas and factor-module
     mapping.
   - `human_validation/` — human astronaut multi-omics validation scripts.

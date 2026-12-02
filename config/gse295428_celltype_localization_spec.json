@@ -1,0 +1,40 @@
+{
+  "analysis_name": "GSE295428 WAT cell-type localization of the Liver-Hypoxia / WAT-NFKB1-RELA association",
+  "status": "LOCKED, EXPLORATORY -- frozen before any cell was classified or any cell-type pseudobulk score was computed",
+  "purpose": "Determine whether the WAT NFKB1/RELA signal (already tested at the tissue-pseudobulk level in liver_wat_crossmission_report.json) is concentrated in adipocytes, macrophages/monocytes, lymphoid cells, or broadly distributed -- to give Dr. Blaber's team a specific candidate cell type for organoid/animal experimental design, not a re-run of the tissue-level test.",
+
+  "gene_sets": "Identical, frozen, unchanged from experiment 40 / the crossmission test: predictor = Liver Hallmark Hypoxia (200 genes), outcome = WAT NFKB1_RELA_targets (232 genes). No re-derivation, no gene-set refitting.",
+
+  "cell_type_classification": {
+    "method": "Marker-gene module score per cell (mean log-normalized expression of each panel's detected genes), then hard-assign each QC-passing cell to whichever of the 3 panels has the highest score, provided that top score clears a minimum threshold (score > 0); cells with all three scores <= 0 are labeled 'unclassified' and excluded. This is a simple, fully prespecified rule chosen to avoid the researcher-degrees-of-freedom risk of full clustering + post-hoc cluster-identity assignment (resolution choice, marker inspection after seeing clusters, etc.) -- declared as a real limitation (no doublet/ambiguous-cell modeling beyond this threshold), not silently assumed to be as rigorous as full reference-based annotation.",
+    "adipocyte_markers": ["ADIPOQ", "PLIN1", "FABP4", "LEP", "CFD"],
+    "macrophage_monocyte_markers": ["ADGRE1", "CD68", "LYZ2", "ITGAM", "CSF1R"],
+    "lymphoid_markers": ["CD3E", "CD3D", "CD3G", "CD19", "NKG7", "KLRB1C"],
+    "qc": "Same per-cell QC mask as this project's existing GSE295428 primary pipeline (geo_50pct_mt_primary: 200<=n_genes<=2500, pct_mt<=50%, no doublet removal) -- reused, not redefined, so cell-type pseudobulk is built from the identical QC-passing cell population already used for the tissue-level test.",
+    "minimum_cells_per_animal_per_celltype": 10,
+    "animal_exclusion_rule": "An animal is excluded from a given cell type's test if it has fewer than 10 QC-passing, classified cells of that type -- this can make different cell types have different animal sets and different n; reported explicitly per cell type, not hidden."
+  },
+
+  "replication_unit": "Animal, not cell -- one pseudobulk profile per (animal, cell type), built by summing raw counts across that animal's QC-passing cells of that type. The frozen NFKB1_RELA_targets score is computed once per (animal, cell type) pseudobulk, exactly as it was computed once per (animal, tissue) pseudobulk in the tissue-level test.",
+
+  "design": {
+    "primary": {
+      "tissue": "SCAT",
+      "cell_types_tested": ["adipocyte", "macrophage_monocyte", "lymphoid"],
+      "family_correction": "Holm, across these 3 cell-type tests, computed as SCAT's own family -- the primary depot's cell-type family, analogous to how SCAT itself was the single prespecified primary tissue-level test."
+    },
+    "secondary": {
+      "tissue": "GAT",
+      "rationale": "Repeated because GAT produced the largest tissue-level association (r=-0.653) of the three depots, not because it was originally declared primary.",
+      "cell_types_tested": ["adipocyte", "macrophage_monocyte", "lymphoid"],
+      "family_correction": "Holm, across GAT's own 3 cell-type tests, kept as a separate family from SCAT's -- GAT remains labeled secondary throughout, its results are not pooled with SCAT's family to avoid diluting or inflating either family's correction."
+    },
+    "no_cherry_picking": "All 3 cell types are tested and reported for both SCAT and GAT regardless of outcome. No cell type is selected, emphasized, or omitted from the corrected family based on which gives the smallest P after seeing results."
+  },
+
+  "covariates": "treatment (spaceflight vs control) and age -- technical PC1 is dropped at this stage given the smaller, cell-type-specific animal counts likely to result from the minimum-cell exclusion rule above; this is a declared small-n compromise, consistent with the same kind of compromise already made for the tissue-level PC1-residualized sensitivity check.",
+
+  "inference": "Exact, exhaustive permutation of the Freedman-Lane residuals (unrestricted across all animals passing the minimum-cell rule for that cell type), matching the method already used for the tissue-level crossmission test.",
+
+  "manuscript_handling": "Do not add this analysis, or any number from it, to any manuscript file. This is the most exploratory tier of this whole investigation thread (OSD-457 discovery -> component localization -> cross-mission tissue-level test -> this cell-type localization) and is intended to inform experimental design with Dr. Blaber, not to be reported as a manuscript finding at this stage."
+}

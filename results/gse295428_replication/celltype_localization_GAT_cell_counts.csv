@@ -1,0 +1,8 @@
+tissue,animal_id,n_qc_pass,n_adipocyte,n_macrophage_monocyte,n_lymphoid,n_unclassified
+GAT,control_mouse2,417,276,57,43,41
+GAT,control_mouse3,389,236,76,45,32
+GAT,control_mouse4,565,393,79,42,51
+GAT,spaceflight_mouse1,414,342,35,17,20
+GAT,spaceflight_mouse2,913,689,127,48,49
+GAT,spaceflight_mouse3,870,470,143,54,203
+GAT,spaceflight_mouse4,845,620,136,52,37

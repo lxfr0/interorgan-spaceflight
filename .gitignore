@@ -7,6 +7,9 @@ data/
 # same-named paths nested elsewhere, e.g. src/figures/.
 /paper/
 /figures/
+/output/
+/tmp/
+/correspondence_draft*.txt
 /PROJECT_PROTOCOL.md
 /NOVELTY_MATRIX.md
 
@@ -15,6 +18,16 @@ data/
 results/mouse_scrna/*.h5ad
 results/mouse_scrna/mouse_scrna_cell_annotations.csv
 results/mouse_scrna/mouse_scrna_cell_annotations_with_modules.csv
+
+# Large regeneratable GSE295428 cell-level and pseudobulk intermediates.
+# Compact final statistics remain versioned under results/gse295428_replication/.
+results/gse295428_replication/real_annotation_celltype/
+
+# Local run transcripts and internal verification notes; compact machine-readable
+# result tables and frozen null distributions remain versioned.
+results/state_matrix/bat_wat_bridge/*_run_log.txt
+results/state_matrix/bat_wat_bridge/corrections_*.md
+results/state_matrix/bat_wat_bridge/literature_verification_*.json
 
 # Python
 __pycache__/

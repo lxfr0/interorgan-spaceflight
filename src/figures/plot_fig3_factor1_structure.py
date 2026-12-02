@@ -12,6 +12,7 @@ Run directly:
     python src/figures/plot_fig3_factor1_structure.py
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -43,11 +44,18 @@ PROGRAM_ROWS = {
 
 
 def fmt_p(p: float) -> str:
-    return "P<0.001" if p < 0.001 else f"P={p:.3f}"
+    return "P<0.0001" if p < 0.0001 else f"P={p:.4f}"
 
 
 def fmt_q(q: float) -> str:
-    return "q<0.001" if q < 0.001 else f"q={q:.3f}"
+    return "q<0.0001" if q < 0.0001 else f"q={q:.4f}"
+
+
+def short_program_label(program: str) -> str:
+    label = re.sub(r"^(HALLMARK|REACTOME|GO)::", "", program)
+    label = re.sub(r"\s+R-HSA-\d+$", "", label)
+    label = re.sub(r"\s*\(GO:\d+\)$", "", label)
+    return label
 
 
 def load_data():
@@ -110,7 +118,7 @@ def panel_b_top_loadings(ax, loadings: pd.DataFrame, categories: dict):
     sub["abs_loading"] = sub["Factor1"].abs()
     n_total = sub["Factor1"].notna().sum()
     top = sub.sort_values("abs_loading", ascending=False).head(15).sort_values("Factor1")
-    top["label"] = [f"{TISSUE_DISPLAY.get(t, t)}: {p}" for t, p in zip(top["tissue"], top["program"])]
+    top["label"] = [f"{TISSUE_DISPLAY.get(t, t)}: {short_program_label(p)}" for t, p in zip(top["tissue"], top["program"])]
 
     cats_present = list(dict.fromkeys(top["category"]))
     palette = plt.get_cmap("tab10").colors
@@ -185,10 +193,19 @@ def panel_d_robustness(ax, robustness: pd.DataFrame, loto: pd.DataFrame):
     # colliding with tick labels for negative-going bars, a layout bug hit
     # repeatedly elsewhere in this project when text position depends on bar sign.
     ANNOT_X = 1.05
+    ax.set_xlim(0, 2.3)  # provisional, tightened below once text extents are known
     for y, (_, row) in enumerate(df.iterrows()):
         txt = fmt_p(row["p"]) if pd.notna(row["p"]) else "not independently tested"
         ax.text(ANNOT_X, y, txt, va="center", ha="left", fontsize=7)
-    ax.set_xlim(0, 2.3)
+
+    fig = ax.figure
+    fig.canvas.draw()
+    renderer = fig.canvas.get_renderer()
+    max_text_x = max(
+        ax.transData.inverted().transform((t.get_window_extent(renderer=renderer).x1, 0))[0]
+        for t in ax.texts
+    )
+    ax.set_xlim(0, max_text_x * 1.05)
     ax.set_xlabel("Absolute matched-factor loading correlation to primary Factor1")
     ax.set_title("D. Factor1 is recovered under tissue-exclusion\nand preprocessing variants (absolute correlations)\n"
                  "(green=primary fit, orange=preprocessing variant, blue=leave-one-tissue-out;\n"
@@ -205,9 +222,12 @@ def main():
     panel_c_per_mouse(axes[1, 0], factor_scores, flight_tests)
     panel_d_robustness(axes[1, 1], robustness, loto)
 
-    fig.suptitle("Factor 1 is a tissue-robust metabolic state comprising hypoxia-glycolysis and cholesterol programs",
+    fig.suptitle("Factor 1 is a tissue-robust metabolic and stress state comprising hypoxia-glycolysis and cholesterol programs",
                  fontsize=13, fontweight="bold")
-    fig.tight_layout(rect=[0, 0, 1, 0.95])
+    fig.text(0.5, 0.005, "Factor 1's sign is arbitrary (MOFA+ factors are identified only up to sign): the direction of "
+             "correlations in (a) and of higher/lower scores in (c) is not itself biologically meaningful.",
+             ha="center", fontsize=8, style="italic")
+    fig.tight_layout(rect=[0, 0.02, 1, 0.95])
 
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     for ext in ("pdf", "png"):

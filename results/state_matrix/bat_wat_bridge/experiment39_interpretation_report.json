@@ -1,0 +1,36 @@
+{
+  "wording_note": "Aggregating biologically heterogeneous components into one union score may mask or dilute opposing component-specific relationships. This is NOT framed as Simpson's paradox, and the prior union-score null is NOT described as the score being incapable of detecting a relationship -- only as potentially reduced in power when component signs differ.",
+  "gene_set_audit_file": "experiment39_component_gene_set_audit.json",
+  "n_mice": 24,
+  "metabolic_components": [
+    "HIF1A_targets",
+    "Hypoxia",
+    "Glycolysis",
+    "SREBF2_targets",
+    "Cholesterol_Homeostasis",
+    "Cholesterol_Biosynthesis"
+  ],
+  "inflammatory_components": [
+    "STAT1_targets",
+    "STAT2_IRF9_targets",
+    "Interferon_Alpha_Response",
+    "Interferon_Gamma_Response",
+    "NFKB1_RELA_targets",
+    "TNFa_NFkB_Hallmark"
+  ],
+  "omnibus_test": {
+    "primary_statistic": "RV coefficient",
+    "observed_rv": 0.1198130229143139,
+    "rv_permutation_p_two_sided_estimator": 0.20937906209379062,
+    "n_permutations": 10000,
+    "permutation_scheme": "genotype-stratified permutation of the complete residualized inflammatory block (all 6 columns moved together per mouse)",
+    "sensitivity_statistic": "distance correlation",
+    "observed_distance_correlation": 0.5888322125809434,
+    "dcor_permutation_p": 0.18398160183981602,
+    "dcor_permutation_reps_used": 10000,
+    "significant_at_alpha": 0.05,
+    "is_significant": false
+  },
+  "pairwise_component_analysis": "WITHHELD: the omnibus RV test was not significant, so per the locked protocol the 36 individual component-pair correlations are not computed or interpreted.",
+  "manuscript_handling": "NOT added to any manuscript file. Awaiting Dr. Blaber's review of design and result."
+}

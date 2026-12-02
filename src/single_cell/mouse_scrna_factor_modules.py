@@ -221,7 +221,7 @@ def plot_module_summary(report: pd.DataFrame, mouse_level_report: pd.DataFrame, 
     fig.savefig(out_path, dpi=150, bbox_inches="tight")
     print(f"\nWrote {out_path}")
     for ext in ("pdf", "png"):
-        paper_path = PAPER_FIG_DIR / f"fig5_singlecell_localization.{ext}"
+        paper_path = PAPER_FIG_DIR / f"fig4_singlecell_localization.{ext}"
         fig.savefig(paper_path, dpi=300 if ext == "png" else None, bbox_inches="tight")
         print(f"Wrote {paper_path}")
 

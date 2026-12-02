@@ -1,0 +1,8 @@
+animal_id,tissue,cell_type,n_cells,total_umis,liver_hypoxia_score,nfkb1_rela_score,is_spaceflight,age
+control_mouse2,GAT,macrophage_monocyte,57,239548.0,8.460407066433078,3.0162186253539027,0.0,8.0
+control_mouse3,GAT,macrophage_monocyte,76,327088.0,7.460407066433079,3.0965576598858933,0.0,3.0
+control_mouse4,GAT,macrophage_monocyte,79,312135.0,8.066017802031915,3.148060365372371,0.0,8.0
+spaceflight_mouse1,GAT,macrophage_monocyte,35,108481.0,7.647788781116282,2.704647624337014,1.0,3.0
+spaceflight_mouse2,GAT,macrophage_monocyte,127,637098.0,8.051120915888289,3.704647624337014,1.0,8.0
+spaceflight_mouse3,GAT,macrophage_monocyte,143,503652.0,7.614269773889097,3.680507631420891,1.0,3.0
+spaceflight_mouse4,GAT,macrophage_monocyte,136,736937.0,7.5204279955203495,3.643025093329212,1.0,8.0

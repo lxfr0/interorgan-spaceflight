@@ -1,4 +1,4 @@
-"""Regenerates paper/figures/fig3_factor1_mechanism.{pdf,png} (Fig. 3).
+"""Regenerates paper/figures/suppfig_s3_factor1_mechanism.{pdf,png} (Supplementary Fig. S3).
 
 Adds, per PI/journal statistical-reporting feedback (Nature Communications
 submission requirements): individual mouse-level observations where
@@ -178,7 +178,7 @@ def main():
 
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     for ext in ("pdf", "png"):
-        out_path = FIG_DIR / f"fig3_factor1_mechanism.{ext}"
+        out_path = FIG_DIR / f"suppfig_s3_factor1_mechanism.{ext}"
         fig.savefig(out_path, dpi=300 if ext == "png" else None, bbox_inches="tight")
         print("Wrote", out_path)
     plt.close(fig)

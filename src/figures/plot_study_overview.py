@@ -54,32 +54,29 @@ def arrow(ax, b1, b2, direction="down"):
 def main():
     fig, ax = plt.subplots(figsize=(20, 12.5))
     ax.set_xlim(0, 20)
-    ax.set_ylim(2.2, 15.6)
+    ax.set_ylim(2.2, 15.05)
     ax.axis("off")
-
-    ax.text(10, 15.35, "Study overview: from mouse multi-organ discovery to cell-type expression context to exploratory human comparison",
-            ha="center", fontsize=17, fontweight="bold")
 
     # ---- Panel a: mouse discovery pipeline ----
     ax.text(0.3, 14.7, "a", fontsize=20, fontweight="bold")
     ax.text(4.5, 14.7, "Mouse multi-organ discovery", fontsize=13, fontweight="bold", ha="center")
     grey = "#f3f4f6"
-    b1 = draw_box(ax, (1.5, 13.0), 6, 1.1, "Spaceflight\n(OSD-457, 24 mice,\nWT + Nrf2-KO)", grey)
+    b1 = draw_box(ax, (1.5, 13.0), 6, 1.1, "OSD-457 / JAXA MHU-3\n24 mice: 12 flight + 12 ground control\nWT + Nrf2-KO", grey)
     b2 = draw_box(ax, (1.5, 11.4), 6, 1.1,
                   "Nine tissues profiled\n(six complete-coverage tissues\nused for primary discovery)", grey)
     b3 = draw_box(ax, (1.5, 9.8), 6, 1.1, "Pathway/program scoring\n+ MOFA+ latent-factor model", grey)
-    b4 = draw_box(ax, (1.5, 8.2), 6, 1.1,
-                  "Two flight-associated\nadaptation axes\n(one robust across sensitivity checks,\none more tissue/QC-dependent -- see b)", grey)
+    b4 = draw_box(ax, (1.5, 8.05), 6, 1.25,
+                  "Two flight-associated factors\nFactor 1 robust across sensitivity checks;\nFactor 2 tissue/QC-dependent (see b)", grey)
     arrow(ax, b1, b2)
     arrow(ax, b2, b3)
     arrow(ax, b3, b4)
 
     # ---- Panel b: the two factors ----
     ax.text(10.6, 14.7, "b", fontsize=20, fontweight="bold")
-    ax.text(15, 14.7, "Two adaptation axes", fontsize=13, fontweight="bold", ha="center")
+    ax.text(15, 14.7, "Two flight-associated axes", fontsize=13, fontweight="bold", ha="center")
     f1 = draw_box(
         ax, (10.6, 10.7), 3.9, 3.5,
-        "HIF1A-associated\nstress program\n• hypoxia / glycolysis\n"
+        "HIF1A-associated\nmetabolic program\n• hypoxia / glycolysis\n"
         "• SREBF2 / cholesterol\n• most highly expressed\n  in myeloid cells\n"
         "• robust to tissue exclusion,\n  QC choice, and re-seeding",
         "#dce8f7", title="Factor 1", fontsize=10, title_fontsize=13,
@@ -88,7 +85,7 @@ def main():
         ax, (15.1, 10.7), 4.3, 3.5,
         "White-adipose-centered\ninflammatory/interferon program\n"
         "• top correlates: HIF1A, NF-κB,\n  STAT1 (full 19-regulator panel)\n"
-        "• STAT1/STAT2 strong in\n  white adipose tissue\n• most highly expressed\n  in T cells\n"
+        "• STAT1 strong in\n  white adipose tissue\n• most highly expressed\n  in T cells\n"
         "• weakens without QC step or\n  with white adipose excluded",
         "#fdf1d6", title="Factor 2", fontsize=10, title_fontsize=13,
     )
@@ -104,7 +101,7 @@ def main():
     c_y, c_h, c_w, gap = 4.4, 2.3, 4.1, 0.5
     xs = [0.5, 0.5 + (c_w + gap), 0.5 + 2 * (c_w + gap), 0.5 + 3 * (c_w + gap)]
     c1 = draw_box(ax, (xs[0], c_y), c_w, c_h,
-                  "Mouse organs\n(bulk RNA-seq)\nOSD-457\nnine tissues: liver, adipose,\nspleen, bone, brain, kidney",
+                  "Mouse organs\n(bulk RNA-seq)\nOSD-457\nnine tissues profiled; six used\nfor discovery: spleen, cerebrum,\nliver, temporal bone, BAT, WAT",
                   "#e5e7eb", fontsize=10)
     c2 = draw_box(ax, (xs[1], c_y), c_w, c_h,
                   "Mouse single cells\n(bone marrow scRNA-seq)\nOSD-402 / OSD-403\n168,245 cells, 10\nannotated populations",
@@ -113,8 +110,8 @@ def main():
                   "Human astronauts\n(blood / plasma / serum / skin)\nOSD-569, 570, 571, 574, 575\nno matched multi-organ\nsampling available",
                   "#fde68a", fontsize=10)
     c4 = draw_box(ax, (xs[3], c_y), c_w, c_h,
-                  "Component-level,\nexploratory conservation\ncholesterol ↑ (the one adjusted-\nsignificant result); STAT1 rows have an\nunverified replication unit; module\npermutation tests fail BH correction;\nHIF1A/glycolysis largely null",
-                  "#bbf7d0", fontsize=10)
+                  "Component-level,\nexploratory concordance\ncholesterol ↑ (the one adjusted-\nsignificant result); STAT1 results not\nverified at the astronaut level; module\npermutation tests fail BH correction;\nHIF1A/glycolysis largely null",
+                  "#bbf7d0", fontsize=9.5)
     for a, b in [(c1, c2), (c2, c3), (c3, c4)]:
         arrow(ax, a, b, direction="right")
 

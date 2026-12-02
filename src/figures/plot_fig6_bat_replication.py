@@ -1,4 +1,4 @@
-"""Regenerates paper/figures/fig6_gse295428_bat_replication.{pdf,png} (Fig. 6, BAT).
+"""Regenerates paper/figures/fig5_gse295428_bat_replication.{pdf,png} (Fig. 5, BAT).
 
 No script for this figure existed in the repository (verified by a full
 src/ search) -- the PNG previously shipped in paper/figures/ had no
@@ -89,7 +89,7 @@ def main():
 
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     for ext in ("pdf", "png"):
-        out_path = FIG_DIR / f"fig6_gse295428_bat_replication.{ext}"
+        out_path = FIG_DIR / f"fig5_gse295428_bat_replication.{ext}"
         fig.savefig(out_path, dpi=300 if ext == "png" else None, bbox_inches="tight")
         print("Wrote", out_path)
     plt.close(fig)

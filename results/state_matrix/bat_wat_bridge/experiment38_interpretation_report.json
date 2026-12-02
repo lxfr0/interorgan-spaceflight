@@ -1,0 +1,91 @@
+{
+  "amendment": "config/bat_wat_bridge_amendment1_liver_wat.json",
+  "scope_statement": "Identical to the original spec's interpretation_rules. A supported result would read 'the Liver metabolic score predicts the WAT inflammatory score beyond flight, genotype, and the prespecified QC summary' -- not 'Factor 1 drives Factor 2', and this is a previously-named secondary exploratory test, not a confirmatory replication of anything.",
+  "gene_set_reused_from_original": {
+    "predictor_final_hash": "af793f3c1fe555d9006de257fd1482d0bd3b4406cbb554dc755c0992e9a980fe",
+    "outcome_final_hash": "16f49219d00a3c6ad48e7aefb458379da05c151e6d1fc34a1f1c38f719930b89",
+    "confirmed_identical_to_experiment37": true
+  },
+  "detected_gene_counts": {
+    "predictor_in_Liver": 354,
+    "outcome_in_WAT": 498
+  },
+  "n_mice": 24,
+  "primary_result": {
+    "standardized_beta": -0.5779748234098607,
+    "partial_correlation": -0.568221497678229,
+    "freedman_lane_permutation_p_two_sided": 0.0053994600539946005,
+    "n_permutations": 10000,
+    "bootstrap_95pct_ci": [
+      -0.9254804580134911,
+      -0.18516247723350832
+    ],
+    "n_bootstraps": 10000
+  },
+  "diagnostics": {
+    "unadjusted_correlation": {
+      "r": -0.5709773256034221,
+      "p": 0.003568038375060016
+    },
+    "within_group_correlation": {
+      "Space Flight": {
+        "n": 12,
+        "r": -0.517229890059299,
+        "p": 0.08504760023075196,
+        "ci_lo": -0.8413777253349269,
+        "ci_hi": 0.08059567099934085
+      },
+      "Ground control": {
+        "n": 12,
+        "r": -0.6424000334418758,
+        "p": 0.0242821387681497,
+        "ci_lo": -0.8886712825872028,
+        "ci_hi": -0.10849935180719253
+      }
+    },
+    "lomo": {
+      "beta_min": -0.6639661901744583,
+      "beta_max": -0.4380855967586628,
+      "fraction_same_sign": 1.0
+    },
+    "without_qc_pc1": {
+      "beta": -0.6523281628310578,
+      "asymptotic_p": 0.007427988803620728
+    },
+    "alternative_rank_scoring": {
+      "beta": -0.5076895859097176,
+      "asymptotic_p": 0.021417505174840614
+    },
+    "genotype_specific_correlation": {
+      "Nrf2KO": {
+        "n": 12,
+        "r": -0.5421488803154201,
+        "p": 0.06861332666538089
+      },
+      "Wild Type": {
+        "n": 12,
+        "r": -0.6891621533583601,
+        "p": 0.013171703906986739
+      }
+    }
+  },
+  "matched_null_control": {
+    "n_reps": 300,
+    "p_value": 0.006644518272425249
+  },
+  "holm_family_correction": {
+    "family": [
+      "BAT->WAT (experiment37)",
+      "Liver->WAT (experiment38, this run)"
+    ],
+    "raw_p": [
+      0.60964,
+      0.0053994600539946005
+    ],
+    "holm_adjusted_p": [
+      0.60964,
+      0.010798920107989201
+    ]
+  },
+  "manuscript_handling": "NOT added to any manuscript file. Awaiting Dr. Blaber's review of design and result, alongside the BAT->WAT result."
+}

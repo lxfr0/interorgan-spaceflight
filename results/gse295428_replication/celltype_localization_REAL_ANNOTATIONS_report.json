@@ -1,0 +1,247 @@
+{
+  "spec": "config\\gse295428_celltype_localization_spec.json",
+  "primary_tissue": "SCAT",
+  "secondary_tissue": "GAT",
+  "annotation_source": "Grandke et al. published CellOntology_Name (Figshare private link, not this project's marker-panel classifier)",
+  "categories_tested": [
+    "macrophage_monocyte",
+    "lymphoid"
+  ],
+  "adipocyte_category_note": "No CellOntology_Name value corresponds to 'adipocyte' in either SCAT or GAT's real annotation -- not run here. Closest available population is 'mesenchymal stem cell' (preadipocyte/stromal progenitor, a different cell type), extracted separately to celltype_pseudobulk_{tissue}_ALLTYPES_mesenchymal_stem_cell.csv pending a decision on whether to test it.",
+  "SCAT": {
+    "macrophage_monocyte": {
+      "observed_t": -0.8741378250466717,
+      "observed_r": -0.4505555665128294,
+      "n_total_exact_arrangements": 5040,
+      "one_sided_p_negative": 0.22876984126984126,
+      "two_sided_p": 0.45476190476190476,
+      "smallest_achievable_one_sided_p": 0.0001984126984126984,
+      "r": -0.4505555665128294,
+      "cell_type": "macrophage_monocyte_realannot",
+      "n_animals": 7,
+      "animals": [
+        "control_mouse2",
+        "control_mouse3",
+        "control_mouse4",
+        "spaceflight_mouse1",
+        "spaceflight_mouse2",
+        "spaceflight_mouse3",
+        "spaceflight_mouse4"
+      ],
+      "leave_one_animal_out": {
+        "per_animal": [
+          {
+            "held_out_animal": "control_mouse2",
+            "r": 0.30486916992526963
+          },
+          {
+            "held_out_animal": "control_mouse3",
+            "r": -0.1626174845249936
+          },
+          {
+            "held_out_animal": "control_mouse4",
+            "r": -0.4354315588930997
+          },
+          {
+            "held_out_animal": "spaceflight_mouse1",
+            "r": -0.523086302165091
+          },
+          {
+            "held_out_animal": "spaceflight_mouse2",
+            "r": -0.7127052632048921
+          },
+          {
+            "held_out_animal": "spaceflight_mouse3",
+            "r": -0.3969776590222979
+          },
+          {
+            "held_out_animal": "spaceflight_mouse4",
+            "r": -0.8911283669497839
+          }
+        ],
+        "r_range": [
+          -0.8911283669497839,
+          0.30486916992526963
+        ],
+        "fraction_same_sign_as_full": 0.8571428571428571
+      },
+      "holm_adjusted_p_within_tissue_family": 0.4575396825396825
+    },
+    "lymphoid": {
+      "observed_t": -0.055293061340500625,
+      "observed_r": -0.03190720955043904,
+      "n_total_exact_arrangements": 5040,
+      "one_sided_p_negative": 0.4859126984126984,
+      "two_sided_p": 0.955952380952381,
+      "smallest_achievable_one_sided_p": 0.0001984126984126984,
+      "r": -0.03190720955043904,
+      "cell_type": "lymphoid_realannot",
+      "n_animals": 7,
+      "animals": [
+        "control_mouse2",
+        "control_mouse3",
+        "control_mouse4",
+        "spaceflight_mouse1",
+        "spaceflight_mouse2",
+        "spaceflight_mouse3",
+        "spaceflight_mouse4"
+      ],
+      "leave_one_animal_out": {
+        "per_animal": [
+          {
+            "held_out_animal": "control_mouse2",
+            "r": -0.0058550987519938435
+          },
+          {
+            "held_out_animal": "control_mouse3",
+            "r": 0.5750748807794744
+          },
+          {
+            "held_out_animal": "control_mouse4",
+            "r": -0.10416480390085295
+          },
+          {
+            "held_out_animal": "spaceflight_mouse1",
+            "r": -0.17062600610550713
+          },
+          {
+            "held_out_animal": "spaceflight_mouse2",
+            "r": -0.25222116446138476
+          },
+          {
+            "held_out_animal": "spaceflight_mouse3",
+            "r": 0.34770085211246843
+          },
+          {
+            "held_out_animal": "spaceflight_mouse4",
+            "r": -0.2122938490442634
+          }
+        ],
+        "r_range": [
+          -0.25222116446138476,
+          0.5750748807794744
+        ],
+        "fraction_same_sign_as_full": 0.7142857142857143
+      },
+      "holm_adjusted_p_within_tissue_family": 0.4859126984126984
+    }
+  },
+  "GAT": {
+    "macrophage_monocyte": {
+      "observed_t": -1.074815090061229,
+      "observed_r": -0.5272739955732287,
+      "n_total_exact_arrangements": 5040,
+      "one_sided_p_negative": 0.21924603174603174,
+      "two_sided_p": 0.4097222222222222,
+      "smallest_achievable_one_sided_p": 0.0001984126984126984,
+      "r": -0.5272739955732287,
+      "cell_type": "macrophage_monocyte_realannot",
+      "n_animals": 7,
+      "animals": [
+        "control_mouse2",
+        "control_mouse3",
+        "control_mouse4",
+        "spaceflight_mouse1",
+        "spaceflight_mouse2",
+        "spaceflight_mouse3",
+        "spaceflight_mouse4"
+      ],
+      "leave_one_animal_out": {
+        "per_animal": [
+          {
+            "held_out_animal": "control_mouse2",
+            "r": 0.038895160310575765
+          },
+          {
+            "held_out_animal": "control_mouse3",
+            "r": -0.341947990595403
+          },
+          {
+            "held_out_animal": "control_mouse4",
+            "r": -0.5228370095607089
+          },
+          {
+            "held_out_animal": "spaceflight_mouse1",
+            "r": -0.4614907899785022
+          },
+          {
+            "held_out_animal": "spaceflight_mouse2",
+            "r": -0.6840699359345344
+          },
+          {
+            "held_out_animal": "spaceflight_mouse3",
+            "r": -0.6564539255224711
+          },
+          {
+            "held_out_animal": "spaceflight_mouse4",
+            "r": -0.8631290968454358
+          }
+        ],
+        "r_range": [
+          -0.8631290968454358,
+          0.038895160310575765
+        ],
+        "fraction_same_sign_as_full": 0.8571428571428571
+      },
+      "holm_adjusted_p_within_tissue_family": 0.43333333333333335
+    },
+    "lymphoid": {
+      "observed_t": -0.9971669966267205,
+      "observed_r": -0.498936494826419,
+      "n_total_exact_arrangements": 5040,
+      "one_sided_p_negative": 0.21666666666666667,
+      "two_sided_p": 0.4172619047619048,
+      "smallest_achievable_one_sided_p": 0.0001984126984126984,
+      "r": -0.498936494826419,
+      "cell_type": "lymphoid_realannot",
+      "n_animals": 7,
+      "animals": [
+        "control_mouse2",
+        "control_mouse3",
+        "control_mouse4",
+        "spaceflight_mouse1",
+        "spaceflight_mouse2",
+        "spaceflight_mouse3",
+        "spaceflight_mouse4"
+      ],
+      "leave_one_animal_out": {
+        "per_animal": [
+          {
+            "held_out_animal": "control_mouse2",
+            "r": -0.1778262031468265
+          },
+          {
+            "held_out_animal": "control_mouse3",
+            "r": -0.11451330336119941
+          },
+          {
+            "held_out_animal": "control_mouse4",
+            "r": -0.4985900551208946
+          },
+          {
+            "held_out_animal": "spaceflight_mouse1",
+            "r": -0.6700440335706271
+          },
+          {
+            "held_out_animal": "spaceflight_mouse2",
+            "r": -0.6722517685213589
+          },
+          {
+            "held_out_animal": "spaceflight_mouse3",
+            "r": -0.6241729887460059
+          },
+          {
+            "held_out_animal": "spaceflight_mouse4",
+            "r": -0.6296111602841181
+          }
+        ],
+        "r_range": [
+          -0.6722517685213589,
+          -0.11451330336119941
+        ],
+        "fraction_same_sign_as_full": 1.0
+      },
+      "holm_adjusted_p_within_tissue_family": 0.43333333333333335
+    }
+  }
+}

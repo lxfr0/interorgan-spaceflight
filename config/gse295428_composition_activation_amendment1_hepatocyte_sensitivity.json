@@ -1,0 +1,45 @@
+{
+  "amendment_name": "Sensitivity battery for the Liver-hepatocyte vs. whole-GAT NFKB1_RELA result (r=-0.9927, one-sided P=0.0028) from composition_activation_report.json's sub-analysis A",
+  "status": "LOCKED, EXPLORATORY -- frozen before any rarefaction seed is drawn or any alternative scoring method is computed. Amends config/gse295428_composition_activation_spec.json; does not reopen or change anything already reported there.",
+  "date": "2026-07-24",
+
+  "motivation": "The hepatocyte/GAT result is the strongest number in this whole investigation thread, but rests on n=7 animals with only 3 residual degrees of freedom after covariate adjustment, appears only in GAT (the secondary, not the prespecified primary, WAT depot -- SCAT's own hepatocyte test is null: r=+0.060, P=0.505), and per-animal hepatocyte cell counts (86-885) and whole-GAT cell counts (261-774) both vary enough to raise a legitimate technical-confounding question: is the association partly or wholly an artifact of animals with more cells/deeper sequencing in one or both tissues, rather than a genuine biological signal? This amendment specifies, before running anything, what will be checked and what would count as the signal surviving.",
+
+  "already_verified_before_this_amendment": {
+    "combined_12_test_holm": "Sub-analysis A's SCAT-family (6 tests) and GAT-family (6 tests) pooled into one 12-test Holm correction: hepatocyte/GAT Holm-adjusted P=0.0333 (independently recomputed from composition_activation_report.json's raw one_sided_p_negative values and confirmed to match exactly).",
+    "all_42_test_holm": "Every test from all three sub-analyses (A+B+C, both tissues, 42 tests total) pooled into one Holm correction: hepatocyte/GAT Holm-adjusted P=0.1167 (independently recomputed and confirmed to match exactly). All three multiplicity views (within-GAT-family 0.0167; combined-12 0.0333; all-42 0.1167) are reported together going forward -- none is presented alone as \"the\" corrected P."
+  },
+
+  "sensitivity_checks": {
+    "1_equal_cell_and_equal_UMI_rarefaction": {
+      "purpose": "Directly test whether the per-animal cell-count/depth difference between hepatocyte and GAT samples is driving the association, by removing that difference and seeing whether r survives.",
+      "method": "Reuses this project's own already-validated rarefaction primitives unchanged: build_downsampled_pseudobulk_iteration() (src/replication/gse295428_replication.py) for genuine cell-level subsampling without replacement, and rarefy_pseudobulk() (src/replication/gse295428_specificity_gate.py) for true multivariate-hypergeometric (not multinomial) UMI-depth rarefaction of the resulting pseudobulk -- the same combination and the same correction (multivariate-hypergeometric over multinomial) already made once before in this project's BAT robustness battery. New raw per-cell exports for this: src/r/extract_raw_cells.R, run against Liver.rds (filtered to hepatocyte) and GAT.rds (all cells).",
+      "target_n_cells": "The minimum observed cell count across the 7 common animals, computed separately for hepatocyte (Liver) and for GAT -- not reused from the BAT battery's 1425, which was specific to that tissue/analysis.",
+      "target_total_umi": "A fixed value set safely below the minimum EXPECTED post-cell-subsampling UMI total across the 7 animals (mean UMI-per-cell for that animal x target_n_cells), with a margin for stochastic variation across seeds -- computed empirically from the raw per-cell export before the seed loop starts, analogous to how 2,500,000 was fixed ahead of time for BAT rather than recomputed per seed.",
+      "n_seeds": "300 minimum, 1000 if runtime allows.",
+      "per_seed_procedure": "Subsample target_n_cells hepatocyte cells (Liver) and target_n_cells GAT cells per animal (seeded, without replacement) -> sum to pseudobulk -> rarefy each resulting pseudobulk vector to target_total_umi via multivariate-hypergeometric (UMI-draw RNG decorrelated from the cell-draw RNG by the same +10,000,000 seed offset convention already used for BAT) -> score Hypoxia (hepatocyte) and NFKB1_RELA (GAT) via the same primary ssGSEA method -> run the same genuine Freedman-Lane test (is_spaceflight + age covariates, n=7) -> record r and one-sided P for that seed.",
+      "reported_summary": "Median r across seeds; % of seeds with r<0 (direction preserved); % of seeds with one-sided P<=0.05 (uncorrected, per-seed); IQR of P. Same four numbers the BAT battery reported, so the two are comparable in kind."
+    },
+    "2_scoring_method_robustness": {
+      "purpose": "Check whether r=-0.99 depends on ssGSEA specifically.",
+      "methods": {
+        "rank_based": "Per animal, rank all detected genes by expression; gene-set score = mean rank (or mean percentile rank) of the frozen Hypoxia/NFKB1_RELA gene lists within that animal's full ranking -- a simple, assumption-light alternative to ssGSEA's running-sum enrichment statistic.",
+        "mean_z": "Per gene, z-score expression across the 7 animals (mean-center, SD-normalize); gene-set score = mean of the frozen gene list's per-gene z-scores for that animal -- a linear, non-rank alternative."
+      },
+      "applied_to": "Both the un-rarefied (original) pseudobulk and, if check 1 is run first, optionally the rarefied pseudobulk too -- reported separately, not blended.",
+      "reported_summary": "r and one-sided P under each method, alongside the original ssGSEA r=-0.9927 P=0.0028, in one comparison table."
+    }
+  },
+
+  "gating_criterion_for_secretome_prioritization": {
+    "statement": "Hepatocyte secreted-mediator/receptor prioritization (vs. whole GAT, not a GAT subpopulation, since no GAT cell type localized the signal) begins ONLY if, after both sensitivity checks above: (a) the rarefaction battery's median r stays negative with magnitude >=0.7 and at least 70% of seeds preserve both the negative sign and one-sided P<=0.05; AND (b) both alternative scoring methods (rank-based, mean-z) give a negative r with one-sided P<=0.10 on the original (non-rarefied) data. If either condition fails, the result is reported to Dr. Blaber as informative but not ready for mechanistic follow-up, and no secretome candidate search is run.",
+    "why_thresholds_this_specific": "Set before seeing any sensitivity-check result, so the decision cannot be tuned after the fact to whatever the checks happen to show. The magnitude/percentage bar (0.7, 70%) is deliberately stringent given n=7's fragility; the alternative-scoring bar (P<=0.10, looser than 0.05) only requires directional/rough-magnitude agreement across methods, not that every method independently clears significance at n=7."
+  },
+
+  "mat_specificity_control": {
+    "statement": "MAT.rds is analyzed using the IDENTICAL locked sub-analysis A design (liver cell-type localization, same 6 eligible Liver cell types, same covariates, same genuine Freedman-Lane) with MAT substituted for GAT as the outcome tissue -- run and reported regardless of outcome, after the sensitivity checks above, as a specificity control (does the hepatocyte signal generalize to a third WAT depot, or is it GAT-specific), not as a new discovery search. MAT's already-reported whole-tissue association (r=-0.185, P=0.405, from the earlier crossmission test) was weak -- consistent with treating MAT as a control rather than an a priori second discovery target.",
+    "annotation_labeling": "MAT's 'Immune Cell' CellOntology_Name category (a coarser, generic label distinct from the more granular categories seen in SCAT/GAT/Liver) is reported under that exact name -- not renamed or given a more specific biological interpretation it wasn't assigned by the authors. No MAT population is labeled 'adipocyte' -- confirmed absent from MAT's annotation exactly as it was from SCAT/GAT/Liver."
+  },
+
+  "manuscript_handling": "Do not add this analysis, or any number from it, to any manuscript file. For Dr. Blaber: describe as a secondary-depot lead requiring depth-standardization and scoring-sensitivity checks before mechanistic interpretation -- not as a validated finding."
+}

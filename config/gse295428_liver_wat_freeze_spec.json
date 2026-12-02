@@ -1,0 +1,43 @@
+{
+  "analysis_name": "GSE295428 (RR-8) cross-mission test of the OSD-457 hepatic-hypoxia / WAT-NFKB1-RELA relationship",
+  "status": "LOCKED, EXPLORATORY -- frozen before any GSE295428 Liver or WAT-depot score was computed",
+  "frozen_before": "any Liver-Hypoxia or WAT-depot-NFKB1/RELA score was computed in GSE295428",
+  "scope_statement": "This is a cross-mission projection test, not a fresh discovery analysis. Reproducing the same direction in an independent mission, cohort, sequencing platform, and dissection protocol would be meaningful evidence beyond a single-cohort OSD-457 observation, but with n=7 (Liver) it remains descriptive, not a definitive replication claim from a p-value alone.",
+
+  "predictor": {
+    "definition": "The EXACT Hallmark Hypoxia gene list already frozen and hashed in experiment 40 (results/state_matrix/bat_wat_bridge/experiment40_component_gene_lists.json, key metabolic_step1_final.Hypoxia, 200 genes) -- no gene-set refitting, no re-derivation.",
+    "source_tissue": "Liver",
+    "usable_animals": "7 of 8 -- GSM8947856 (Liver, control, age 3, mouse1) is excluded, independently reconfirmed as a genuine failed library (~1.1 detected transcripts/barcode) in this project's own prior GSE295428 work, not a new decision made for this analysis."
+  },
+
+  "outcome": {
+    "definition": "The EXACT NFKB1_RELA_targets gene list already frozen and hashed in experiment 40 (same file, key wat_step2_final.NFKB1_RELA_targets, 232 genes) -- no gene-set refitting, no re-derivation.",
+    "recipient_tissue_decision": "OSD-457's 'white adipose tissue' has no single GSE295428 analogue -- the dataset's own metadata splits white adipose into three distinct anatomical depots (SCAT, GAT, MAT), each with complete 8/8 animal coverage, already established as three separate 'complete_family' analogues in this project's prior expanded-tissue work.",
+    "primary_depot": "SCAT, declared primary before any depot's score was computed, per the instruction to default to SCAT when no single depot is identified by the source metadata.",
+    "secondary_depots": ["GAT", "MAT"],
+    "secondary_family_correction": "Holm, across the 2 secondary-depot tests, computed as its own family separate from the SCAT primary test."
+  },
+
+  "expected_direction": "negative (Liver Hypoxia score anticorrelated with WAT-depot NFKB1/RELA score), matching the OSD-457 finding. Declared as the pre-specified one-sided alternative; the two-sided P is also reported for transparency.",
+
+  "animal_as_replication_unit": "Pairing is by (treatment, mouse_num) -- independently verified in the sample manifest that age is identical for a given (treatment, mouse_num) combination across BAT/Liver/GAT/MAT/SCAT, confirming this pair is a stable per-animal identifier across tissues in this dataset (not a per-tissue-arbitrary renumbering).",
+
+  "covariates": {
+    "treatment": "control vs spaceflight (2 levels)",
+    "age": "3 vs 8 (2 levels; also used for the age-stratified restricted permutation variant)",
+    "technical_summary": "A paired Liver+depot technical covariate, analogous to OSD-457's paired QC-PC1: log(n_final QC-passing cells) z-scored within Liver and within the recipient depot separately, then PC1 of the two-column paired matrix across the animals common to both tissues. This is a declared simplification relative to OSD-457's richer 7-variable QC-PC1 -- GSE295428's available per-animal technical metric at this stage is QC-passing cell count, not the fuller per-tissue QC panel used for OSD-457."
+  },
+
+  "scoring_method": "ssGSEA (gseapy), sample_norm_method='rank', min_size=5 -- identical to every other score in this project and to this project's own existing GSE295428 pipeline (src/replication/gse295428_replication.py's score_frozen_programs/compute_scores_for_variant). Gene symbols uppercased for mouse-to-human ortholog matching (same convention as HSF1/STAT2/IRF9 elsewhere).",
+
+  "inference": {
+    "primary_permutation": "Exact, exhaustive enumeration (not Monte Carlo) of all animal-pairing permutations of the Freedman-Lane residuals (WAT-depot score residualized on treatment + age + technical PC1), unrestricted across all n! orderings -- valid because covariate adjustment already removes the treatment/age structure the exchangeability needs to respect, so this is more powerful than a needlessly restricted version.",
+    "sensitivity_permutation": "Age-stratified restricted exact permutation (permuting animal-pairing only within each age stratum), matching this project's own established GSE295428 convention (exact_age_stratified_permutation in gse295428_replication.py), reported as an alternative/sensitivity check alongside the primary unrestricted version.",
+    "leave_one_animal_out": "Exact (exhaustive), given n=7-8: refit the same Freedman-Lane test with each animal removed in turn; report the correlation range and the fraction of refits preserving the observed sign.",
+    "pc1_residualized_sensitivity": "For each tissue (Liver and the recipient depot), build a label-blind PC1 from that tissue's full 34-secondary-atlas-program ssGSEA score matrix (same programs and method as this project's existing GSE295428 Factor1/Factor2 projection work), then additionally residualize both the predictor and outcome scores against their own tissue's PC1 before retesting -- checking whether the relationship survives beyond each tissue's generic, label-blind stress-response axis, not just the specific Hypoxia/NFKB1-RELA components."
+  },
+
+  "no_gene_set_refitting": "No new gene-set construction, no overlap-removal recomputation, no alternative component definitions are introduced here -- the predictor and outcome are read verbatim from experiment 40's frozen, hashed definitions.",
+
+  "manuscript_handling": "Do not add this analysis, its result, or any number from it to any manuscript file until reviewed alongside the OSD-457 result. If the direction reproduces, this becomes a candidate major new finding; if it does not, it is retained as an internally robust OSD-457 exploratory observation and presented to Dr. Blaber as a hypothesis requiring experimental testing, not restructured into the main manuscript."
+}

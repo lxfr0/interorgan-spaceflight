@@ -291,7 +291,7 @@ def plot_summary(gsea_report: pd.DataFrame, snrna_report: pd.DataFrame, alamar_r
     fig.savefig(out_path, dpi=150, bbox_inches="tight")
     print(f"\nWrote {out_path}")
     for ext in ("pdf", "png"):
-        paper_path = PAPER_FIG_DIR / f"fig7_human_factor1_deep.{ext}"
+        paper_path = PAPER_FIG_DIR / f"suppfig_s2_human_factor1_deep.{ext}"
         fig.savefig(paper_path, dpi=300 if ext == "png" else None, bbox_inches="tight")
         print(f"Wrote {paper_path}")
 

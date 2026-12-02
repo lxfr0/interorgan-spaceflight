@@ -1,0 +1,471 @@
+{
+  "wording_note": "RV/one-directional permutation P values elsewhere in this project are upper-tail estimators, not two-sided, since the relevant statistics are nonnegative by construction; ordinary Pearson-r permutation P values here (steps 1/2/4, full-union reference) are genuinely two-sided (|r| compared against |null r|).",
+  "methodology_correction": "Reference/Step1/Step2/Step3 now use GENUINE Freedman-Lane (reduced-model reconstruction + full-model refit per permutation, signed t-statistic as the test statistic) rather than the earlier shortcut of permuting two independently-precomputed residual vectors against each other directly -- that shortcut is anti-conservative and understated P at small n. See results/state_matrix/bat_wat_bridge/corrections_2026-07-23.md.",
+  "permutation_scheme": "flight x genotype JOINT stratification (4 cells), correcting the genotype-only stratification used in experiments 37-39.",
+  "full_union_relationship_this_script": {
+    "r": -0.568221497678229,
+    "flight_x_genotype_constrained_permutation_p": 0.008069919300806992
+  },
+  "step1_source_localization": [
+    {
+      "component": "Hypoxia",
+      "r_vs_fixed_WAT_union": -0.5741456898784377,
+      "maxT_corrected_p": 0.022239777602223978
+    },
+    {
+      "component": "Glycolysis",
+      "r_vs_fixed_WAT_union": -0.47602192936797894,
+      "maxT_corrected_p": 0.1024089759102409
+    },
+    {
+      "component": "Cholesterol_Homeostasis",
+      "r_vs_fixed_WAT_union": -0.055944926804737324,
+      "maxT_corrected_p": 0.999680003199968
+    },
+    {
+      "component": "HIF1A_targets",
+      "r_vs_fixed_WAT_union": -0.028314850379891808,
+      "maxT_corrected_p": 1.0
+    },
+    {
+      "component": "SREBF2_targets",
+      "r_vs_fixed_WAT_union": 0.029355960368032386,
+      "maxT_corrected_p": 1.0
+    },
+    {
+      "component": "Cholesterol_Biosynthesis",
+      "r_vs_fixed_WAT_union": 0.0065651860317104795,
+      "maxT_corrected_p": 1.0
+    }
+  ],
+  "step1_survivors": [
+    "Hypoxia"
+  ],
+  "step2_target_localization": [
+    {
+      "component": "NFKB1_RELA_targets",
+      "r_vs_fixed_Liver_union": -0.6197697949324862,
+      "maxT_corrected_p": 0.011699883001169989
+    },
+    {
+      "component": "TNFa_NFkB_Hallmark",
+      "r_vs_fixed_Liver_union": -0.5288176657930705,
+      "maxT_corrected_p": 0.06618933810661894
+    },
+    {
+      "component": "Interferon_Alpha_Response",
+      "r_vs_fixed_Liver_union": -0.5251573984719412,
+      "maxT_corrected_p": 0.07026929730702693
+    },
+    {
+      "component": "Interferon_Gamma_Response",
+      "r_vs_fixed_Liver_union": -0.519190426397818,
+      "maxT_corrected_p": 0.07727922720772792
+    },
+    {
+      "component": "STAT1_targets",
+      "r_vs_fixed_Liver_union": -0.40915437410675737,
+      "maxT_corrected_p": 0.2806771932280677
+    },
+    {
+      "component": "STAT2_IRF9_targets",
+      "r_vs_fixed_Liver_union": -0.40499067735595357,
+      "maxT_corrected_p": 0.29039709602903974
+    }
+  ],
+  "step2_survivors": [
+    "NFKB1_RELA_targets"
+  ],
+  "step3_all_36_pairs_maxT_corrected": [
+    {
+      "liver_component": "Hypoxia",
+      "wat_component": "NFKB1_RELA_targets",
+      "r": -0.642170167207793,
+      "all36_maxT_corrected_p": 0.03287967120328797,
+      "mc_se": 0.0005639024598709572,
+      "mc_ci_lo": 0.03177442238194089,
+      "mc_ci_hi": 0.033984920024635046
+    },
+    {
+      "liver_component": "Hypoxia",
+      "wat_component": "TNFa_NFkB_Hallmark",
+      "r": -0.5906988263698747,
+      "all36_maxT_corrected_p": 0.08503914960850391,
+      "mc_se": 0.0008820855550476178,
+      "mc_ci_lo": 0.08331026192061058,
+      "mc_ci_hi": 0.08676803729639723
+    },
+    {
+      "liver_component": "Glycolysis",
+      "wat_component": "NFKB1_RELA_targets",
+      "r": -0.5726415661025738,
+      "all36_maxT_corrected_p": 0.11287887121128788,
+      "mc_se": 0.0010006859229815986,
+      "mc_ci_lo": 0.11091752680224395,
+      "mc_ci_hi": 0.11484021562033181
+    },
+    {
+      "liver_component": "Hypoxia",
+      "wat_component": "STAT2_IRF9_targets",
+      "r": -0.5368521761129785,
+      "all36_maxT_corrected_p": 0.1858681413185868,
+      "mc_se": 0.0012301267225833306,
+      "mc_ci_lo": 0.18345709294232349,
+      "mc_ci_hi": 0.18827918969485014
+    },
+    {
+      "liver_component": "Glycolysis",
+      "wat_component": "TNFa_NFkB_Hallmark",
+      "r": -0.4952975025605675,
+      "all36_maxT_corrected_p": 0.3073069269307307,
+      "mc_se": 0.0014590043851583218,
+      "mc_ci_lo": 0.30444727833582036,
+      "mc_ci_hi": 0.31016657552564103
+    },
+    {
+      "liver_component": "Glycolysis",
+      "wat_component": "STAT2_IRF9_targets",
+      "r": -0.4030445686264623,
+      "all36_maxT_corrected_p": 0.6605933940660593,
+      "mc_se": 0.0014973635556615615,
+      "mc_ci_lo": 0.6576585614969627,
+      "mc_ci_hi": 0.663528226635156
+    },
+    {
+      "liver_component": "Hypoxia",
+      "wat_component": "STAT1_targets",
+      "r": -0.3657383571955172,
+      "all36_maxT_corrected_p": 0.7964320356796432,
+      "mc_se": 0.0012732951277014404,
+      "mc_ci_lo": 0.7939363772293483,
+      "mc_ci_hi": 0.798927694129938
+    },
+    {
+      "liver_component": "Cholesterol_Homeostasis",
+      "wat_component": "Interferon_Alpha_Response",
+      "r": -0.3540721506155607,
+      "all36_maxT_corrected_p": 0.8319716802831971,
+      "mc_se": 0.0011823485251394815,
+      "mc_ci_lo": 0.8296542771739237,
+      "mc_ci_hi": 0.8342890833924705
+    },
+    {
+      "liver_component": "Hypoxia",
+      "wat_component": "Interferon_Gamma_Response",
+      "r": -0.34725855463697974,
+      "all36_maxT_corrected_p": 0.8510014899851002,
+      "mc_se": 0.001126045976096179,
+      "mc_ci_lo": 0.8487944398719517,
+      "mc_ci_hi": 0.8532085400982486
+    },
+    {
+      "liver_component": "Hypoxia",
+      "wat_component": "Interferon_Alpha_Response",
+      "r": -0.3467801980118721,
+      "all36_maxT_corrected_p": 0.8524914750852491,
+      "mc_se": 0.0011213820044580043,
+      "mc_ci_lo": 0.8502935663565114,
+      "mc_ci_hi": 0.8546893838139868
+    },
+    {
+      "liver_component": "SREBF2_targets",
+      "wat_component": "STAT2_IRF9_targets",
+      "r": 0.3431225656535414,
+      "all36_maxT_corrected_p": 0.8623613763862361,
+      "mc_se": 0.001089468828849511,
+      "mc_ci_lo": 0.860226017481691,
+      "mc_ci_hi": 0.8644967352907812
+    },
+    {
+      "liver_component": "Glycolysis",
+      "wat_component": "Interferon_Gamma_Response",
+      "r": -0.30923748007652313,
+      "all36_maxT_corrected_p": 0.9336206637933621,
+      "mc_se": 0.000787230080290407,
+      "mc_ci_lo": 0.9320776928359928,
+      "mc_ci_hi": 0.9351636347507313
+    },
+    {
+      "liver_component": "Glycolysis",
+      "wat_component": "STAT1_targets",
+      "r": -0.28813696263046273,
+      "all36_maxT_corrected_p": 0.961560384396156,
+      "mc_se": 0.0006079639097518267,
+      "mc_ci_lo": 0.9603687751330424,
+      "mc_ci_hi": 0.9627519936592696
+    },
+    {
+      "liver_component": "Glycolysis",
+      "wat_component": "Interferon_Alpha_Response",
+      "r": -0.28368752551969206,
+      "all36_maxT_corrected_p": 0.966030339696603,
+      "mc_se": 0.000572850089310186,
+      "mc_ci_lo": 0.964907553521555,
+      "mc_ci_hi": 0.967153125871651
+    },
+    {
+      "liver_component": "Cholesterol_Homeostasis",
+      "wat_component": "Interferon_Gamma_Response",
+      "r": -0.2809007255898172,
+      "all36_maxT_corrected_p": 0.968430315696843,
+      "mc_se": 0.000552928922522199,
+      "mc_ci_lo": 0.9673465750086995,
+      "mc_ci_hi": 0.9695140563849866
+    },
+    {
+      "liver_component": "Cholesterol_Biosynthesis",
+      "wat_component": "Interferon_Alpha_Response",
+      "r": -0.27617296713543554,
+      "all36_maxT_corrected_p": 0.972720272797272,
+      "mc_se": 0.0005151266221665574,
+      "mc_ci_lo": 0.9717106246178255,
+      "mc_ci_hi": 0.9737299209767185
+    },
+    {
+      "liver_component": "Cholesterol_Biosynthesis",
+      "wat_component": "STAT2_IRF9_targets",
+      "r": 0.25684422152933944,
+      "all36_maxT_corrected_p": 0.985740142598574,
+      "mc_se": 0.0003749201764151536,
+      "mc_ci_lo": 0.9850052990528003,
+      "mc_ci_hi": 0.9864749861443477
+    },
+    {
+      "liver_component": "HIF1A_targets",
+      "wat_component": "STAT2_IRF9_targets",
+      "r": -0.24198249747475747,
+      "all36_maxT_corrected_p": 0.992030079699203,
+      "mc_se": 0.00028118322622795196,
+      "mc_ci_lo": 0.9914789605757962,
+      "mc_ci_hi": 0.9925811988226098
+    },
+    {
+      "liver_component": "HIF1A_targets",
+      "wat_component": "Interferon_Alpha_Response",
+      "r": 0.22504708416834723,
+      "all36_maxT_corrected_p": 0.996060039399606,
+      "mc_se": 0.0001981019260598285,
+      "mc_ci_lo": 0.9956717596245287,
+      "mc_ci_hi": 0.9964483191746832
+    },
+    {
+      "liver_component": "Cholesterol_Homeostasis",
+      "wat_component": "STAT2_IRF9_targets",
+      "r": 0.22083507058407767,
+      "all36_maxT_corrected_p": 0.99670003299967,
+      "mc_se": 0.00018135813238249633,
+      "mc_ci_lo": 0.9963445710602004,
+      "mc_ci_hi": 0.9970554949391397
+    },
+    {
+      "liver_component": "SREBF2_targets",
+      "wat_component": "Interferon_Alpha_Response",
+      "r": -0.20801869969934342,
+      "all36_maxT_corrected_p": 0.998370016299837,
+      "mc_se": 0.00012756672188702614,
+      "mc_ci_lo": 0.9981199855249384,
+      "mc_ci_hi": 0.9986200470747356
+    },
+    {
+      "liver_component": "Cholesterol_Biosynthesis",
+      "wat_component": "Interferon_Gamma_Response",
+      "r": -0.18719377141351723,
+      "all36_maxT_corrected_p": 0.999540004599954,
+      "mc_se": 6.780735979803218e-05,
+      "mc_ci_lo": 0.9994071021747498,
+      "mc_ci_hi": 0.9996729070251581
+    },
+    {
+      "liver_component": "HIF1A_targets",
+      "wat_component": "Interferon_Gamma_Response",
+      "r": 0.18127937090704294,
+      "all36_maxT_corrected_p": 0.999760002399976,
+      "mc_se": 4.898367086856649e-05,
+      "mc_ci_lo": 0.9996639944050736,
+      "mc_ci_hi": 0.9998560103948784
+    },
+    {
+      "liver_component": "HIF1A_targets",
+      "wat_component": "TNFa_NFkB_Hallmark",
+      "r": -0.1197125210962064,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "SREBF2_targets",
+      "wat_component": "TNFa_NFkB_Hallmark",
+      "r": 0.1381230694682347,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "SREBF2_targets",
+      "wat_component": "NFKB1_RELA_targets",
+      "r": 0.06224944634244356,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "SREBF2_targets",
+      "wat_component": "Interferon_Gamma_Response",
+      "r": -0.12120480008847402,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "SREBF2_targets",
+      "wat_component": "STAT1_targets",
+      "r": 0.008364776808083688,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "Cholesterol_Homeostasis",
+      "wat_component": "STAT1_targets",
+      "r": -0.12281039961427305,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "Cholesterol_Homeostasis",
+      "wat_component": "NFKB1_RELA_targets",
+      "r": 0.03006814179694641,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "HIF1A_targets",
+      "wat_component": "NFKB1_RELA_targets",
+      "r": -0.0448570264066066,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "HIF1A_targets",
+      "wat_component": "STAT1_targets",
+      "r": 0.062939643351884,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "Cholesterol_Biosynthesis",
+      "wat_component": "STAT1_targets",
+      "r": -0.06441594302032795,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "Cholesterol_Homeostasis",
+      "wat_component": "TNFa_NFkB_Hallmark",
+      "r": 0.010369622978854508,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "Cholesterol_Biosynthesis",
+      "wat_component": "NFKB1_RELA_targets",
+      "r": 0.10011354038406012,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    },
+    {
+      "liver_component": "Cholesterol_Biosynthesis",
+      "wat_component": "TNFa_NFkB_Hallmark",
+      "r": 0.06506408438248955,
+      "all36_maxT_corrected_p": 1.0,
+      "mc_se": 0.0,
+      "mc_ci_lo": 1.0,
+      "mc_ci_hi": 1.0
+    }
+  ],
+  "step3_survivors": [
+    "Hypoxia x NFKB1_RELA_targets"
+  ],
+  "step4_leave_one_component_out": [
+    {
+      "dropped_component": "HIF1A_targets",
+      "n_genes_in_reduced_union": 358,
+      "r_full_union": -0.5682214976782287,
+      "r_reduced_union": -0.5570901249998778,
+      "delta_r_full_minus_reduced": -0.01113137267835096,
+      "delta_r_bootstrap_ci_lo": -0.040827292959165484,
+      "delta_r_bootstrap_ci_hi": 0.01285745516007909,
+      "n_bootstraps": 10000
+    },
+    {
+      "dropped_component": "Hypoxia",
+      "n_genes_in_reduced_union": 275,
+      "r_full_union": -0.5682214976782287,
+      "r_reduced_union": -0.4054251793094508,
+      "delta_r_full_minus_reduced": -0.1627963183687779,
+      "delta_r_bootstrap_ci_lo": -0.3471976275600685,
+      "delta_r_bootstrap_ci_hi": 0.003755827468293617,
+      "n_bootstraps": 10000
+    },
+    {
+      "dropped_component": "Glycolysis",
+      "n_genes_in_reduced_union": 243,
+      "r_full_union": -0.5682214976782287,
+      "r_reduced_union": -0.5940419821556485,
+      "delta_r_full_minus_reduced": 0.025820484477419803,
+      "delta_r_bootstrap_ci_lo": -0.08189264892125252,
+      "delta_r_bootstrap_ci_hi": 0.12431383108097395,
+      "n_bootstraps": 10000
+    },
+    {
+      "dropped_component": "SREBF2_targets",
+      "n_genes_in_reduced_union": 364,
+      "r_full_union": -0.5682214976782287,
+      "r_reduced_union": -0.5709050988357243,
+      "delta_r_full_minus_reduced": 0.002683601157495552,
+      "delta_r_bootstrap_ci_lo": -0.006598176503622526,
+      "delta_r_bootstrap_ci_hi": 0.01697919700945404,
+      "n_bootstraps": 10000
+    },
+    {
+      "dropped_component": "Cholesterol_Homeostasis",
+      "n_genes_in_reduced_union": 325,
+      "r_full_union": -0.5682214976782287,
+      "r_reduced_union": -0.5766825860582276,
+      "delta_r_full_minus_reduced": 0.008461088379998927,
+      "delta_r_bootstrap_ci_lo": -0.05320582110433349,
+      "delta_r_bootstrap_ci_hi": 0.09183485614339496,
+      "n_bootstraps": 10000
+    },
+    {
+      "dropped_component": "Cholesterol_Biosynthesis",
+      "n_genes_in_reduced_union": 359,
+      "r_full_union": -0.5682214976782287,
+      "r_reduced_union": -0.576320274524739,
+      "delta_r_full_minus_reduced": 0.00809877684651028,
+      "delta_r_bootstrap_ci_lo": -0.0024827497522473875,
+      "delta_r_bootstrap_ci_hi": 0.024562773107494,
+      "n_bootstraps": 10000
+    }
+  ],
+  "manuscript_handling": "NOT added to any manuscript file. Awaiting Dr. Blaber's review of design and result."
+}

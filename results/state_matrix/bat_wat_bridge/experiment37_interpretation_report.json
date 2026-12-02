@@ -1,0 +1,166 @@
+{
+  "scope_statement": "This is an exploratory animal-level prediction analysis. It is NOT evidence that Factor 1 drives Factor 2, and it cannot distinguish BAT-to-WAT influence, WAT-to-BAT influence, bidirectional communication, or a shared upstream response affecting both tissues -- all tissues were collected at one endpoint.",
+  "gene_set_audit": {
+    "predictor_component_sizes": {
+      "HIF1A_targets": 21,
+      "Hypoxia": 200,
+      "Glycolysis": 200,
+      "SREBF2_targets": 12,
+      "Cholesterol_Homeostasis": 74,
+      "Cholesterol_Biosynthesis": 26
+    },
+    "outcome_component_sizes": {
+      "STAT1_targets": 34,
+      "STAT2_targets": 11,
+      "IRF9_targets": 8,
+      "Interferon_Alpha_Response": 97,
+      "Interferon_Gamma_Response": 200,
+      "NFkB_related_inflammation": 386
+    },
+    "predictor_union_size": 432,
+    "outcome_union_size": 586,
+    "overlap_count": 62,
+    "overlap_genes": [
+      "ACKR3",
+      "ADORA2B",
+      "ATF3",
+      "B4GALT1",
+      "BACE1",
+      "BCL2",
+      "BHLHE40",
+      "BTG1",
+      "CCN1",
+      "CD44",
+      "CDKN1A",
+      "CDKN1B",
+      "CTNNB1",
+      "CXCR4",
+      "DUSP1",
+      "EFNA1",
+      "EGFR",
+      "ELF3",
+      "F3",
+      "FBP1",
+      "FOS",
+      "FOSL2",
+      "GLRX",
+      "HMGCR",
+      "HMOX1",
+      "IER3",
+      "IL6",
+      "IRS2",
+      "ISG20",
+      "JAG1",
+      "JUN",
+      "KLF6",
+      "LDLR",
+      "MAFF",
+      "MET",
+      "MT1",
+      "MT2A",
+      "NFIL3",
+      "PCK1",
+      "PFKFB3",
+      "PFKP",
+      "PGF",
+      "PIM1",
+      "PLAUR",
+      "PLIN2",
+      "PLSCR1",
+      "PNRC1",
+      "PPARG",
+      "PPARGC1A",
+      "PPP1R15A",
+      "PTGS2",
+      "RBCK1",
+      "SCARB1",
+      "SDC4",
+      "SERPINE1",
+      "SLC2A1",
+      "SLC2A3",
+      "SOX9",
+      "TIPARP",
+      "TNFAIP3",
+      "VEGFA",
+      "ZFP36"
+    ],
+    "predictor_final_size": 370,
+    "outcome_final_size": 524,
+    "predictor_final_hash": "af793f3c1fe555d9006de257fd1482d0bd3b4406cbb554dc755c0992e9a980fe",
+    "outcome_final_hash": "16f49219d00a3c6ad48e7aefb458379da05c151e6d1fc34a1f1c38f719930b89"
+  },
+  "detected_gene_counts": {
+    "predictor_in_BAT": 354,
+    "outcome_in_WAT": 498
+  },
+  "n_mice": 24,
+  "primary_result": {
+    "standardized_beta": -0.10933017971586888,
+    "partial_correlation": -0.09985242753999153,
+    "freedman_lane_permutation_p_two_sided": 0.6096390360963904,
+    "n_permutations": 10000,
+    "bootstrap_95pct_ci": [
+      -0.6110601106139798,
+      0.24395225536612078
+    ],
+    "n_bootstraps": 10000
+  },
+  "diagnostics": {
+    "unadjusted_correlation": {
+      "r": 0.028473536167314194,
+      "p": 0.8949280838313274
+    },
+    "within_group_correlation": {
+      "Space Flight": {
+        "n": 12,
+        "r": -0.009031943902200376,
+        "p": 0.9777753679677198,
+        "ci_lo": -0.5799275371389628,
+        "ci_hi": 0.5678129013082974
+      },
+      "Ground control": {
+        "n": 12,
+        "r": -0.052982346350890934,
+        "p": 0.8701005404222684,
+        "ci_lo": -0.6083850106948451,
+        "ci_hi": 0.5372554101576794
+      }
+    },
+    "lomo": {
+      "beta_min": -0.25959995714156564,
+      "beta_max": 0.02634626361634354,
+      "fraction_same_sign": 0.9583333333333334
+    },
+    "without_qc_pc1": {
+      "beta": -0.0205961663998733,
+      "asymptotic_p": 0.9269965870744157
+    },
+    "alternative_rank_scoring": {
+      "beta": -0.07835524789357397,
+      "asymptotic_p": 0.7744335215533389
+    },
+    "genotype_specific_correlation": {
+      "Nrf2KO": {
+        "n": 12,
+        "r": 0.012385684523959163,
+        "p": 0.969525838098581
+      },
+      "Wild Type": {
+        "n": 12,
+        "r": 0.05011192809938322,
+        "p": 0.8770896617323773
+      }
+    }
+  },
+  "matched_null_control": {
+    "n_reps": 300,
+    "p_value": 0.6677740863787376,
+    "null_beta_abs_mean": 0.18613239640007578
+  },
+  "interpretation_rules": {
+    "if_supported": "The BAT metabolic score predicts the WAT inflammatory score beyond flight, genotype, and the prespecified QC summary.",
+    "must_not_say": "Factor 1 drives Factor 2.",
+    "if_null": "OSD-457 does not provide detectable animal-level evidence for this specific BAT-to-WAT relationship. This does not rule out a metabolic-to-inflammatory connection mediated by another tissue, timepoint, secreted signal, or neural/endocrine mechanism."
+  },
+  "manuscript_handling": "NOT added to any manuscript file. Awaiting Dr. Blaber's review of design and result."
+}

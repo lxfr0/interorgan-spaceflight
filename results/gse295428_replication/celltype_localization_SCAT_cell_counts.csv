@@ -1,0 +1,8 @@
+tissue,animal_id,n_qc_pass,n_adipocyte,n_macrophage_monocyte,n_lymphoid,n_unclassified
+SCAT,control_mouse2,760,476,98,99,87
+SCAT,control_mouse3,2972,823,280,314,1555
+SCAT,control_mouse4,2781,557,190,347,1687
+SCAT,spaceflight_mouse1,8297,4033,1679,324,2261
+SCAT,spaceflight_mouse2,10024,6873,1244,323,1584
+SCAT,spaceflight_mouse3,6680,5145,315,168,1052
+SCAT,spaceflight_mouse4,6463,4498,782,215,968

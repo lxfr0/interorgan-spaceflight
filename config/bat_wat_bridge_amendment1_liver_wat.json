@@ -1,0 +1,24 @@
+{
+  "amendment_number": 1,
+  "date": "2026-07-23",
+  "amends": "config/bat_wat_bridge_spec.json",
+  "written_before": "any Liver score, correlation, or model fit was computed",
+  "status": "LOCKED, EXPLORATORY -- previously named secondary test, NOT confirmatory replication of the BAT->WAT result",
+
+  "why_this_is_not_post_hoc": "The original frozen spec (config/bat_wat_bridge_spec.json, 'primary_comparison') explicitly named Liver -> WAT as the secondary candidate before the BAT -> WAT result was known: 'Liver -> WAT is explicitly named as a secondary candidate, not tested here, to avoid a post-hoc multi-tissue-pair search at n=24.' Running it now executes a previously-locked plan; it is not a new comparison chosen after seeing the BAT result.",
+
+  "how_this_run_differs_from_the_original": "Identical pipeline to state_experiment37_bat_wat_bridge.py (same predictor gene-set construction, same outcome gene-set construction, same overlap-audit method, same ssGSEA scoring, same Freedman-Lane genotype-stratified permutation, same stratified bootstrap, same LOMO, same matched-null control), with only the predictor source tissue changed from brown adipose tissue to Liver. The predictor_final and outcome_final gene sets and hashes are reused unchanged from the original run -- reproduced and asserted identical here, not silently redefined.",
+
+  "qc_pc1_paired_construction": "A new paired QC-PC1 is built for this comparison from Liver + white adipose tissue's own core QC variables (same method as the original BAT+WAT paired QC-PC1: per-tissue z-scoring, column-prefixed concatenation, PCA to PC1), since the paired QC summary is specific to the tissue pair being compared.",
+
+  "multiplicity_correction": {
+    "family": "The two source-tissue tests of the single locked primary comparison (BAT -> WAT, Liver -> WAT), both predicting the same WAT inflammatory outcome",
+    "method": "Holm step-down correction across the two Freedman-Lane permutation P values",
+    "bat_p_from_original_run": 0.60964,
+    "note": "Liver's P value is added to this family once computed; the corrected pair is reported together, not the raw Liver P alone."
+  },
+
+  "interpretation_rules": "Identical to the original spec's interpretation_rules. A supported result would read 'the Liver metabolic score predicts the WAT inflammatory score beyond flight, genotype, and the prespecified QC summary' -- not 'Factor 1 drives Factor 2', and this is a previously-named secondary exploratory test, not a confirmatory replication of anything.",
+
+  "manuscript_handling": "Identical to the original spec: do not add this analysis, or any number from it, to any manuscript file until Dr. Blaber has reviewed the design and result."
+}

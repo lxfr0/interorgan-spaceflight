@@ -1,0 +1,242 @@
+{
+  "spec": "config/gse295428_liver_wat_freeze_spec.json",
+  "predictor_gene_count": 200,
+  "outcome_gene_count": 232,
+  "liver_n_animals": 7,
+  "primary_depot": "SCAT",
+  "secondary_depots": [
+    "GAT",
+    "MAT"
+  ],
+  "results_by_depot": {
+    "SCAT": {
+      "depot": "SCAT",
+      "n_animals": 7,
+      "common_animals": [
+        "control_mouse2",
+        "control_mouse3",
+        "control_mouse4",
+        "spaceflight_mouse1",
+        "spaceflight_mouse2",
+        "spaceflight_mouse3",
+        "spaceflight_mouse4"
+      ],
+      "unrestricted_exact_permutation": {
+        "observed_t": -0.6028044334890073,
+        "observed_r": -0.39211213769730463,
+        "n_total_exact_arrangements": 5040,
+        "one_sided_p_negative": 0.30396825396825394,
+        "two_sided_p": 0.5928571428571429,
+        "smallest_achievable_one_sided_p": 0.0001984126984126984
+      },
+      "age_stratified_exact_permutation": {
+        "observed_t": -0.6028044334890073,
+        "observed_r": -0.39211213769730463,
+        "n_total_exact_arrangements": 144,
+        "one_sided_p_negative": 0.19444444444444445,
+        "two_sided_p": 0.4305555555555556,
+        "smallest_achievable_one_sided_p": 0.006944444444444444
+      },
+      "leave_one_animal_out": {
+        "per_animal": [
+          {
+            "held_out_animal": "control_mouse2",
+            "r": -0.16731958491977567
+          },
+          {
+            "held_out_animal": "control_mouse3",
+            "r": -0.13125335429168056
+          },
+          {
+            "held_out_animal": "control_mouse4",
+            "r": -0.42607990236718374
+          },
+          {
+            "held_out_animal": "spaceflight_mouse1",
+            "r": -0.42907988072821174
+          },
+          {
+            "held_out_animal": "spaceflight_mouse2",
+            "r": -0.7526412452274157
+          },
+          {
+            "held_out_animal": "spaceflight_mouse3",
+            "r": 0.8883616448304139
+          },
+          {
+            "held_out_animal": "spaceflight_mouse4",
+            "r": -0.9939945144051267
+          }
+        ],
+        "r_range": [
+          -0.9939945144051267,
+          0.8883616448304139
+        ],
+        "fraction_same_sign_as_full": 0.8571428571428571
+      },
+      "pc1_residualized_sensitivity": {
+        "observed_t": 0.25917911409348027,
+        "observed_r": 0.18026503768541027,
+        "n_total_exact_arrangements": 5040,
+        "one_sided_p_negative": 0.5984126984126984,
+        "two_sided_p": 0.7984126984126985,
+        "smallest_achievable_one_sided_p": 0.0001984126984126984,
+        "n_animals": 7
+      }
+    },
+    "GAT": {
+      "depot": "GAT",
+      "n_animals": 7,
+      "common_animals": [
+        "control_mouse2",
+        "control_mouse3",
+        "control_mouse4",
+        "spaceflight_mouse1",
+        "spaceflight_mouse2",
+        "spaceflight_mouse3",
+        "spaceflight_mouse4"
+      ],
+      "unrestricted_exact_permutation": {
+        "observed_t": -1.2195630353616367,
+        "observed_r": -0.6530666115073902,
+        "n_total_exact_arrangements": 5040,
+        "one_sided_p_negative": 0.19186507936507938,
+        "two_sided_p": 0.3611111111111111,
+        "smallest_achievable_one_sided_p": 0.0001984126984126984
+      },
+      "age_stratified_exact_permutation": {
+        "observed_t": -1.2195630353616367,
+        "observed_r": -0.6530666115073902,
+        "n_total_exact_arrangements": 144,
+        "one_sided_p_negative": 0.1597222222222222,
+        "two_sided_p": 0.3263888888888889,
+        "smallest_achievable_one_sided_p": 0.006944444444444444
+      },
+      "leave_one_animal_out": {
+        "per_animal": [
+          {
+            "held_out_animal": "control_mouse2",
+            "r": -0.8326016317894755
+          },
+          {
+            "held_out_animal": "control_mouse3",
+            "r": -0.24457575431775683
+          },
+          {
+            "held_out_animal": "control_mouse4",
+            "r": -0.9843975830274451
+          },
+          {
+            "held_out_animal": "spaceflight_mouse1",
+            "r": -0.9517735736048665
+          },
+          {
+            "held_out_animal": "spaceflight_mouse2",
+            "r": -0.6792903460752425
+          },
+          {
+            "held_out_animal": "spaceflight_mouse3",
+            "r": -0.08629874041026195
+          },
+          {
+            "held_out_animal": "spaceflight_mouse4",
+            "r": -0.19198375033651247
+          }
+        ],
+        "r_range": [
+          -0.9843975830274451,
+          -0.08629874041026195
+        ],
+        "fraction_same_sign_as_full": 1.0
+      },
+      "pc1_residualized_sensitivity": {
+        "observed_t": -4.782187284124689,
+        "observed_r": -0.9589471367956368,
+        "n_total_exact_arrangements": 5040,
+        "one_sided_p_negative": 0.019642857142857142,
+        "two_sided_p": 0.046825396825396826,
+        "smallest_achievable_one_sided_p": 0.0001984126984126984,
+        "n_animals": 7
+      },
+      "holm_adjusted_secondary_p": 0.38373015873015875
+    },
+    "MAT": {
+      "depot": "MAT",
+      "n_animals": 7,
+      "common_animals": [
+        "control_mouse2",
+        "control_mouse3",
+        "control_mouse4",
+        "spaceflight_mouse1",
+        "spaceflight_mouse2",
+        "spaceflight_mouse3",
+        "spaceflight_mouse4"
+      ],
+      "unrestricted_exact_permutation": {
+        "observed_t": -0.26674596622093,
+        "observed_r": -0.1853496313220495,
+        "n_total_exact_arrangements": 5040,
+        "one_sided_p_negative": 0.40496031746031746,
+        "two_sided_p": 0.8180555555555555,
+        "smallest_achievable_one_sided_p": 0.0001984126984126984
+      },
+      "age_stratified_exact_permutation": {
+        "observed_t": -0.26674596622093,
+        "observed_r": -0.1853496313220495,
+        "n_total_exact_arrangements": 144,
+        "one_sided_p_negative": 0.4027777777777778,
+        "two_sided_p": 0.8194444444444444,
+        "smallest_achievable_one_sided_p": 0.006944444444444444
+      },
+      "leave_one_animal_out": {
+        "per_animal": [
+          {
+            "held_out_animal": "control_mouse2",
+            "r": -0.4194260697631313
+          },
+          {
+            "held_out_animal": "control_mouse3",
+            "r": -0.5194955480888422
+          },
+          {
+            "held_out_animal": "control_mouse4",
+            "r": 0.036518645863857765
+          },
+          {
+            "held_out_animal": "spaceflight_mouse1",
+            "r": -0.7339565415524891
+          },
+          {
+            "held_out_animal": "spaceflight_mouse2",
+            "r": 0.3409299969385998
+          },
+          {
+            "held_out_animal": "spaceflight_mouse3",
+            "r": 0.15550893783503142
+          },
+          {
+            "held_out_animal": "spaceflight_mouse4",
+            "r": 0.9058221987405527
+          }
+        ],
+        "r_range": [
+          -0.7339565415524891,
+          0.9058221987405527
+        ],
+        "fraction_same_sign_as_full": 0.42857142857142855
+      },
+      "pc1_residualized_sensitivity": {
+        "observed_t": 0.8560290702713818,
+        "observed_r": 0.5178282261809739,
+        "n_total_exact_arrangements": 5040,
+        "one_sided_p_negative": 0.7672619047619048,
+        "two_sided_p": 0.476984126984127,
+        "smallest_achievable_one_sided_p": 0.0001984126984126984,
+        "n_animals": 7
+      },
+      "holm_adjusted_secondary_p": 0.40496031746031746
+    }
+  },
+  "interpretation": "A reproduced negative correlation here would support a genuine cross-mission signal, not causality, and not that 'Factor 1 drives Factor 2' -- it would mean the specific Liver-hypoxia/WAT-NFKB1-RELA pairing generalizes beyond OSD-457. A null result here means GSE295428 does not provide cross-mission support for this specific pairing; it does not invalidate the OSD-457 finding, which stands on its own robustness battery.",
+  "manuscript_handling": "NOT added to any manuscript file pending review."
+}

@@ -36,26 +36,33 @@ def sheet_fig2() -> pd.DataFrame:
     return df.reset_index().rename(columns={"index": "mouse"})[["mouse", "genotype", "flight", "Factor1", "Factor2"]]
 
 
-def sheet_fig5() -> dict[str, pd.DataFrame]:
+def sheet_fig4() -> dict[str, pd.DataFrame]:
     return {
-        "Fig5_per_celltype_mean": pd.read_csv(SCRNA_DIR / "factor_module_scores_by_celltype.csv"),
-        "Fig5_per_mouse_scores": pd.read_csv(SCRNA_DIR / "factor_module_mouse_level_scores.csv"),
-        "Fig5_mouse_level_test": pd.read_csv(SCRNA_DIR / "factor_module_mouse_level_permutation_test.csv"),
+        "Fig4_per_celltype_mean": pd.read_csv(SCRNA_DIR / "factor_module_scores_by_celltype.csv"),
+        "Fig4_per_mouse_scores": pd.read_csv(SCRNA_DIR / "factor_module_mouse_level_scores.csv"),
+        "Fig4_mouse_level_test": pd.read_csv(SCRNA_DIR / "factor_module_mouse_level_permutation_test.csv"),
     }
 
 
-def sheet_fig6bat() -> dict[str, pd.DataFrame]:
+def sheet_fig5bat() -> dict[str, pd.DataFrame]:
     return {
-        "Fig6BAT_per_mouse_scores": pd.read_csv(GSE_DIR / "factor1_mouse_scores.csv"),
-        "Fig6BAT_exact_test_stats": pd.read_csv(GSE_DIR / "primary_exact_test.csv"),
+        "Fig5BAT_per_mouse_scores": pd.read_csv(GSE_DIR / "factor1_mouse_scores.csv"),
+        "Fig5BAT_exact_test_stats": pd.read_csv(GSE_DIR / "primary_exact_test.csv"),
     }
 
 
 def sheet_fig6expanded() -> pd.DataFrame:
-    primary = pd.read_csv(GSE_DIR / "primary_exact_test.csv")
     expanded = pd.read_csv(GSE_DIR / "expanded_tissue_projection_results.csv")
-    expanded = expanded[expanded["factor"] == "Factor1"]
-    return pd.concat([primary, expanded], ignore_index=True)
+    expanded = expanded[expanded["factor"] == "Factor1"].copy()
+    expanded["q_bh_note"] = expanded.apply(
+        lambda row: (
+            "Not calculated: outside the nine-test BH family (incomplete n=7)"
+            if pd.isna(row["q_bh_complete_family"])
+            else "Included in the nine-test BH family"
+        ),
+        axis=1,
+    )
+    return expanded
 
 
 def sheet_supp_fig_s3(supp_s3_data: dict) -> dict[str, pd.DataFrame]:
@@ -110,10 +117,10 @@ def main():
         for name, df in sheet_fig3_structure(fig3_data).items():
             df.to_excel(writer, sheet_name=name, index=False)
 
-        for name, df in sheet_fig5().items():
+        for name, df in sheet_fig4().items():
             df.to_excel(writer, sheet_name=name, index=False)
 
-        for name, df in sheet_fig6bat().items():
+        for name, df in sheet_fig5bat().items():
             df.to_excel(writer, sheet_name=name, index=False)
 
         sheet_fig6expanded().to_excel(writer, sheet_name="Fig6_expanded_forest", index=False)

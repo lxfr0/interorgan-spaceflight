@@ -1,0 +1,101 @@
+{
+  "analysis_name": "BAT-to-WAT metabolic-inflammatory bridge",
+  "status": "LOCKED, EXPLORATORY -- not causal, not for manuscript inclusion pending Dr. Blaber's review of design and result",
+  "frozen_before": "any BAT/WAT scores, correlations, or model fits were computed",
+  "scope_statement": "This is an exploratory animal-level prediction analysis. A positive result would mean the BAT metabolic score predicts the WAT inflammatory score beyond flight, genotype, and a prespecified QC summary. It is NOT evidence that Factor 1 drives Factor 2, and it cannot distinguish BAT-to-WAT influence, WAT-to-BAT influence, bidirectional communication, or a shared upstream response affecting both tissues -- all tissues were collected at one endpoint, so no temporal ordering is available.",
+
+  "gene_set_construction": {
+    "predictor": {
+      "tissue": "brown adipose tissue",
+      "label": "BAT metabolic score",
+      "components": {
+        "HIF1A_targets": {"source": "TRRUST (Enrichr)", "query": "HIF1A mouse"},
+        "Hypoxia": {"source": "MSigDB_Hallmark_2020 (Enrichr)", "query": "Hypoxia"},
+        "Glycolysis": {"source": "config/secondary_atlas.json", "key": "HALLMARK::Glycolysis"},
+        "SREBF2_targets": {"source": "TRRUST (Enrichr)", "query": "SREBF2 mouse"},
+        "Cholesterol_Homeostasis": {"source": "config/secondary_atlas.json", "key": "HALLMARK::Cholesterol Homeostasis"},
+        "Cholesterol_Biosynthesis": {"source": "config/secondary_atlas.json", "key": "REACTOME::Cholesterol Biosynthesis R-HSA-191273"}
+      }
+    },
+    "outcome": {
+      "tissue": "white adipose tissue",
+      "label": "WAT inflammatory score",
+      "components": {
+        "STAT1_targets": {"source": "TRRUST (Enrichr)", "query": "STAT1 mouse"},
+        "STAT2_targets": {"source": "TRRUST (Enrichr)", "query": "STAT2 human", "note": "no mouse TRRUST entry; ortholog-matched by uppercasing, same convention already used in state_experiment27_more_regulators.py"},
+        "IRF9_targets": {"source": "TRRUST (Enrichr)", "query": "IRF9 human", "note": "same ortholog-matching convention as STAT2"},
+        "Interferon_Alpha_Response": {"source": "config/secondary_atlas.json", "key": "HALLMARK::Interferon Alpha Response"},
+        "Interferon_Gamma_Response": {"source": "config/secondary_atlas.json", "key": "HALLMARK::Interferon Gamma Response"},
+        "NFkB_related_inflammation": {
+          "sources": [
+            {"source": "TRRUST (Enrichr)", "query": "NFKB1 mouse"},
+            {"source": "TRRUST (Enrichr)", "query": "RELA mouse"},
+            {"source": "config/secondary_atlas.json", "key": "HALLMARK::TNF-alpha Signaling via NF-kB"}
+          ],
+          "note": "The instruction named a single item ('NF-kB-related inflammation') where the other outcome rows each named a specific regulator-target or Hallmark-pathway set. Interpreted as the union of both the NFKB1+RELA TRRUST regulon (matching the regulator-style predictor rows) and the Hallmark TNF-alpha-via-NF-kB pathway (matching the pathway-style rows), rather than picking one arbitrarily. Documented here per the instruction to make every construction decision explicit."
+        }
+      }
+    },
+    "overlap_removal": "Union all predictor components into one set, all outcome components into one set, compute the exact intersection, remove the complete intersection from BOTH sets (not just one), and score only the disjoint remainders. Mirrors the exact method already used for the mTORC1-vs-cholesterol gene-overlap correction (state_experiment33_mtorc1_gene_overlap_robustness.py)."
+  },
+
+  "scoring_method": {
+    "primary": "ssGSEA (gseapy), sample_norm_method='rank', min_size=5 -- same as every regulator/program score elsewhere in this project (pipeline/phase2_pathway_scores.py's 'mean_score', discovery/state_experiment14_regulators.py)",
+    "alternative_for_sensitivity_check": "singscore-style mean percentile rank (pipeline/phase2_pathway_scores.py's 'rank_score') -- the project's own established second method, already shown to concord with ssGSEA at r~0.90 elsewhere",
+    "z_scoring": "Both BAT metabolic score and WAT inflammatory score are z-scored within their own tissue before modeling, so larger values represent greater pathway activity for both and the primary regression coefficient is directly a standardized coefficient. No sign ambiguity applies here (unlike MOFA factors): ssGSEA/singscore scores are built directly from expression rank, not an unsupervised factorization, so no post-hoc sign correction is needed."
+  },
+
+  "primary_comparison": {
+    "locked_single_test": "BAT metabolic score -> WAT inflammatory score",
+    "rationale": "BAT is a major Factor 1 tissue contributor and its Factor 1 component showed independent cross-mission concordance (GSE295428); WAT dominates Factor 2. Liver -> WAT is explicitly named as a secondary candidate, not tested here, to avoid a post-hoc multi-tissue-pair search at n=24.",
+    "not_tested_here": "Liver -> WAT and all other tissue pairs are out of scope for this locked run.",
+    "primary_model": "WAT_inflammatory_z ~ BAT_metabolic_z + flight + genotype + QC_PC1_paired (no genotype x flight interaction, no individual raw QC covariates)"
+  },
+
+  "qc_pc1_paired_construction": "Generalizes the project's existing per-tissue QC-PC1 method (discovery/state_experiment6_qc_residualization.py: per-tissue PCA of z-scored core QC variables) to this specific paired comparison: take the usable core QC variables (QC_VARS from pipeline/phase1_qc_audit.py) separately in brown adipose tissue and white adipose tissue, z-score each tissue's variables within that tissue, prefix columns BAT__/WAT__ to avoid name collisions, concatenate into one per-mouse matrix, and take PC1 of that combined matrix as the single paired QC summary term in the model.",
+
+  "inference": {
+    "primary_test": "Freedman-Lane residual permutation on the BAT_metabolic_z coefficient: fit the reduced model (WAT ~ flight + genotype + QC_PC1_paired), permute its residuals, add back to the reduced model's fitted values, refit the full model on the resulting pseudo-outcome, and repeat to build a null distribution of the coefficient.",
+    "permutation_stratification": "genotype-stratified -- residuals are shuffled only within each genotype group (same convention as discovery/state_experiment9_mofa_interpret.py's flight-effect test), preserving genotype structure in every permutation.",
+    "sidedness": "two-sided",
+    "p_value_estimator": "(b+1)/(B+1), same corrected Monte Carlo estimator used throughout this project",
+    "n_permutations": 10000,
+    "bootstrap": {
+      "resampling_unit": "mice, with replacement, stratified by flight x genotype cell (resampling each of the 4 cells from itself, preserving the balanced design)",
+      "n_bootstraps": 10000,
+      "ci_method": "percentile, 95%"
+    }
+  },
+
+  "required_diagnostics": [
+    "unadjusted BAT-WAT Pearson correlation (all 24 mice)",
+    "within-flight and within-ground-control correlations, each with Fisher-z 95% CI (n=12 each; reported as descriptive estimates, not treated as evidence of no relationship if non-significant)",
+    "leave-one-mouse-out: coefficient range and fraction of the 24 refits preserving the observed coefficient's sign",
+    "primary model refit without QC_PC1_paired",
+    "primary model refit using the alternative (singscore-style rank) scoring method",
+    "primary model refit separately within Wild Type mice only and within Nrf2KO mice only, to check whether the result is disproportionately driven by one genotype"
+  ],
+
+  "matched_null_control": {
+    "construction": "For each real gene in the final disjoint predictor set, draw a random replacement gene from the same tissue's (BAT) detected-gene universe, matched on mean-expression decile and, where feasible, within +/-0.10 detection-rate (fraction of samples with nonzero raw counts) of the real gene; likewise for the outcome set from WAT's universe. Real predictor/outcome genes themselves are excluded from the candidate pool. Null predictor and null outcome sets are drawn independently and any accidental overlap between them is redrawn, so they remain mutually non-overlapping like the real sets.",
+    "why_not_uniform_random": "Uniform random genes would not control for expression-level-driven variance in ssGSEA scores, which scales with detection and mean expression -- an unmatched null would be too conservative or too liberal for reasons unrelated to the biological hypothesis being tested.",
+    "estimator": "(b+1)/(B+1), compared against the observed |primary coefficient|",
+    "n_repetitions": "declared at runtime once per-repetition cost is measured, since ssGSEA has real per-call overhead; the actual count used is reported in the output, not silently reduced without notice"
+  },
+
+  "interpretation_rules": {
+    "if_supported": "\"The BAT metabolic score predicts the WAT inflammatory score beyond flight, genotype, and the prespecified QC summary.\"",
+    "must_not_say": "\"Factor 1 drives Factor 2.\"",
+    "even_if_supported_cannot_distinguish": [
+      "BAT metabolism influencing WAT inflammation",
+      "WAT inflammation influencing BAT metabolism",
+      "bidirectional communication",
+      "a shared upstream response affecting both tissues"
+    ],
+    "if_null": "OSD-457 does not provide detectable animal-level evidence for this specific BAT-to-WAT relationship. This does NOT rule out a metabolic-to-inflammatory connection mediated by another tissue, a different timepoint, a secreted signal not captured by these gene sets, or a neural/endocrine mechanism."
+  },
+
+  "organoid_scope_caveat": "Conditioned-medium transfer (as proposed for Dr. Blaber's lab) tests a soluble paracrine mechanism specifically. A negative conditioned-medium result would not exclude contact-dependent, endocrine, vascular, immune-cell-mediated, or neural communication between the two programs.",
+
+  "manuscript_handling": "Do not add this analysis, its result, or any number from it to any manuscript file (main.tex, any interorgan_*_main.tex, results.tex, discussion.tex, supplementary_information.tex, or source_data.xlsx) until Dr. Blaber has reviewed the design and result and a decision is made on whether it belongs in the manuscript or is better presented as a proposed experimental direction."
+}

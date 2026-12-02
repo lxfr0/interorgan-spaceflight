@@ -17,9 +17,9 @@ OSD-574 spatial skin, 10 tests after excluding two duplicate-layer rows,
 see Results) are each treated as one family and Benjamini-Hochberg
 corrected within that family. Neither family's minimum q-value survives
 q<0.05 (OSD-570 min q=0.136; OSD-574 min q=0.078) -- so every row drawn
-from those two batteries is reported as "nominal, not significant after
-correction," never as "significant," regardless of its raw permutation
-p-value. Rows drawn from a source dataset's own already-adjusted
+  from those two batteries is reported as nominal only when its raw
+  permutation p-value is below 0.05 and otherwise as null; no row is called
+  significant after the family-level correction. Rows drawn from a source dataset's own already-adjusted
 differential-expression/GSEA statistics (OSD-570 Seurat FindMarkers
 adjusted p-values, OSD-571 limma/GSEA adjusted p-values or FDR q-values,
 OSD-575 per-analyte Wilcoxon tests each a selected candidate-marker test
@@ -42,7 +42,8 @@ from statsmodels.stats.multitest import multipletests
 
 OUT_DIR = Path("results/human_validation")
 
-PERMUTATION_FAMILY_NOTE = "nominal only -- does not survive BH correction within its own script's test family"
+PERMUTATION_NOMINAL_NOTE = "Nominal only -- raw p<0.05 but does not survive BH correction within its own script's test family"
+PERMUTATION_NULL_NOTE = "Null / not significant after BH correction within its own script's test family"
 
 
 def _verdict_from_corrected_p(q: float, direction_supports_hypothesis: bool | None) -> str:
@@ -90,7 +91,7 @@ def osd570_snrna_rows() -> list[dict]:
             "direction": "down" if r["observed_mean_log2FC"] < r["null_mean_log2FC"] else "up",
             "p_value": f"raw p={r['permutation_p']:.4f}, BH-q (within this 12-test family)={r['q_bh']:.3f}",
             "n": f"{r['n_genes_present']} module genes present",
-            "verdict": PERMUTATION_FAMILY_NOTE,
+            "verdict": PERMUTATION_NOMINAL_NOTE if r["permutation_p"] < 0.05 else PERMUTATION_NULL_NOTE,
         })
     return rows
 
@@ -199,7 +200,7 @@ def osd574_rows() -> list[dict]:
             "direction": "down" if r["observed_mean_log2FC"] < r["null_mean_log2FC"] else "up",
             "p_value": f"raw p={r['permutation_p']:.4f}, BH-q (within this 10-test family, excluding both 'All'=VA duplicates)={r['q_bh']:.3f}",
             "n": f"{r['n_genes_present']} module genes present",
-            "verdict": PERMUTATION_FAMILY_NOTE,
+            "verdict": PERMUTATION_NOMINAL_NOTE if r["permutation_p"] < 0.05 else PERMUTATION_NULL_NOTE,
         })
     return rows
 

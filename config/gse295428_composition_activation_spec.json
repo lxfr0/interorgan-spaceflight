@@ -1,0 +1,50 @@
+{
+  "analysis_name": "GSE295428 composition-vs-activation decomposition of the WAT NFKB1/RELA signal, plus liver cell-type localization of the Hypoxia signal, using Grandke et al.'s published cell-type annotations",
+  "status": "LOCKED, EXPLORATORY -- frozen before Liver.rds is extracted, before any WAT cell-type proportion is computed, and before the expanded all-eligible-types activation family is run. Supersedes nothing already reported in celltype_localization_REAL_ANNOTATIONS_report.json (the 2-category macrophage_monocyte/lymphoid real-annotation activation test) -- this spec extends that design to (a) all eligible cell types rather than 2, (b) a parallel composition (proportion) family, and (c) a new liver-side localization family. All three sub-analyses share the frozen gene sets and covariate scheme already used throughout this investigation thread.",
+
+  "motivation": "The tissue-level (whole-SCAT/whole-GAT) NFKB1_RELA pseudobulk score can shift with liver Hypoxia for two structurally different reasons that a single pseudobulk score cannot distinguish: (1) COMPOSITION -- the relative abundance of a naturally higher- or lower-NFKB1/RELA cell type (e.g. macrophages/monocytes) changes, even if no individual cell's activity changes; (2) ACTIVATION -- the same cell type's own NFKB1/RELA pathway activity changes, independent of its abundance. Per-cell-type pseudobulk NFKB1_RELA score (already computed for macrophage_monocyte/lymphoid in the real-annotation re-run) isolates activation, since it is restricted to cells already identified as that type; per-cell-type PROPORTION of total annotated cells isolates composition. Running both, across the same eligible cell types, is the decomposition.",
+
+  "gene_sets": "Identical, frozen, unchanged from experiment 40 / the crossmission test throughout: Liver predictor = Hallmark Hypoxia (200 genes), WAT outcome = NFKB1_RELA_targets (232 genes). No re-derivation, no gene-set refitting, for any of the three sub-analyses below.",
+
+  "annotation_source": "Grandke et al.'s published CellOntology_Name (Figshare-deposited annotated Seurat objects), read via src/r/inspect_seurat_object.R / src/r/extract_celltype_pseudobulk.R -- not this project's marker-panel classifier.",
+
+  "cell_type_eligibility_rule": {
+    "statement": "A CellOntology_Name category is ELIGIBLE for a given tissue's family if and only if it has >=10 QC-passing (author-annotated, i.e. already the authors' own published cells -- no additional QC filter reapplied) cells in at least 5 of that tissue's animals (8 for SCAT/GAT, 7 for Liver -- one Liver animal, HC/Mouse_1, is the already-documented dead sample). This rule is applied mechanically and identically to every category the real annotation happens to contain in each tissue -- the resulting eligible-category list is a CONSEQUENCE of this rule plus whatever Grandke et al. annotated, not a chosen or curated list. No category is added or dropped from a family after seeing its own test result.",
+    "correction_2026-07-24": "Originally specified as >=4 animals. Every test here fits intercept + is_spaceflight + age + predictor = 4 parameters, so n=4 gives exactly 0 residual degrees of freedom -- not merely underpowered but mechanically degenerate (hit in practice on Liver's 'monocyte' category: ZeroDivisionError inside common/freedman_lane.py's partial-r computation, t_stat**2/(t_stat**2+0)). Raised to >=5 so every eligible category has >=1 residual df, before any test was re-run past that point -- a numerical-validity correction, not a fit-to-results adjustment (the change was made because the run crashed, not because any n=4 result was unfavorable).",
+    "why_a_rule_not_a_list": "Liver's own CellOntology_Name vocabulary was not yet known when this spec was written (Liver.rds inspection was run in parallel with drafting this file) -- committing to a rule rather than tissue-specific hardcoded names keeps the design genuinely pre-specified for Liver as well as for SCAT/GAT, and keeps the rule auditable/reproducible from the raw annotation alone.",
+    "mesenchymal_stem_cell_handling": "Included in the WAT activation and composition families under its own name, 'mesenchymal_stem_cell', explicitly NOT relabeled or reported as 'adipocyte'. It is the closest available population to a mature adipocyte in this annotation but is a materially different cell type (preadipocyte/stromal progenitor) -- see corrections_2026-07-23.md for the full reasoning. Included as one more exploratory population in the same corrected family as every other eligible type, not singled out.",
+    "annotation_vocabulary_may_differ_by_tissue": "Confirmed already: GAT's annotation distinguishes 'microvascular endothelial cell' from 'endothelial cell' as separate categories; SCAT's does not make that distinction. Each tissue's eligible-category set is therefore whatever its own annotation plus the rule above yields, independently -- this is a property of the published annotation, not a project decision."
+  },
+
+  "sub_analyses": {
+    "A_liver_celltype_localization": {
+      "purpose": "Determine which liver cell type (hepatocyte, endothelial, stellate/stromal, immune, or whichever categories Grandke et al. actually annotated in Liver.rds) carries the Hypoxia signal that correlates with the WAT NFKB1/RELA phenotype -- more informative for the eventual liver-secretome/WAT-receptor prioritization step than a further WAT-side test.",
+      "predictor": "Per-(liver cell type, animal) Hypoxia pseudobulk ssGSEA score, for every eligible liver cell type.",
+      "outcome": "SCAT NFKB1_RELA_targets union score (primary family) and, separately, GAT NFKB1_RELA_targets union score (secondary family) -- the same tissue-level WAT outcome already used in the main crossmission test, unchanged.",
+      "family_correction": "Two families, kept separate: (SCAT-outcome x all eligible liver cell types) and (GAT-outcome x all eligible liver cell types), each Holm-corrected within itself. Not pooled together, matching how SCAT/GAT have been kept separate primary/secondary families throughout this project.",
+      "whole_liver_reference": "The already-reported whole-Liver (not cell-type-restricted) Hypoxia-vs-WAT-NFKB1_RELA numbers (SCAT r=-0.392 P=0.304; GAT r=-0.653 P=0.192) remain the reference point this sub-analysis is trying to localize -- not re-tested here, only cited."
+    },
+    "B_wat_activation_family_expanded": {
+      "purpose": "Same question already asked of macrophage_monocyte and lymphoid (does per-cell-type NFKB1_RELA pseudobulk score correlate with Liver Hypoxia) but now asked of every eligible WAT cell type, so the corrected family reflects the true search space instead of 2 pre-selected categories.",
+      "predictor": "Liver Hypoxia union score (unchanged, whole-tissue, exactly as used throughout).",
+      "outcome": "Per-(WAT cell type, animal) NFKB1_RELA_targets pseudobulk ssGSEA score, for every eligible cell type in that tissue.",
+      "family_correction": "SCAT's full eligible-type family and GAT's full eligible-type family, Holm-corrected separately, exactly as the original 2-category real-annotation family was -- this supersedes/extends celltype_localization_REAL_ANNOTATIONS_report.json's 2-category Holm correction with the true, larger family. The original 2-category numbers (r, uncorrected P) do not change; only the correction denominator does, honestly, because the family is now bigger."
+    },
+    "C_wat_composition_family": {
+      "purpose": "Does the relative abundance of a given WAT cell type itself shift with Liver Hypoxia, independent of that cell type's own NFKB1/RELA activity level?",
+      "predictor": "Liver Hypoxia union score (unchanged).",
+      "outcome": "Per-(WAT cell type, animal) proportion = (QC-passing annotated cells of that type) / (total QC-passing annotated cells in that animal's sample), for every eligible cell type in that tissue. Defined for all 8 animals per tissue regardless of the >=10-cell eligibility threshold (proportion is well-defined even at low counts) -- the eligibility rule above only gates which CATEGORIES enter the family, not which animals contribute to an eligible category's proportion.",
+      "family_correction": "SCAT's full eligible-type family and GAT's full eligible-type family, Holm-corrected separately -- kept as its own family, not pooled with sub-analysis B's activation family, since composition and activation are conceptually distinct questions being asked of the same cell types."
+    }
+  },
+
+  "covariates": "is_spaceflight (from sample_manifest.csv treatment column) and age (from sample_manifest.csv, NOT from the Seurat objects' own age column -- see corrections_2026-07-23.md for why: the Seurat objects' age field is constant/unreliable, contradicting the manifest's independently-verified alternating 3/8 pattern). Identical to every other test in this investigation thread.",
+
+  "inference": "Exact, exhaustive permutation Freedman-Lane (src/common/freedman_lane.py), matching every other test in this thread. Genuine leave-one-animal-out (refit, not reuse-full-sample-residuals) for every reported test, matching test_one_celltype()'s existing genuine_lomo_celltype().",
+
+  "no_cherry_picking": "Every eligible cell type in every family is tested and reported regardless of outcome. No cell type, tissue, or sub-analysis is selected, emphasized, or omitted based on which gives the smallest P after seeing results.",
+
+  "sequencing": "Liver.rds is extracted and sub-analysis A (liver localization) is run before MAT.rds is touched. Do not extract MAT.rds or begin any manuscript-integration work until these three sub-analyses have been reviewed.",
+
+  "manuscript_handling": "Do not add this analysis, or any number from it, to any manuscript file. Intended to inform experimental design with Dr. Blaber (candidate liver cell type + WAT mechanism for a future secretome/receptor search), not to be reported as a manuscript finding at this stage."
+}

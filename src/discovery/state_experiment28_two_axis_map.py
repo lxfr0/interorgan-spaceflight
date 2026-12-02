@@ -25,8 +25,6 @@ PAPER_FIG_DIR = Path("paper/figures")
 
 def plot_two_axis_map() -> None:
     scores = pd.read_csv("results/state_matrix/experiment8_mofa_factor_scores.csv", index_col=0)
-    n = len(scores)
-
     fig, ax = plt.subplots(figsize=(8.5, 7.5))
     style_map = {
         ("Ground control", "Wild Type"): dict(marker="o", color="tab:blue", label="WT ground"),
@@ -43,21 +41,18 @@ def plot_two_axis_map() -> None:
 
     ax.axhline(0, color="grey", linewidth=0.5, linestyle=":")
     ax.axvline(0, color="grey", linewidth=0.5, linestyle=":")
-    ax.set_xlabel("Factor1 (flight-associated, HIF1A/hypoxia-linked)")
-    ax.set_ylabel("Factor2 (flight-associated, WAT/STAT1-interferon-linked)")
-    ax.set_title("Two-Axis Adaptation Map: Factor1 x Factor2 per mouse")
-    ax.legend(title="Group", loc="best", fontsize=9)
-    ax.text(
-        0.02, 0.02,
-        f"n={n} mice. Two-sided exact-Monte-Carlo permutation test per factor\n"
-        "(2,000 permutations, P=(b+1)/(B+1) estimator), stratified by genotype\n"
-        "(WT/Nrf2-KO shown separately by marker shape; no significant genotype or\n"
-        "genotype x flight effect on either factor): Factor1 P=0.0065, Factor2 P=0.0085,\n"
-        "both q=0.0212 (BH-corrected across all 5 factors).",
-        transform=ax.transAxes, ha="left", va="bottom", fontsize=7.5,
-        bbox=dict(boxstyle="round", facecolor="white", edgecolor="#9ca3af", alpha=0.9),
+    ax.set_xlabel("Factor 1 score")
+    ax.set_ylabel("Factor 2 score")
+    legend = ax.legend(
+        title="Group", loc="upper left", bbox_to_anchor=(1.02, 1.0),
+        borderaxespad=0, fontsize=9,
     )
-    fig.tight_layout()
+    fig.tight_layout(rect=(0, 0, 0.78, 1))
+    fig.canvas.draw()
+    axes_box = ax.get_window_extent()
+    legend_box = legend.get_window_extent()
+    if legend_box.x0 <= axes_box.x1:
+        raise RuntimeError("Figure 2 legend overlaps the plotting axes")
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     PAPER_FIG_DIR.mkdir(parents=True, exist_ok=True)

@@ -271,7 +271,7 @@ def plot_human_validation_summary(stat_report: pd.DataFrame, prot_report: pd.Dat
     fig.savefig(out_path, dpi=150, bbox_inches="tight")
     print(f"\nWrote {out_path}")
     for ext in ("pdf", "png"):
-        paper_path = PAPER_FIG_DIR / f"fig6_human_validation.{ext}"
+        paper_path = PAPER_FIG_DIR / f"suppfig_s1_human_validation.{ext}"
         fig.savefig(paper_path, dpi=300 if ext == "png" else None, bbox_inches="tight")
         print(f"Wrote {paper_path}")
 
