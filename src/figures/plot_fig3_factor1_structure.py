@@ -58,6 +58,12 @@ def short_program_label(program: str) -> str:
     return label
 
 
+def add_panel_label(ax, label: str) -> None:
+    """Place a lowercase bold panel label consistently at the upper left."""
+    ax.text(-0.08, 1.10, label, transform=ax.transAxes, fontsize=12,
+            fontweight="bold", ha="right", va="top", clip_on=False)
+
+
 def load_data():
     factor_scores = pd.read_csv(STATE_DIR / "experiment8_mofa_factor_scores.csv", index_col=0)
     qc_matrix = pd.read_csv(STATE_DIR / "organismal_state_matrix_qc_corrected.csv", index_col=0)
@@ -106,7 +112,8 @@ def panel_a_composition_heatmap(ax, fig, factor1: pd.Series, qc_matrix: pd.DataF
                 ax.text(j, i, "**", ha="center", va="center", fontsize=11, fontweight="bold")
             elif p_mat.loc[row_key, tissue] < 0.05:
                 ax.text(j, i, "*", ha="center", va="center", fontsize=11, fontweight="bold")
-    ax.set_title("A. Factor 1 program composition\n(Pearson r vs. Factor1 score, n=24 mice/tissue;\n* uncorrected P<0.05, ** BH q<0.05 across 30 cells)")
+    ax.set_title("Factor 1 program composition\n(Pearson r vs. Factor1 score, n=24 mice/tissue;\n* uncorrected P<0.05, ** BH q<0.05 across 30 cells)")
+    add_panel_label(ax, "a")
     fig.colorbar(im, ax=ax, label="Pearson r", fraction=0.046)
     return r_mat, p_mat, q_mat
 
@@ -128,7 +135,8 @@ def panel_b_top_loadings(ax, loadings: pd.DataFrame, categories: dict):
     ax.barh(top["label"], top["Factor1"], color=colors)
     ax.axvline(0, color="black", linewidth=0.8)
     ax.set_xlabel("Factor1 loading")
-    ax.set_title(f"B. Largest individual tissue-program\ncontributions to Factor1 (top 15 of {n_total} by |loading|)")
+    ax.set_title(f"Largest individual tissue-program\ncontributions to Factor1 (top 15 of {n_total} by |loading|)")
+    add_panel_label(ax, "b")
     handles = [plt.Rectangle((0, 0), 1, 1, color=color_map[c]) for c in cats_present]
     ax.legend(handles, cats_present, fontsize=6.5, loc="lower right", title="Category", title_fontsize=6.5)
     ax.tick_params(axis="y", labelsize=7)
@@ -162,8 +170,9 @@ def panel_c_per_mouse(ax, factor_scores: pd.DataFrame, flight_tests: pd.DataFram
     ax.set_xlim(-0.5, 1.5)
     ax.axhline(0, color="grey", linewidth=0.5, linestyle=":")
     ax.set_ylabel("Factor1 score")
-    ax.set_title("C. Factor1 scores differ by flight status\n(n=24 mice; all individuals shown)\n"
+    ax.set_title("Factor1 scores differ by flight status\n(n=24 mice; all individuals shown)\n"
                  f"two-sided genotype-stratified permutation P={p_factor1:.4f}, BH q={q_factor1:.4f}")
+    add_panel_label(ax, "c")
     handles = [
         plt.Line2D([0], [0], marker="o", color="w", markerfacecolor="grey", markeredgecolor="black", label="Wild type"),
         plt.Line2D([0], [0], marker="s", color="w", markerfacecolor="none", markeredgecolor="black", label="Nrf2-KO"),
@@ -207,9 +216,10 @@ def panel_d_robustness(ax, robustness: pd.DataFrame, loto: pd.DataFrame):
     )
     ax.set_xlim(0, max_text_x * 1.05)
     ax.set_xlabel("Absolute matched-factor loading correlation to primary Factor1")
-    ax.set_title("D. Factor1 is recovered under tissue-exclusion\nand preprocessing variants (absolute correlations)\n"
+    ax.set_title("Factor1 is recovered under tissue-exclusion\nand preprocessing variants (absolute correlations)\n"
                  "(green=primary fit, orange=preprocessing variant, blue=leave-one-tissue-out;\n"
                  "flight-association P shown where independently tested)")
+    add_panel_label(ax, "d")
 
 
 def main():
@@ -222,12 +232,10 @@ def main():
     panel_c_per_mouse(axes[1, 0], factor_scores, flight_tests)
     panel_d_robustness(axes[1, 1], robustness, loto)
 
-    fig.suptitle("Factor 1 is a tissue-robust metabolic and stress state comprising hypoxia-glycolysis and cholesterol programs",
-                 fontsize=13, fontweight="bold")
     fig.text(0.5, 0.005, "Factor 1's sign is arbitrary (MOFA+ factors are identified only up to sign): the direction of "
              "correlations in (a) and of higher/lower scores in (c) is not itself biologically meaningful.",
              ha="center", fontsize=8, style="italic")
-    fig.tight_layout(rect=[0, 0.02, 1, 0.95])
+    fig.tight_layout(rect=[0, 0.02, 1, 0.98])
 
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     for ext in ("pdf", "png"):
